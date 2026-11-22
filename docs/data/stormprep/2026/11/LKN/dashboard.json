@@ -6,7 +6,7 @@
     "wfo": "LKN",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-21T16:45:28Z",
+    "generated_utc": "2026-11-22T17:06:41Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,14 +17,16 @@
     "year": 2026,
     "month": 11,
     "wfo": "LKN",
-    "total_candidate_reports": 28,
-    "mapped_candidate_reports": 28,
+    "total_candidate_reports": 35,
+    "mapped_candidate_reports": 35,
     "candidate_report_counts": {
-      "thunderstorm_wind": 3,
+      "other": 4,
+      "thunderstorm_wind": 6,
       "winter": 25
     },
     "candidate_report_type_counts": {
-      "NON-TSTM WND GST": 3,
+      "HIGH SUST WINDS": 4,
+      "NON-TSTM WND GST": 6,
       "SNOW": 25
     },
     "nws_api_alert_count": 0,
@@ -72,6 +74,50 @@
     {
       "report_id": "iem-lsr-LKN-2",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611132056",
+      "standard_time_display": "2026-11-13 12:56 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "HIGH SUST WINDS",
+      "event_category": "other",
+      "magnitude": 40.0,
+      "magnitude_qualifier": null,
+      "city": "10 NW Round Mountain",
+      "county": "Nye",
+      "state": "NV",
+      "source": "Mesonet",
+      "remark": "Site JBLNV_ elevation 5686 ft.",
+      "lat": 38.83,
+      "lon": -117.19,
+      "ugc": "NVC023",
+      "ugc_name": "Nye",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611171011",
+      "standard_time_display": "2026-11-17 02:11 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "NON-TSTM WND GST",
+      "event_category": "thunderstorm_wind",
+      "magnitude": 60.0,
+      "magnitude_qualifier": null,
+      "city": "2 NE Wheeler Peak Snote",
+      "county": "White Pine",
+      "state": "NV",
+      "source": "Mesonet",
+      "remark": "Site Mather RAWS (MTHN2)_ elevation 9268 ft.",
+      "lat": 39.02,
+      "lon": -114.27,
+      "ugc": "NVC033",
+      "ugc_name": "White Pine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-4",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611180100",
       "standard_time_display": "2026-11-17 17:00 PST",
       "standard_time_zone": "PST",
@@ -92,7 +138,73 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-3",
+      "report_id": "iem-lsr-LKN-5",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611190611",
+      "standard_time_display": "2026-11-18 22:11 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "NON-TSTM WND GST",
+      "event_category": "thunderstorm_wind",
+      "magnitude": 64.0,
+      "magnitude_qualifier": null,
+      "city": "2 NE Wheeler Peak Snote",
+      "county": "White Pine",
+      "state": "NV",
+      "source": "Mesonet",
+      "remark": "Site Mather RAWS (MTHN2)_ elevation 9268 ft.",
+      "lat": 39.02,
+      "lon": -114.27,
+      "ugc": "NVC033",
+      "ugc_name": "White Pine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-6",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611191120",
+      "standard_time_display": "2026-11-19 03:20 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "HIGH SUST WINDS",
+      "event_category": "other",
+      "magnitude": 40.0,
+      "magnitude_qualifier": null,
+      "city": "1 NE Ryndon",
+      "county": "Elko",
+      "state": "NV",
+      "source": "Mesonet",
+      "remark": "CWOP Station D6485_ elevation 5221 ft.",
+      "lat": 40.96,
+      "lon": -115.59,
+      "ugc": "NVC007",
+      "ugc_name": "Elko",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-7",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611191856",
+      "standard_time_display": "2026-11-19 10:56 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "HIGH SUST WINDS",
+      "event_category": "other",
+      "magnitude": 40.0,
+      "magnitude_qualifier": null,
+      "city": "Tonopah Airport",
+      "county": "Nye",
+      "state": "NV",
+      "source": "Mesonet",
+      "remark": "Site Tonopah Airport (KTPH)_ elevation 5426 ft.",
+      "lat": 38.06,
+      "lon": -117.09,
+      "ugc": "NVC023",
+      "ugc_name": "Nye",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-8",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611192110",
       "standard_time_display": "2026-11-19 13:10 PST",
@@ -114,7 +226,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-4",
+      "report_id": "iem-lsr-LKN-9",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611200100",
       "standard_time_display": "2026-11-19 17:00 PST",
@@ -136,7 +248,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-5",
+      "report_id": "iem-lsr-LKN-10",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611200111",
       "standard_time_display": "2026-11-19 17:11 PST",
@@ -158,7 +270,51 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-6",
+      "report_id": "iem-lsr-LKN-11",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611201239",
+      "standard_time_display": "2026-11-20 04:39 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "HIGH SUST WINDS",
+      "event_category": "other",
+      "magnitude": 44.0,
+      "magnitude_qualifier": null,
+      "city": "Moor UPR",
+      "county": "Elko",
+      "state": "NV",
+      "source": "Mesonet",
+      "remark": "Site Moor UPR (UP990)_ elevation 6121 ft.",
+      "lat": 41.15,
+      "lon": -114.75,
+      "ugc": "NVC007",
+      "ugc_name": "Elko",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-12",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611201332",
+      "standard_time_display": "2026-11-20 05:32 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "NON-TSTM WND GST",
+      "event_category": "thunderstorm_wind",
+      "magnitude": 74.0,
+      "magnitude_qualifier": null,
+      "city": "2 S Ruby Lake",
+      "county": "Elko",
+      "state": "NV",
+      "source": "Mesonet",
+      "remark": "Site Ruby Lake RAWS (RLKN2)_ elevation 5970 ft.",
+      "lat": 40.17,
+      "lon": -115.49,
+      "ugc": "NVC007",
+      "ugc_name": "Elko",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-13",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -180,7 +336,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-7",
+      "report_id": "iem-lsr-LKN-14",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -202,7 +358,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-8",
+      "report_id": "iem-lsr-LKN-15",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -224,7 +380,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-9",
+      "report_id": "iem-lsr-LKN-16",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -246,7 +402,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-10",
+      "report_id": "iem-lsr-LKN-17",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -268,7 +424,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-11",
+      "report_id": "iem-lsr-LKN-18",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -290,7 +446,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-12",
+      "report_id": "iem-lsr-LKN-19",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -312,7 +468,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-13",
+      "report_id": "iem-lsr-LKN-20",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -334,7 +490,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-14",
+      "report_id": "iem-lsr-LKN-21",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -356,7 +512,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-15",
+      "report_id": "iem-lsr-LKN-22",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -378,7 +534,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-16",
+      "report_id": "iem-lsr-LKN-23",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -400,7 +556,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-17",
+      "report_id": "iem-lsr-LKN-24",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -422,7 +578,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-18",
+      "report_id": "iem-lsr-LKN-25",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -444,7 +600,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-19",
+      "report_id": "iem-lsr-LKN-26",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -466,7 +622,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-20",
+      "report_id": "iem-lsr-LKN-27",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -488,7 +644,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-21",
+      "report_id": "iem-lsr-LKN-28",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -510,7 +666,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-22",
+      "report_id": "iem-lsr-LKN-29",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -532,7 +688,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-23",
+      "report_id": "iem-lsr-LKN-30",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -554,7 +710,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-24",
+      "report_id": "iem-lsr-LKN-31",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -576,7 +732,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-25",
+      "report_id": "iem-lsr-LKN-32",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -598,7 +754,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-26",
+      "report_id": "iem-lsr-LKN-33",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -620,7 +776,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-27",
+      "report_id": "iem-lsr-LKN-34",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -642,7 +798,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-28",
+      "report_id": "iem-lsr-LKN-35",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611202000",
       "standard_time_display": "2026-11-20 12:00 PST",
@@ -670,7 +826,7 @@
       "wfo": "LKN",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-21T16:45:28Z"
+      "generated_utc": "2026-11-22T17:06:42Z"
     },
     "primary_links": [
       {

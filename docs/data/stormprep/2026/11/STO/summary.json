@@ -3,16 +3,18 @@
   "year": 2026,
   "month": 11,
   "wfo": "STO",
-  "total_candidate_reports": 133,
-  "mapped_candidate_reports": 133,
+  "total_candidate_reports": 134,
+  "mapped_candidate_reports": 134,
   "candidate_report_counts": {
     "flooding": 65,
     "other": 1,
     "thunderstorm_wind": 20,
+    "tornado": 1,
     "winter": 47
   },
   "candidate_report_type_counts": {
     "FLOOD": 65,
+    "FUNNEL CLOUD": 1,
     "NON-TSTM WND DMG": 20,
     "RAIN": 1,
     "SNOW": 47
@@ -22,6 +24,7 @@
   "tornado_track_count": 0,
   "source_warnings": [
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=STO&start=2026-11-01T00%3A00%3A00Z&end=2026-12-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ]
 }

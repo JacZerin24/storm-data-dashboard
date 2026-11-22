@@ -6,7 +6,7 @@
     "wfo": "STO",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-21T16:45:58Z",
+    "generated_utc": "2026-11-22T17:07:22Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,16 +17,18 @@
     "year": 2026,
     "month": 11,
     "wfo": "STO",
-    "total_candidate_reports": 133,
-    "mapped_candidate_reports": 133,
+    "total_candidate_reports": 134,
+    "mapped_candidate_reports": 134,
     "candidate_report_counts": {
       "flooding": 65,
       "other": 1,
       "thunderstorm_wind": 20,
+      "tornado": 1,
       "winter": 47
     },
     "candidate_report_type_counts": {
       "FLOOD": 65,
+      "FUNNEL CLOUD": 1,
       "NON-TSTM WND DMG": 20,
       "RAIN": 1,
       "SNOW": 47
@@ -36,7 +38,8 @@
     "tornado_track_count": 0,
     "source_warnings": [
       "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=STO&start=2026-11-01T00%3A00%3A00Z&end=2026-12-01T00%3A00%3A00Z",
-      "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+      "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+      "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
     ]
   },
   "sources": {
@@ -48,7 +51,8 @@
   },
   "source_warnings": [
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=STO&start=2026-11-01T00%3A00%3A00Z&end=2026-12-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ],
   "candidate_reports": [
     {
@@ -2976,6 +2980,28 @@
       "ugc": "CAC009",
       "ugc_name": "Calaveras",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=STO&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-STO-134",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611202015",
+      "standard_time_display": "2026-11-20 12:15 PST",
+      "standard_time_zone": "PST",
+      "wfo": "STO",
+      "report_type": "FUNNEL CLOUD",
+      "event_category": "tornado",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "5 N Tracy",
+      "county": "San Joaquin",
+      "state": "CA",
+      "source": "Public",
+      "remark": "A brief funnel cloud was observed in a small storm just west of Lathrop_ CA. No touchdown or damage was reported.",
+      "lat": 37.81,
+      "lon": -121.41,
+      "ugc": "CAC077",
+      "ugc_name": "San Joaquin",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=STO&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -2984,7 +3010,7 @@
       "wfo": "STO",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-21T16:45:59Z"
+      "generated_utc": "2026-11-22T17:07:23Z"
     },
     "primary_links": [
       {
