@@ -6,7 +6,7 @@
     "wfo": "FGF",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-22T17:06:15Z",
+    "generated_utc": "2026-11-23T21:16:23Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,13 +17,15 @@
     "year": 2026,
     "month": 11,
     "wfo": "FGF",
-    "total_candidate_reports": 282,
-    "mapped_candidate_reports": 282,
+    "total_candidate_reports": 283,
+    "mapped_candidate_reports": 283,
     "candidate_report_counts": {
-      "other": 282
+      "other": 282,
+      "winter": 1
     },
     "candidate_report_type_counts": {
-      "RAIN": 282
+      "RAIN": 282,
+      "SNOW": 1
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -6248,6 +6250,28 @@
       "ugc": "MNC005",
       "ugc_name": "Becker",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-FGF-283",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611222110",
+      "standard_time_display": "2026-11-22 15:10 CST",
+      "standard_time_zone": "CST",
+      "wfo": "FGF",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.5,
+      "magnitude_qualifier": null,
+      "city": "1E Bemidji",
+      "county": "Beltrami",
+      "state": "MN",
+      "source": "Emergency Manager",
+      "remark": "&&",
+      "lat": 47.47,
+      "lon": -94.88,
+      "ugc": "MNC007",
+      "ugc_name": "Beltrami",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -6256,7 +6280,7 @@
       "wfo": "FGF",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-22T17:06:16Z"
+      "generated_utc": "2026-11-23T21:16:23Z"
     },
     "primary_links": [
       {
