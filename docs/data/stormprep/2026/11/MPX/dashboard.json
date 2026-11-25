@@ -6,7 +6,7 @@
     "wfo": "MPX",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-24T20:08:07Z",
+    "generated_utc": "2026-11-25T19:13:02Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,13 +17,15 @@
     "year": 2026,
     "month": 11,
     "wfo": "MPX",
-    "total_candidate_reports": 1,
-    "mapped_candidate_reports": 1,
+    "total_candidate_reports": 4,
+    "mapped_candidate_reports": 4,
     "candidate_report_counts": {
-      "other": 1
+      "other": 1,
+      "winter": 3
     },
     "candidate_report_type_counts": {
-      "RAIN": 1
+      "RAIN": 1,
+      "SNOW": 3
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -66,6 +68,72 @@
       "ugc": "MNC041",
       "ugc_name": "Douglas",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MPX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MPX-2",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611251300",
+      "standard_time_display": "2026-11-25 07:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "MPX",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 0.6,
+      "magnitude_qualifier": null,
+      "city": "6 S Watson",
+      "county": "Lac qui Parle",
+      "state": "MN",
+      "source": "CoCoRaHS",
+      "remark": "Observation Site ID: MN-LQ-12 Data Provider: CoCoRaHS",
+      "lat": 44.92,
+      "lon": -95.81,
+      "ugc": "MNC073",
+      "ugc_name": "Lac qui Parle",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MPX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MPX-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611251400",
+      "standard_time_display": "2026-11-25 08:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "MPX",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.0,
+      "magnitude_qualifier": null,
+      "city": "Canby",
+      "county": "Yellow Medicine",
+      "state": "MN",
+      "source": "CoCoRaHS",
+      "remark": "Observation Site ID: MN-YM-14 Data Provider: CoCoRaHS",
+      "lat": 44.71,
+      "lon": -96.27,
+      "ugc": "MNC173",
+      "ugc_name": "Yellow Medicine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MPX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MPX-4",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611251403",
+      "standard_time_display": "2026-11-25 08:03 CST",
+      "standard_time_zone": "CST",
+      "wfo": "MPX",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 0.6,
+      "magnitude_qualifier": null,
+      "city": "5 SW Echo",
+      "county": "Yellow Medicine",
+      "state": "MN",
+      "source": "CoCoRaHS",
+      "remark": "Observation Site ID: MN-YM-18 Data Provider: CoCoRaHS",
+      "lat": 44.57,
+      "lon": -95.48,
+      "ugc": "MNC173",
+      "ugc_name": "Yellow Medicine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MPX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -74,7 +142,7 @@
       "wfo": "MPX",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-24T20:08:08Z"
+      "generated_utc": "2026-11-25T19:13:03Z"
     },
     "primary_links": [
       {

@@ -7,12 +7,39 @@
     "wfo": "MOB",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-24T20:08:06Z",
+    "generated_utc": "2026-11-25T19:13:01Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MOB&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MOB-1",
+      "properties": {
+        "report_id": "iem-lsr-MOB-1",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202611251515",
+        "standard_time_display": "2026-11-25 09:15 CST",
+        "wfo": "MOB",
+        "county_or_zone": "GMZ670",
+        "city": "70 S Gasque",
+        "state": "AL",
+        "magnitude": 43.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "KVOA measured peak gust of 43 mph or 38 knots from thunderstorm winds."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.78,
+          29.23
+        ]
+      }
+    }
+  ]
 }
