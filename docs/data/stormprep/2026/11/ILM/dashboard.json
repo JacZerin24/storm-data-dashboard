@@ -6,7 +6,7 @@
     "wfo": "ILM",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-25T19:12:37Z",
+    "generated_utc": "2026-11-26T18:58:31Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,10 +17,14 @@
     "year": 2026,
     "month": 11,
     "wfo": "ILM",
-    "total_candidate_reports": 0,
-    "mapped_candidate_reports": 0,
-    "candidate_report_counts": {},
-    "candidate_report_type_counts": {},
+    "total_candidate_reports": 3,
+    "mapped_candidate_reports": 3,
+    "candidate_report_counts": {
+      "flooding": 3
+    },
+    "candidate_report_type_counts": {
+      "COASTAL FLOOD": 3
+    },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
@@ -40,14 +44,81 @@
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=ILM&start=2026-11-01T00%3A00%3A00Z&end=2026-12-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ],
-  "candidate_reports": [],
+  "candidate_reports": [
+    {
+      "report_id": "iem-lsr-ILM-1",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611261600",
+      "standard_time_display": "2026-11-26 11:00 EST",
+      "standard_time_zone": "EST",
+      "wfo": "ILM",
+      "report_type": "COASTAL FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "Downtown Wilmington",
+      "county": "New Hanover",
+      "state": "NC",
+      "source": "Other Federal",
+      "remark": "Cape Fear River tide gauge reached 7.17 feet MLLW",
+      "lat": 34.23,
+      "lon": -77.95,
+      "ugc": "NCC129",
+      "ugc_name": "New Hanover",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=ILM&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-ILM-2",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611261623",
+      "standard_time_display": "2026-11-26 11:23 EST",
+      "standard_time_zone": "EST",
+      "wfo": "ILM",
+      "report_type": "COASTAL FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "3 WNW Wilmington",
+      "county": "New Hanover",
+      "state": "NC",
+      "source": "Public",
+      "remark": "Public Waze report of flooding on US 421 near the USS North Carolina Battleship Memorial",
+      "lat": 34.24,
+      "lon": -77.96,
+      "ugc": "NCC129",
+      "ugc_name": "New Hanover",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=ILM&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-ILM-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611261639",
+      "standard_time_display": "2026-11-26 11:39 EST",
+      "standard_time_zone": "EST",
+      "wfo": "ILM",
+      "report_type": "COASTAL FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 W Wilmington",
+      "county": "New Hanover",
+      "state": "NC",
+      "source": "Broadcast Media",
+      "remark": "Video shared by local TV meteorologist shows flooding on S Front Street near intersection with Burnett Blvd/Carolina Beach Rd.",
+      "lat": 34.21,
+      "lon": -77.95,
+      "ugc": "NCC129",
+      "ugc_name": "New Hanover",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=ILM&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    }
+  ],
   "product_collections": {
     "metadata": {
       "schema_version": "0.2.4",
       "wfo": "ILM",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-25T19:12:38Z"
+      "generated_utc": "2026-11-26T18:58:31Z"
     },
     "primary_links": [
       {
