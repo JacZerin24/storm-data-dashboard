@@ -7,12 +7,117 @@
     "wfo": "OHX",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-26T18:58:52Z",
+    "generated_utc": "2026-11-27T18:55:28Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=OHX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OHX-1",
+      "properties": {
+        "report_id": "iem-lsr-OHX-1",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611262100",
+        "standard_time_display": "2026-11-26 15:00 CST",
+        "wfo": "OHX",
+        "county_or_zone": "Wilson",
+        "city": "1 NE Green Hill",
+        "state": "TN",
+        "magnitude": 0.3,
+        "magnitude_units": null,
+        "source": "Official NWS Obs",
+        "event_narrative": "1/4 inch of snow accumulation as off 2100 UTC."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.56,
+          36.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OHX-2",
+      "properties": {
+        "report_id": "iem-lsr-OHX-2",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611270000",
+        "standard_time_display": "2026-11-26 18:00 CST",
+        "wfo": "OHX",
+        "county_or_zone": "Williamson",
+        "city": "2 SW Nolensville",
+        "state": "TN",
+        "magnitude": 0.3,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.69,
+          35.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OHX-3",
+      "properties": {
+        "report_id": "iem-lsr-OHX-3",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611270000",
+        "standard_time_display": "2026-11-26 18:00 CST",
+        "wfo": "OHX",
+        "county_or_zone": "Davidson",
+        "city": "4 N Antioch",
+        "state": "TN",
+        "magnitude": 0.3,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "0.3\" snowfall at KBNA."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.67,
+          36.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OHX-4",
+      "properties": {
+        "report_id": "iem-lsr-OHX-4",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611270000",
+        "standard_time_display": "2026-11-26 18:00 CST",
+        "wfo": "OHX",
+        "county_or_zone": "Wilson",
+        "city": "1 NE Green Hill",
+        "state": "TN",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Official NWS Obs",
+        "event_narrative": "1.0\" snowfall at NWS Nashville."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.56,
+          36.25
+        ]
+      }
+    }
+  ]
 }

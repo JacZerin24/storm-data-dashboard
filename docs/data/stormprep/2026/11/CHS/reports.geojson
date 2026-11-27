@@ -7,7 +7,7 @@
     "wfo": "CHS",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-26T18:58:08Z",
+    "generated_utc": "2026-11-27T18:54:35Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -753,19 +753,19 @@
         "valid_utc": "202611251300",
         "standard_time_display": "2026-11-25 08:00 EST",
         "wfo": "CHS",
-        "county_or_zone": "Charleston",
-        "city": "Charleston",
+        "county_or_zone": "Beaufort",
+        "city": "2 W Frogmore",
         "state": "SC",
         "magnitude": null,
         "magnitude_units": null,
-        "source": "Emergency Mngr",
-        "event_narrative": "City of Charleston closed Market Street due to coastal flooding. The roadways was impassable."
+        "source": "Public",
+        "event_narrative": "A video on social media showed extensive flooding from Lucky Point Creek along Warsaw Island Road. The road was impassable and closed by DOT officials."
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.93,
-          32.78
+          -80.61,
+          32.4
         ]
       }
     },
@@ -774,18 +774,18 @@
       "id": "iem-lsr-CHS-30",
       "properties": {
         "report_id": "iem-lsr-CHS-30",
-        "report_type": "NON-TSTM WND GST",
-        "event_category": "thunderstorm_wind",
-        "valid_utc": "202611251306",
-        "standard_time_display": "2026-11-25 08:06 EST",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611251300",
+        "standard_time_display": "2026-11-25 08:00 EST",
         "wfo": "CHS",
         "county_or_zone": "Charleston",
-        "city": "1 E Charleston",
+        "city": "Charleston",
         "state": "SC",
-        "magnitude": 45.0,
+        "magnitude": null,
         "magnitude_units": null,
-        "source": "Mesonet",
-        "event_narrative": "The Charleston Harbor Tide Gage reported a peak wind gust of 45 mph."
+        "source": "Emergency Mngr",
+        "event_narrative": "City of Charleston closed Market Street due to coastal flooding. The roadways was impassable."
       },
       "geometry": {
         "type": "Point",
@@ -810,7 +810,7 @@
         "state": "SC",
         "magnitude": 45.0,
         "magnitude_units": null,
-        "source": "Other Federal",
+        "source": "Mesonet",
         "event_narrative": "The Charleston Harbor Tide Gage reported a peak wind gust of 45 mph."
       },
       "geometry": {
@@ -826,6 +826,84 @@
       "id": "iem-lsr-CHS-32",
       "properties": {
         "report_id": "iem-lsr-CHS-32",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611251306",
+        "standard_time_display": "2026-11-25 08:06 EST",
+        "wfo": "CHS",
+        "county_or_zone": "Charleston",
+        "city": "1 E Charleston",
+        "state": "SC",
+        "magnitude": 45.0,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "The Charleston Harbor Tide Gage reported a peak wind gust of 45 mph."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.93,
+          32.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CHS-33",
+      "properties": {
+        "report_id": "iem-lsr-CHS-33",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611251315",
+        "standard_time_display": "2026-11-25 08:15 EST",
+        "wfo": "CHS",
+        "county_or_zone": "McIntosh",
+        "city": "1 E Meridian",
+        "state": "GA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Social media showed pictures of flood areas at the Sapelo Island Visitors Center adjacent to Hudson Creek."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.37,
+          31.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CHS-34",
+      "properties": {
+        "report_id": "iem-lsr-CHS-34",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611251325",
+        "standard_time_display": "2026-11-25 08:25 EST",
+        "wfo": "CHS",
+        "county_or_zone": "Charleston",
+        "city": "Mcclellanville",
+        "state": "SC",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "A video post on social Media showed docks submerged along Jeremy Creek in McClellanville."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47,
+          33.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CHS-35",
+      "properties": {
+        "report_id": "iem-lsr-CHS-35",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251326",
@@ -849,9 +927,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-33",
+      "id": "iem-lsr-CHS-36",
       "properties": {
-        "report_id": "iem-lsr-CHS-33",
+        "report_id": "iem-lsr-CHS-36",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251327",
@@ -875,9 +953,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-34",
+      "id": "iem-lsr-CHS-37",
       "properties": {
-        "report_id": "iem-lsr-CHS-34",
+        "report_id": "iem-lsr-CHS-37",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251336",
@@ -901,9 +979,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-35",
+      "id": "iem-lsr-CHS-38",
       "properties": {
-        "report_id": "iem-lsr-CHS-35",
+        "report_id": "iem-lsr-CHS-38",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251336",
@@ -927,9 +1005,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-36",
+      "id": "iem-lsr-CHS-39",
       "properties": {
-        "report_id": "iem-lsr-CHS-36",
+        "report_id": "iem-lsr-CHS-39",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251340",
@@ -953,9 +1031,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-37",
+      "id": "iem-lsr-CHS-40",
       "properties": {
-        "report_id": "iem-lsr-CHS-37",
+        "report_id": "iem-lsr-CHS-40",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251344",
@@ -979,9 +1057,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-38",
+      "id": "iem-lsr-CHS-41",
       "properties": {
-        "report_id": "iem-lsr-CHS-38",
+        "report_id": "iem-lsr-CHS-41",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251344",
@@ -1005,9 +1083,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-39",
+      "id": "iem-lsr-CHS-42",
       "properties": {
-        "report_id": "iem-lsr-CHS-39",
+        "report_id": "iem-lsr-CHS-42",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251344",
@@ -1031,9 +1109,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-40",
+      "id": "iem-lsr-CHS-43",
       "properties": {
-        "report_id": "iem-lsr-CHS-40",
+        "report_id": "iem-lsr-CHS-43",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251345",
@@ -1057,9 +1135,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-41",
+      "id": "iem-lsr-CHS-44",
       "properties": {
-        "report_id": "iem-lsr-CHS-41",
+        "report_id": "iem-lsr-CHS-44",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251345",
@@ -1083,9 +1161,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-42",
+      "id": "iem-lsr-CHS-45",
       "properties": {
-        "report_id": "iem-lsr-CHS-42",
+        "report_id": "iem-lsr-CHS-45",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251345",
@@ -1109,9 +1187,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-43",
+      "id": "iem-lsr-CHS-46",
       "properties": {
-        "report_id": "iem-lsr-CHS-43",
+        "report_id": "iem-lsr-CHS-46",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251345",
@@ -1135,9 +1213,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-44",
+      "id": "iem-lsr-CHS-47",
       "properties": {
-        "report_id": "iem-lsr-CHS-44",
+        "report_id": "iem-lsr-CHS-47",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251345",
@@ -1161,9 +1239,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-45",
+      "id": "iem-lsr-CHS-48",
       "properties": {
-        "report_id": "iem-lsr-CHS-45",
+        "report_id": "iem-lsr-CHS-48",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251347",
@@ -1187,9 +1265,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-46",
+      "id": "iem-lsr-CHS-49",
       "properties": {
-        "report_id": "iem-lsr-CHS-46",
+        "report_id": "iem-lsr-CHS-49",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251348",
@@ -1213,9 +1291,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-47",
+      "id": "iem-lsr-CHS-50",
       "properties": {
-        "report_id": "iem-lsr-CHS-47",
+        "report_id": "iem-lsr-CHS-50",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251350",
@@ -1239,9 +1317,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-48",
+      "id": "iem-lsr-CHS-51",
       "properties": {
-        "report_id": "iem-lsr-CHS-48",
+        "report_id": "iem-lsr-CHS-51",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251403",
@@ -1265,9 +1343,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-49",
+      "id": "iem-lsr-CHS-52",
       "properties": {
-        "report_id": "iem-lsr-CHS-49",
+        "report_id": "iem-lsr-CHS-52",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251403",
@@ -1291,9 +1369,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-50",
+      "id": "iem-lsr-CHS-53",
       "properties": {
-        "report_id": "iem-lsr-CHS-50",
+        "report_id": "iem-lsr-CHS-53",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251415",
@@ -1317,9 +1395,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-51",
+      "id": "iem-lsr-CHS-54",
       "properties": {
-        "report_id": "iem-lsr-CHS-51",
+        "report_id": "iem-lsr-CHS-54",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251423",
@@ -1343,9 +1421,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-52",
+      "id": "iem-lsr-CHS-55",
       "properties": {
-        "report_id": "iem-lsr-CHS-52",
+        "report_id": "iem-lsr-CHS-55",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251443",
@@ -1369,9 +1447,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-53",
+      "id": "iem-lsr-CHS-56",
       "properties": {
-        "report_id": "iem-lsr-CHS-53",
+        "report_id": "iem-lsr-CHS-56",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251453",
@@ -1395,9 +1473,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-54",
+      "id": "iem-lsr-CHS-57",
       "properties": {
-        "report_id": "iem-lsr-CHS-54",
+        "report_id": "iem-lsr-CHS-57",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251459",
@@ -1421,9 +1499,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-55",
+      "id": "iem-lsr-CHS-58",
       "properties": {
-        "report_id": "iem-lsr-CHS-55",
+        "report_id": "iem-lsr-CHS-58",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611251510",
@@ -1447,9 +1525,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-56",
+      "id": "iem-lsr-CHS-59",
       "properties": {
-        "report_id": "iem-lsr-CHS-56",
+        "report_id": "iem-lsr-CHS-59",
         "report_type": "NON-TSTM WND GST",
         "event_category": "thunderstorm_wind",
         "valid_utc": "202611252040",
@@ -1473,9 +1551,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-57",
+      "id": "iem-lsr-CHS-60",
       "properties": {
-        "report_id": "iem-lsr-CHS-57",
+        "report_id": "iem-lsr-CHS-60",
         "report_type": "NON-TSTM WND GST",
         "event_category": "thunderstorm_wind",
         "valid_utc": "202611252040",
@@ -1499,9 +1577,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-58",
+      "id": "iem-lsr-CHS-61",
       "properties": {
-        "report_id": "iem-lsr-CHS-58",
+        "report_id": "iem-lsr-CHS-61",
         "report_type": "NON-TSTM WND GST",
         "event_category": "thunderstorm_wind",
         "valid_utc": "202611252120",
@@ -1525,9 +1603,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-59",
+      "id": "iem-lsr-CHS-62",
       "properties": {
-        "report_id": "iem-lsr-CHS-59",
+        "report_id": "iem-lsr-CHS-62",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611260130",
@@ -1551,9 +1629,35 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-60",
+      "id": "iem-lsr-CHS-63",
       "properties": {
-        "report_id": "iem-lsr-CHS-60",
+        "report_id": "iem-lsr-CHS-63",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611261348",
+        "standard_time_display": "2026-11-26 08:48 EST",
+        "wfo": "CHS",
+        "county_or_zone": "Charleston",
+        "city": "1 E Charleston",
+        "state": "SC",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "A maximum tide level of 8.43 ft MLLW (2.67 ft MHHW) was observed at the Charleston Harbor tide gage. Major coastal flooding typically begins along the coasts of Charleston and Colleton counties when tide levels reach 8.0 ft MLLW (2.24 ft MHHW) in the Charleston Harbor."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.93,
+          32.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CHS-64",
+      "properties": {
+        "report_id": "iem-lsr-CHS-64",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611261350",
@@ -1577,9 +1681,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-61",
+      "id": "iem-lsr-CHS-65",
       "properties": {
-        "report_id": "iem-lsr-CHS-61",
+        "report_id": "iem-lsr-CHS-65",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611261400",
@@ -1603,9 +1707,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-62",
+      "id": "iem-lsr-CHS-66",
       "properties": {
-        "report_id": "iem-lsr-CHS-62",
+        "report_id": "iem-lsr-CHS-66",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611261400",
@@ -1629,9 +1733,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-63",
+      "id": "iem-lsr-CHS-67",
       "properties": {
-        "report_id": "iem-lsr-CHS-63",
+        "report_id": "iem-lsr-CHS-67",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611261400",
@@ -1655,9 +1759,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-64",
+      "id": "iem-lsr-CHS-68",
       "properties": {
-        "report_id": "iem-lsr-CHS-64",
+        "report_id": "iem-lsr-CHS-68",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611261400",
@@ -1681,9 +1785,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-65",
+      "id": "iem-lsr-CHS-69",
       "properties": {
-        "report_id": "iem-lsr-CHS-65",
+        "report_id": "iem-lsr-CHS-69",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611261400",
@@ -1707,9 +1811,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-66",
+      "id": "iem-lsr-CHS-70",
       "properties": {
-        "report_id": "iem-lsr-CHS-66",
+        "report_id": "iem-lsr-CHS-70",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611261400",
@@ -1733,9 +1837,61 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-67",
+      "id": "iem-lsr-CHS-71",
       "properties": {
-        "report_id": "iem-lsr-CHS-67",
+        "report_id": "iem-lsr-CHS-71",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611261400",
+        "standard_time_display": "2026-11-26 09:00 EST",
+        "wfo": "CHS",
+        "county_or_zone": "Chatham",
+        "city": "2 NW Tybee Island",
+        "state": "GA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "A member of the Public posted pictures of minor street flooding over parts of Tybee Island and Highway 80."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.88,
+          32.01
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CHS-72",
+      "properties": {
+        "report_id": "iem-lsr-CHS-72",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611261400",
+        "standard_time_display": "2026-11-26 09:00 EST",
+        "wfo": "CHS",
+        "county_or_zone": "Beaufort",
+        "city": "Hunting Island",
+        "state": "SC",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "A member of the Public posted a video of coastal flooding across parts of Hunting Island State Park. A number of recreational areas were under water."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.45,
+          32.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CHS-73",
+      "properties": {
+        "report_id": "iem-lsr-CHS-73",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611261415",
@@ -1759,9 +1915,35 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-CHS-68",
+      "id": "iem-lsr-CHS-74",
       "properties": {
-        "report_id": "iem-lsr-CHS-68",
+        "report_id": "iem-lsr-CHS-74",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611261418",
+        "standard_time_display": "2026-11-26 09:18 EST",
+        "wfo": "CHS",
+        "county_or_zone": "Chatham",
+        "city": "2 E Golden Isles",
+        "state": "GA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "A maximum tide level of 9.93 ft MLLW (2.43 ft MHHW) was observed at the Fort Pulaski tide gage located near the Savannah River Entrance. Shallow coastal flooding typically begins along much of the Georgia and far southern South Carolina coasts when tide levels reach 9.5 ft MLLW (2.0 ft MHHW) at Fort Pulaski."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.93,
+          32.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CHS-75",
+      "properties": {
+        "report_id": "iem-lsr-CHS-75",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202611261427",
@@ -1780,6 +1962,58 @@
         "coordinates": [
           -79.83,
           32.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CHS-76",
+      "properties": {
+        "report_id": "iem-lsr-CHS-76",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611261455",
+        "standard_time_display": "2026-11-26 09:55 EST",
+        "wfo": "CHS",
+        "county_or_zone": "Beaufort",
+        "city": "2 E Burton",
+        "state": "SC",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "A member of the Public posted a video showing high water overtopping the sea wall in Downtown Beaufort and producing some minor flooding over nearby areas and roadways."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.68,
+          32.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CHS-77",
+      "properties": {
+        "report_id": "iem-lsr-CHS-77",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611261625",
+        "standard_time_display": "2026-11-26 11:25 EST",
+        "wfo": "CHS",
+        "county_or_zone": "Beaufort",
+        "city": "Fripp Island",
+        "state": "SC",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "A trained spotter relayed video of extensive coastal flooding around parts of Fripp Island_ specifically near the Fripp Island Marina Store adjacent to Old House Creek. The video showed many homes and businesses surrounded by water with water penetrating into the lower levels."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.49,
+          32.32
         ]
       }
     }

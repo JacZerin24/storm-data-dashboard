@@ -6,7 +6,7 @@
     "wfo": "PBZ",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-26T18:58:56Z",
+    "generated_utc": "2026-11-27T18:55:31Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,14 +17,17 @@
     "year": 2026,
     "month": 11,
     "wfo": "PBZ",
-    "total_candidate_reports": 19,
-    "mapped_candidate_reports": 19,
+    "total_candidate_reports": 25,
+    "mapped_candidate_reports": 25,
     "candidate_report_counts": {
-      "thunderstorm_wind": 19
+      "other": 3,
+      "thunderstorm_wind": 22
     },
     "candidate_report_type_counts": {
-      "NON-TSTM WND DMG": 11,
-      "NON-TSTM WND GST": 8
+      "FREEZING RAIN": 1,
+      "NON-TSTM WND DMG": 14,
+      "NON-TSTM WND GST": 8,
+      "RAIN": 2
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -93,6 +96,28 @@
     {
       "report_id": "iem-lsr-PBZ-3",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611261300",
+      "standard_time_display": "2026-11-26 08:00 EST",
+      "standard_time_zone": "EST",
+      "wfo": "PBZ",
+      "report_type": "FREEZING RAIN",
+      "event_category": "other",
+      "magnitude": 0.0,
+      "magnitude_qualifier": null,
+      "city": "5 E Canaan Hgts",
+      "county": "Tucker",
+      "state": "WV",
+      "source": "Public",
+      "remark": "Multiple pictures show measurable ice accretion on trees in the Dolly Sods Wilderness this morning. Exact magnitude unknown.",
+      "lat": 39.11,
+      "lon": -79.35,
+      "ugc": "WVC093",
+      "ugc_name": "Tucker",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PBZ-4",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261439",
       "standard_time_display": "2026-11-26 09:39 EST",
       "standard_time_zone": "EST",
@@ -113,7 +138,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-4",
+      "report_id": "iem-lsr-PBZ-5",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261530",
       "standard_time_display": "2026-11-26 10:30 EST",
@@ -135,7 +160,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-5",
+      "report_id": "iem-lsr-PBZ-6",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261530",
       "standard_time_display": "2026-11-26 10:30 EST",
@@ -157,7 +182,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-6",
+      "report_id": "iem-lsr-PBZ-7",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261547",
       "standard_time_display": "2026-11-26 10:47 EST",
@@ -179,7 +204,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-7",
+      "report_id": "iem-lsr-PBZ-8",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261551",
       "standard_time_display": "2026-11-26 10:51 EST",
@@ -201,7 +226,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-8",
+      "report_id": "iem-lsr-PBZ-9",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261553",
       "standard_time_display": "2026-11-26 10:53 EST",
@@ -223,7 +248,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-9",
+      "report_id": "iem-lsr-PBZ-10",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261626",
       "standard_time_display": "2026-11-26 11:26 EST",
@@ -245,7 +270,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-10",
+      "report_id": "iem-lsr-PBZ-11",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261644",
       "standard_time_display": "2026-11-26 11:44 EST",
@@ -267,7 +292,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-11",
+      "report_id": "iem-lsr-PBZ-12",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261650",
       "standard_time_display": "2026-11-26 11:50 EST",
@@ -289,7 +314,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-12",
+      "report_id": "iem-lsr-PBZ-13",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261708",
       "standard_time_display": "2026-11-26 12:08 EST",
@@ -311,7 +336,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-13",
+      "report_id": "iem-lsr-PBZ-14",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261713",
       "standard_time_display": "2026-11-26 12:13 EST",
@@ -333,7 +358,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-14",
+      "report_id": "iem-lsr-PBZ-15",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261721",
       "standard_time_display": "2026-11-26 12:21 EST",
@@ -355,7 +380,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-15",
+      "report_id": "iem-lsr-PBZ-16",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261747",
       "standard_time_display": "2026-11-26 12:47 EST",
@@ -377,7 +402,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-16",
+      "report_id": "iem-lsr-PBZ-17",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261750",
       "standard_time_display": "2026-11-26 12:50 EST",
@@ -399,7 +424,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-17",
+      "report_id": "iem-lsr-PBZ-18",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261757",
       "standard_time_display": "2026-11-26 12:57 EST",
@@ -421,7 +446,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-18",
+      "report_id": "iem-lsr-PBZ-19",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261803",
       "standard_time_display": "2026-11-26 13:03 EST",
@@ -443,7 +468,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-PBZ-19",
+      "report_id": "iem-lsr-PBZ-20",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202611261806",
       "standard_time_display": "2026-11-26 13:06 EST",
@@ -463,6 +488,116 @@
       "ugc": "PAC063",
       "ugc_name": "Indiana",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PBZ-21",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611261811",
+      "standard_time_display": "2026-11-26 13:11 EST",
+      "standard_time_zone": "EST",
+      "wfo": "PBZ",
+      "report_type": "RAIN",
+      "event_category": "other",
+      "magnitude": 1.1,
+      "magnitude_qualifier": null,
+      "city": "3 N Saint Clairsville",
+      "county": "Belmont",
+      "state": "OH",
+      "source": "Public",
+      "remark": "&&",
+      "lat": 40.12,
+      "lon": -80.88,
+      "ugc": "OHC013",
+      "ugc_name": "Belmont",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PBZ-22",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611262023",
+      "standard_time_display": "2026-11-26 15:23 EST",
+      "standard_time_zone": "EST",
+      "wfo": "PBZ",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "7 SE Brookville",
+      "county": "Jefferson",
+      "state": "PA",
+      "source": "911 Call Center",
+      "remark": "Report of a tree and wires down blocking both lanes along Knox Dale Rd.",
+      "lat": 41.07,
+      "lon": -79.01,
+      "ugc": "PAC065",
+      "ugc_name": "Jefferson",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PBZ-23",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611262100",
+      "standard_time_display": "2026-11-26 16:00 EST",
+      "standard_time_zone": "EST",
+      "wfo": "PBZ",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 NE Falls Creek",
+      "county": "Jefferson",
+      "state": "PA",
+      "source": "911 Call Center",
+      "remark": "Large tree reported down blocking both lanes of Old Grade Rd near the intersection with Harveys Run Rd.",
+      "lat": 41.17,
+      "lon": -78.79,
+      "ugc": "PAC065",
+      "ugc_name": "Jefferson",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PBZ-24",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611262130",
+      "standard_time_display": "2026-11-26 16:30 EST",
+      "standard_time_zone": "EST",
+      "wfo": "PBZ",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 SE Champion",
+      "county": "Westmoreland",
+      "state": "PA",
+      "source": "Amateur Radio",
+      "remark": "Tree down across roadway near Tannery Road and County Line Road.",
+      "lat": 40.06,
+      "lon": -79.35,
+      "ugc": "PAC129",
+      "ugc_name": "Westmoreland",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PBZ-25",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611271300",
+      "standard_time_display": "2026-11-27 08:00 EST",
+      "standard_time_zone": "EST",
+      "wfo": "PBZ",
+      "report_type": "RAIN",
+      "event_category": "other",
+      "magnitude": 1.91,
+      "magnitude_qualifier": null,
+      "city": "3 NW Meridian",
+      "county": "Butler",
+      "state": "PA",
+      "source": "Public",
+      "remark": "24 hour total at 8 AM.",
+      "lat": 40.89,
+      "lon": -79.98,
+      "ugc": "PAC019",
+      "ugc_name": "Butler",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PBZ&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -471,7 +606,7 @@
       "wfo": "PBZ",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-26T18:58:56Z"
+      "generated_utc": "2026-11-27T18:55:32Z"
     },
     "primary_links": [
       {
