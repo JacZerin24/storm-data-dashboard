@@ -6,7 +6,7 @@
     "wfo": "PQR",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-29T17:46:11Z",
+    "generated_utc": "2026-11-30T22:28:27Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,17 @@
     "year": 2026,
     "month": 11,
     "wfo": "PQR",
-    "total_candidate_reports": 21,
-    "mapped_candidate_reports": 21,
+    "total_candidate_reports": 23,
+    "mapped_candidate_reports": 23,
     "candidate_report_counts": {
       "flooding": 13,
-      "marine": 8
+      "marine": 8,
+      "thunderstorm_wind": 2
     },
     "candidate_report_type_counts": {
       "COASTAL FLOOD": 13,
-      "HIGH SURF": 8
+      "HIGH SURF": 8,
+      "NON-TSTM WND DMG": 2
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -508,6 +510,50 @@
       "ugc": "ORC057",
       "ugc_name": "Tillamook",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PQR&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PQR-22",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611301242",
+      "standard_time_display": "2026-11-30 04:42 PST",
+      "standard_time_zone": "PST",
+      "wfo": "PQR",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "1 S South Beach",
+      "county": "Lincoln",
+      "state": "OR",
+      "source": "Storm Chaser",
+      "remark": "Video on Facebook of a semi truck that had been hit by a large fallen tree. The local ASOS in Newport reported wind gusts of around 60-70 mph during this time. No injuries reported.",
+      "lat": 44.6,
+      "lon": -124.06,
+      "ugc": "ORC041",
+      "ugc_name": "Lincoln",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PQR&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PQR-23",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611301400",
+      "standard_time_display": "2026-11-30 06:00 PST",
+      "standard_time_zone": "PST",
+      "wfo": "PQR",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "1 N Newport",
+      "county": "Lincoln",
+      "state": "OR",
+      "source": "Storm Chaser",
+      "remark": "Video on Facebook of a large restaurant sign post that was broken in half and fallen on the ground. The local ASOS reported wind gusts of around 60-70 mph during this time.",
+      "lat": 44.64,
+      "lon": -124.05,
+      "ugc": "ORC041",
+      "ugc_name": "Lincoln",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PQR&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -516,7 +562,7 @@
       "wfo": "PQR",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-29T17:46:12Z"
+      "generated_utc": "2026-11-30T22:28:27Z"
     },
     "primary_links": [
       {

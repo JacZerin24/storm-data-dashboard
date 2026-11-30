@@ -3,25 +3,29 @@
   "year": 2026,
   "month": 11,
   "wfo": "TAE",
-  "total_candidate_reports": 33,
-  "mapped_candidate_reports": 33,
+  "total_candidate_reports": 44,
+  "mapped_candidate_reports": 44,
   "candidate_report_counts": {
     "flooding": 12,
-    "marine": 7,
+    "marine": 13,
     "other": 10,
-    "thunderstorm_wind": 4
+    "thunderstorm_wind": 8,
+    "tornado": 1
   },
   "candidate_report_type_counts": {
     "FLASH FLOOD": 12,
-    "MARINE TSTM WIND": 7,
-    "NON-TSTM WND GST": 4,
-    "RAIN": 10
+    "MARINE TSTM WIND": 13,
+    "NON-TSTM WND GST": 5,
+    "RAIN": 10,
+    "TSTM WND GST": 3,
+    "WATERSPOUT": 1
   },
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=TAE&start=2026-11-01T00%3A00%3A00Z&end=2026-12-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ]
 }

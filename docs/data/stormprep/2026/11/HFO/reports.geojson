@@ -7,12 +7,39 @@
     "wfo": "HFO",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-29T17:45:28Z",
+    "generated_utc": "2026-11-30T22:27:52Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HFO&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HFO-1",
+      "properties": {
+        "report_id": "iem-lsr-HFO-1",
+        "report_type": "HIGH SURF",
+        "event_category": "marine",
+        "valid_utc": "202611261709",
+        "standard_time_display": "2026-11-26 07:09 HST",
+        "wfo": "HFO",
+        "county_or_zone": "Oahu in Honolulu",
+        "city": "6 NE Haleiwa",
+        "state": "HI",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Newspaper",
+        "event_narrative": "The Ppkea shoreline lost about 5 to 10 feet of sand in places due to the high surf and king tides."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.05,
+          21.66
+        ]
+      }
+    }
+  ]
 }

@@ -6,7 +6,7 @@
     "wfo": "PDT",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-29T17:46:07Z",
+    "generated_utc": "2026-11-30T22:28:24Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,13 +17,14 @@
     "year": 2026,
     "month": 11,
     "wfo": "PDT",
-    "total_candidate_reports": 8,
-    "mapped_candidate_reports": 8,
+    "total_candidate_reports": 9,
+    "mapped_candidate_reports": 9,
     "candidate_report_counts": {
-      "thunderstorm_wind": 6,
+      "thunderstorm_wind": 7,
       "winter": 2
     },
     "candidate_report_type_counts": {
+      "NON-TSTM WND DMG": 1,
       "NON-TSTM WND GST": 6,
       "SNOW": 2
     },
@@ -222,6 +223,28 @@
       "ugc": "WAC037",
       "ugc_name": "Kittitas",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PDT&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PDT-9",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611261600",
+      "standard_time_display": "2026-11-26 08:00 PST",
+      "standard_time_zone": "PST",
+      "wfo": "PDT",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "4 SW Richland",
+      "county": "Benton",
+      "state": "WA",
+      "source": "Public",
+      "remark": "Public reported snapped tree branches and a steel and iron gazebo was flipped over and moved. Estimated wind gusts were 45+ mph based on surface observations nearby. Damage occurred overnight and was discovered on the morning of the 26th.",
+      "lat": 46.25,
+      "lon": -119.34,
+      "ugc": "WAC005",
+      "ugc_name": "Benton",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PDT&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -230,7 +253,7 @@
       "wfo": "PDT",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-29T17:46:07Z"
+      "generated_utc": "2026-11-30T22:28:24Z"
     },
     "primary_links": [
       {

@@ -6,7 +6,7 @@
     "wfo": "OHX",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-29T17:46:01Z",
+    "generated_utc": "2026-11-30T22:28:19Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,12 +17,14 @@
     "year": 2026,
     "month": 11,
     "wfo": "OHX",
-    "total_candidate_reports": 38,
-    "mapped_candidate_reports": 38,
+    "total_candidate_reports": 40,
+    "mapped_candidate_reports": 40,
     "candidate_report_counts": {
+      "thunderstorm_wind": 2,
       "winter": 38
     },
     "candidate_report_type_counts": {
+      "NON-TSTM WND DMG": 2,
       "SNOW": 38
     },
     "nws_api_alert_count": 0,
@@ -880,6 +882,50 @@
       "ugc": "TNC049",
       "ugc_name": "Fentress",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=OHX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-OHX-39",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611292115",
+      "standard_time_display": "2026-11-29 15:15 CST",
+      "standard_time_zone": "CST",
+      "wfo": "OHX",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "5 SE Lawrenceburg",
+      "county": "Lawrence",
+      "state": "TN",
+      "source": "Emergency Mngr",
+      "remark": "Power outages reported due to power pole with live wires down on Gum Springs Baptist Church in east central Lawrence County. Time estimated.",
+      "lat": 35.19,
+      "lon": -87.29,
+      "ugc": "TNC099",
+      "ugc_name": "Lawrence",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=OHX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-OHX-40",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611292247",
+      "standard_time_display": "2026-11-29 16:47 CST",
+      "standard_time_zone": "CST",
+      "wfo": "OHX",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "5 S Dover",
+      "county": "Stewart",
+      "state": "TN",
+      "source": "911 Call Center",
+      "remark": "Tree down on Long Creek Road and Old Highway 18 south of Dover_ blocking most of both lanes. Exact time of fallen tree unknown. Time is report received.",
+      "lat": 36.41,
+      "lon": -87.85,
+      "ugc": "TNC161",
+      "ugc_name": "Stewart",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=OHX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -888,7 +934,7 @@
       "wfo": "OHX",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-29T17:46:02Z"
+      "generated_utc": "2026-11-30T22:28:19Z"
     },
     "primary_links": [
       {
