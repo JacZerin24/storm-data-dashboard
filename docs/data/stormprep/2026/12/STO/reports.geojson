@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "schema_version": "0.2.4",
+    "year": 2026,
+    "month": 12,
+    "wfo": "STO",
+    "start_utc": "2026-12-01T00:00:00Z",
+    "end_utc": "2027-01-01T00:00:00Z",
+    "generated_utc": "2026-12-02T06:51:29Z",
+    "mode": "storm_data_prep",
+    "public_release_status": "public-source-derived",
+    "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
+    "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
+    "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=STO&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-STO-1",
+      "properties": {
+        "report_id": "iem-lsr-STO-1",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612011400",
+        "standard_time_display": "2026-12-01 06:00 PST",
+        "wfo": "STO",
+        "county_or_zone": "Alpine",
+        "city": "1 S Kirkwood Meadows",
+        "state": "CA",
+        "magnitude": 3.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Kirkwood Ski Resort measured 3 inches of snow over 48 hours."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.07,
+          38.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-STO-2",
+      "properties": {
+        "report_id": "iem-lsr-STO-2",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612011700",
+        "standard_time_display": "2026-12-01 09:00 PST",
+        "wfo": "STO",
+        "county_or_zone": "Nevada",
+        "city": "1 E Soda Springs",
+        "state": "CA",
+        "magnitude": 1.5,
+        "magnitude_units": null,
+        "source": "Co-Op Observer",
+        "event_narrative": "UC Berkeley Central Sierra Snow lab measured 1.5 inches of snow over 48 hours."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.37,
+          39.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-STO-3",
+      "properties": {
+        "report_id": "iem-lsr-STO-3",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612011700",
+        "standard_time_display": "2026-12-01 09:00 PST",
+        "wfo": "STO",
+        "county_or_zone": "Placer",
+        "city": "1 W Donner Peak",
+        "state": "CA",
+        "magnitude": 4.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Sugar Bowl Ski Resort measured 4 inches of snow over 48 hours at the summit and 1 inch at the base."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.33,
+          39.31
+        ]
+      }
+    }
+  ]
+}

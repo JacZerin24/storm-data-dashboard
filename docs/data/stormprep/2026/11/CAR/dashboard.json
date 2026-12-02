@@ -6,7 +6,7 @@
     "wfo": "CAR",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-11-30T22:27:32Z",
+    "generated_utc": "2026-12-02T06:51:54Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,15 @@
     "year": 2026,
     "month": 11,
     "wfo": "CAR",
-    "total_candidate_reports": 11,
-    "mapped_candidate_reports": 11,
+    "total_candidate_reports": 13,
+    "mapped_candidate_reports": 13,
     "candidate_report_counts": {
       "other": 9,
-      "thunderstorm_wind": 2
+      "thunderstorm_wind": 4
     },
     "candidate_report_type_counts": {
       "FREEZING RAIN": 9,
-      "NON-TSTM WND DMG": 1,
+      "NON-TSTM WND DMG": 3,
       "NON-TSTM WND GST": 1
     },
     "nws_api_alert_count": 0,
@@ -289,6 +289,50 @@
       "ugc": "MEC009",
       "ugc_name": "Hancock",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=CAR&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-CAR-12",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611301544",
+      "standard_time_display": "2026-11-30 10:44 EST",
+      "standard_time_zone": "EST",
+      "wfo": "CAR",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 SW Blue Hill",
+      "county": "Hancock",
+      "state": "ME",
+      "source": "911 Call Center",
+      "remark": "Tree down/ unknown size.",
+      "lat": 44.4,
+      "lon": -68.61,
+      "ugc": "MEC009",
+      "ugc_name": "Hancock",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=CAR&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-CAR-13",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202611301902",
+      "standard_time_display": "2026-11-30 14:02 EST",
+      "standard_time_zone": "EST",
+      "wfo": "CAR",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 NW Stonington",
+      "county": "Hancock",
+      "state": "ME",
+      "source": "Utility Company",
+      "remark": "tree down.",
+      "lat": 44.17,
+      "lon": -68.69,
+      "ugc": "MEC009",
+      "ugc_name": "Hancock",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=CAR&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -297,7 +341,7 @@
       "wfo": "CAR",
       "start_utc": "2026-11-01T00:00:00Z",
       "end_utc": "2026-12-01T00:00:00Z",
-      "generated_utc": "2026-11-30T22:27:33Z"
+      "generated_utc": "2026-12-02T06:51:55Z"
     },
     "primary_links": [
       {
