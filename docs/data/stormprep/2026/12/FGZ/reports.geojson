@@ -7,12 +7,195 @@
     "wfo": "FGZ",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-02T06:50:24Z",
+    "generated_utc": "2026-12-03T11:26:14Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGZ&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGZ-1",
+      "properties": {
+        "report_id": "iem-lsr-FGZ-1",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612020315",
+        "standard_time_display": "2026-12-01 20:15 MST",
+        "wfo": "FGZ",
+        "county_or_zone": "Yavapai",
+        "city": "1 SW Cottonwood-Verde V",
+        "state": "AZ",
+        "magnitude": 0.7,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Pea to dime size hail reported with enough to cover the ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.01,
+          34.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGZ-2",
+      "properties": {
+        "report_id": "iem-lsr-FGZ-2",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612021100",
+        "standard_time_display": "2026-12-02 04:00 MST",
+        "wfo": "FGZ",
+        "county_or_zone": "Yavapai",
+        "city": "6 E Cordes Junction",
+        "state": "AZ",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "The Sycamore Creek gauge (SNDA3) near Dugas reported a rise of about 4.5 feet in 1 hour."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.01,
+          34.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGZ-3",
+      "properties": {
+        "report_id": "iem-lsr-FGZ-3",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612022000",
+        "standard_time_display": "2026-12-02 13:00 MST",
+        "wfo": "FGZ",
+        "county_or_zone": "Coconino",
+        "city": "3 W Downtown Flagstaff",
+        "state": "AZ",
+        "magnitude": 1.8,
+        "magnitude_units": null,
+        "source": "NWS Employee",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.69,
+          35.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGZ-4",
+      "properties": {
+        "report_id": "iem-lsr-FGZ-4",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612022008",
+        "standard_time_display": "2026-12-02 13:08 MST",
+        "wfo": "FGZ",
+        "county_or_zone": "Coconino",
+        "city": "2 N Downtown Flagstaff",
+        "state": "AZ",
+        "magnitude": 2.5,
+        "magnitude_units": null,
+        "source": "NWS Employee",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.67,
+          35.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGZ-5",
+      "properties": {
+        "report_id": "iem-lsr-FGZ-5",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612030000",
+        "standard_time_display": "2026-12-02 17:00 MST",
+        "wfo": "FGZ",
+        "county_or_zone": "Coconino",
+        "city": "Bellemont (NWS Flagstaf",
+        "state": "AZ",
+        "magnitude": 1.5,
+        "magnitude_units": null,
+        "source": "Official NWS Obs",
+        "event_narrative": "The daily snow measurement at 5PM MST was 1.5 inches."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.82,
+          35.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGZ-6",
+      "properties": {
+        "report_id": "iem-lsr-FGZ-6",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612030000",
+        "standard_time_display": "2026-12-02 17:00 MST",
+        "wfo": "FGZ",
+        "county_or_zone": "Coconino",
+        "city": "1 SW Flagstaff Airport",
+        "state": "AZ",
+        "magnitude": 2.0,
+        "magnitude_units": null,
+        "source": "Official NWS Obs",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.68,
+          35.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGZ-7",
+      "properties": {
+        "report_id": "iem-lsr-FGZ-7",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612030230",
+        "standard_time_display": "2026-12-02 19:30 MST",
+        "wfo": "FGZ",
+        "county_or_zone": "Apache",
+        "city": "2 E Alpine",
+        "state": "AZ",
+        "magnitude": 2.0,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Trained spotter estimated 2 inches of snow. Some melting was possible before this estimate. Light snow ongoing at time of measurement."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.11,
+          33.85
+        ]
+      }
+    }
+  ]
 }

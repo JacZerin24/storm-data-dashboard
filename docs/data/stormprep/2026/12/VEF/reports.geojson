@@ -7,7 +7,7 @@
     "wfo": "VEF",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-02T06:51:36Z",
+    "generated_utc": "2026-12-03T11:27:15Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -246,6 +246,110 @@
         "coordinates": [
           -117.12,
           34.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-VEF-10",
+      "properties": {
+        "report_id": "iem-lsr-VEF-10",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612020623",
+        "standard_time_display": "2026-12-01 23:23 MST",
+        "wfo": "VEF",
+        "county_or_zone": "Mohave",
+        "city": "3 S Hualapai Peak",
+        "state": "AZ",
+        "magnitude": 60.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Moss Basin RAWS sensor measured a single wind gust of 60 mph. QMBA3."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.89,
+          35.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-VEF-11",
+      "properties": {
+        "report_id": "iem-lsr-VEF-11",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612020651",
+        "standard_time_display": "2026-12-01 22:51 PST",
+        "wfo": "VEF",
+        "county_or_zone": "San Bernardino",
+        "city": "9 SE Cima",
+        "state": "CA",
+        "magnitude": 62.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Mid Hills RAWS sensor measured a single wind gust of 62 mph. MDHC1."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.41,
+          35.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-VEF-12",
+      "properties": {
+        "report_id": "iem-lsr-VEF-12",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612020700",
+        "standard_time_display": "2026-12-02 00:00 MST",
+        "wfo": "VEF",
+        "county_or_zone": "Mohave",
+        "city": "5 E New Kingman-Butler",
+        "state": "AZ",
+        "magnitude": 60.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "Kingman ASOS measured a single gust of 60 mph. KIGM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.93,
+          35.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-VEF-13",
+      "properties": {
+        "report_id": "iem-lsr-VEF-13",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612021430",
+        "standard_time_display": "2026-12-02 06:30 PST",
+        "wfo": "VEF",
+        "county_or_zone": "Clark",
+        "city": "3 E Red Rock Canyon",
+        "state": "NV",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "NWS Employee",
+        "event_narrative": "Rocks and debris covering NV-159 near the BLM fire station cutoff."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.39,
+          36.14
         ]
       }
     }
