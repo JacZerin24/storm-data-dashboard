@@ -7,7 +7,7 @@
     "wfo": "FGZ",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-03T11:26:14Z",
+    "generated_utc": "2026-12-04T17:54:31Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -176,6 +176,58 @@
       "id": "iem-lsr-FGZ-7",
       "properties": {
         "report_id": "iem-lsr-FGZ-7",
+        "report_type": "FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612030115",
+        "standard_time_display": "2026-12-02 18:15 MST",
+        "wfo": "FGZ",
+        "county_or_zone": "Yavapai",
+        "city": "Page Springs",
+        "state": "AZ",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "Stream gauge Oak Creek at Cornville (OACA3) measured a rise of 6 feet over a duration of 6 hours. Water level was above minor flood stage (8 feet) between 615-830 PM MST_ with a crest of 8.41 ft at 7 PM MST."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.89,
+          34.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGZ-8",
+      "properties": {
+        "report_id": "iem-lsr-FGZ-8",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612030200",
+        "standard_time_display": "2026-12-02 19:00 MST",
+        "wfo": "FGZ",
+        "county_or_zone": "Coconino",
+        "city": "1 E Forest Lakes",
+        "state": "AZ",
+        "magnitude": 5.0,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.79,
+          34.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGZ-9",
+      "properties": {
+        "report_id": "iem-lsr-FGZ-9",
         "report_type": "SNOW",
         "event_category": "winter",
         "valid_utc": "202612030230",

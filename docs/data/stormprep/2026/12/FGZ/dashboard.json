@@ -6,7 +6,7 @@
     "wfo": "FGZ",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-03T11:26:14Z",
+    "generated_utc": "2026-12-04T17:54:31Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,17 +17,18 @@
     "year": 2026,
     "month": 12,
     "wfo": "FGZ",
-    "total_candidate_reports": 7,
-    "mapped_candidate_reports": 7,
+    "total_candidate_reports": 9,
+    "mapped_candidate_reports": 9,
     "candidate_report_counts": {
-      "flooding": 1,
+      "flooding": 2,
       "hail": 1,
-      "winter": 5
+      "winter": 6
     },
     "candidate_report_type_counts": {
       "FLASH FLOOD": 1,
+      "FLOOD": 1,
       "HAIL": 1,
-      "SNOW": 5
+      "SNOW": 6
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -184,6 +185,50 @@
     {
       "report_id": "iem-lsr-FGZ-7",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612030115",
+      "standard_time_display": "2026-12-02 18:15 MST",
+      "standard_time_zone": "MST",
+      "wfo": "FGZ",
+      "report_type": "FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "Page Springs",
+      "county": "Yavapai",
+      "state": "AZ",
+      "source": "Other Federal",
+      "remark": "Stream gauge Oak Creek at Cornville (OACA3) measured a rise of 6 feet over a duration of 6 hours. Water level was above minor flood stage (8 feet) between 615-830 PM MST_ with a crest of 8.41 ft at 7 PM MST.",
+      "lat": 34.76,
+      "lon": -111.89,
+      "ugc": "AZC025",
+      "ugc_name": "Yavapai",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGZ&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-FGZ-8",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612030200",
+      "standard_time_display": "2026-12-02 19:00 MST",
+      "standard_time_zone": "MST",
+      "wfo": "FGZ",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 5.0,
+      "magnitude_qualifier": null,
+      "city": "1 E Forest Lakes",
+      "county": "Coconino",
+      "state": "AZ",
+      "source": "Trained Spotter",
+      "remark": "&&",
+      "lat": 34.34,
+      "lon": -110.79,
+      "ugc": "AZC005",
+      "ugc_name": "Coconino",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGZ&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-FGZ-9",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612030230",
       "standard_time_display": "2026-12-02 19:30 MST",
       "standard_time_zone": "MST",
@@ -210,7 +255,7 @@
       "wfo": "FGZ",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-03T11:26:14Z"
+      "generated_utc": "2026-12-04T17:54:31Z"
     },
     "primary_links": [
       {
