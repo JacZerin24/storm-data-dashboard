@@ -6,7 +6,7 @@
     "wfo": "ILX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-04T17:54:43Z",
+    "generated_utc": "2026-12-05T17:55:42Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,10 +17,14 @@
     "year": 2026,
     "month": 12,
     "wfo": "ILX",
-    "total_candidate_reports": 0,
-    "mapped_candidate_reports": 0,
-    "candidate_report_counts": {},
-    "candidate_report_type_counts": {},
+    "total_candidate_reports": 3,
+    "mapped_candidate_reports": 3,
+    "candidate_report_counts": {
+      "other": 3
+    },
+    "candidate_report_type_counts": {
+      "RAIN": 3
+    },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
@@ -40,14 +44,81 @@
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=ILX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ],
-  "candidate_reports": [],
+  "candidate_reports": [
+    {
+      "report_id": "iem-lsr-ILX-1",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612011500",
+      "standard_time_display": "2026-12-01 09:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "ILX",
+      "report_type": "RAIN",
+      "event_category": "other",
+      "magnitude": 1.32,
+      "magnitude_qualifier": null,
+      "city": "1 E Casey",
+      "county": "Clark",
+      "state": "IL",
+      "source": "Mesonet",
+      "remark": "Observation Site ID: COOPCASI2 Data Provider: Synoptic (COOPB)",
+      "lat": 39.3,
+      "lon": -87.97,
+      "ugc": "ILC023",
+      "ugc_name": "Clark",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=ILX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-ILX-2",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612041500",
+      "standard_time_display": "2026-12-04 09:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "ILX",
+      "report_type": "RAIN",
+      "event_category": "other",
+      "magnitude": 1.32,
+      "magnitude_qualifier": null,
+      "city": "1 E Casey",
+      "county": "Clark",
+      "state": "IL",
+      "source": "Mesonet",
+      "remark": "Observation Site ID: COOPCASI2 Data Provider: Synoptic (COOPB)",
+      "lat": 39.3,
+      "lon": -87.97,
+      "ugc": "ILC023",
+      "ugc_name": "Clark",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=ILX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-ILX-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612041500",
+      "standard_time_display": "2026-12-04 09:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "ILX",
+      "report_type": "RAIN",
+      "event_category": "other",
+      "magnitude": 1.45,
+      "magnitude_qualifier": null,
+      "city": "Beecher City",
+      "county": "Effingham",
+      "state": "IL",
+      "source": "Mesonet",
+      "remark": "&&",
+      "lat": 39.19,
+      "lon": -88.79,
+      "ugc": "ILC049",
+      "ugc_name": "Effingham",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=ILX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    }
+  ],
   "product_collections": {
     "metadata": {
       "schema_version": "0.2.4",
       "wfo": "ILX",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-04T17:54:43Z"
+      "generated_utc": "2026-12-05T17:55:42Z"
     },
     "primary_links": [
       {

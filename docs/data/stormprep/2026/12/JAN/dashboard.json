@@ -6,7 +6,7 @@
     "wfo": "JAN",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-04T17:54:44Z",
+    "generated_utc": "2026-12-05T17:55:44Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,14 +17,16 @@
     "year": 2026,
     "month": 12,
     "wfo": "JAN",
-    "total_candidate_reports": 10,
-    "mapped_candidate_reports": 10,
+    "total_candidate_reports": 12,
+    "mapped_candidate_reports": 12,
     "candidate_report_counts": {
+      "flooding": 1,
       "thunderstorm_wind": 2,
-      "tornado": 8
+      "tornado": 9
     },
     "candidate_report_type_counts": {
-      "TORNADO": 8,
+      "FLASH FLOOD": 1,
+      "TORNADO": 9,
       "TSTM WND DMG": 2
     },
     "nws_api_alert_count": 0,
@@ -162,6 +164,28 @@
     {
       "report_id": "iem-lsr-JAN-6",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612041251",
+      "standard_time_display": "2026-12-04 06:51 CST",
+      "standard_time_zone": "CST",
+      "wfo": "JAN",
+      "report_type": "TORNADO",
+      "event_category": "tornado",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 SW Clinton",
+      "county": "Hinds",
+      "state": "MS",
+      "source": "NWS Storm Survey",
+      "remark": "This tornado started just to the southwest of the Old Vineyard neighborhood and impacted multiple homes in that neighborhood before crossing Springridge road_ crossing I-20 and finally dissipating just beyond Highway 80 near the Wal-Mart. Dozens of homes sustained minor to moderate roof damage with a handful of homes having a sizable section of the roof more heavily damaged and partially torn off. Numerous trees were snapped and uprooted in the neighborhood with several homes heavily damaged by trees falling into them. Several vehicles were damaged by large limbs or downed trees. Many wooden fences were down or damaged as well. As the tornado neared Springridge road_ it began to weaken some. As it crossed Springridge road_ a power pole was snapped and other lines were downed. Some minor roof damage was done to two hotel buildings. The tornado continued to gradually weaken as it crossed I-20 with mainly some tree damage noted. The tornado dissipated near the Wal-Mart just beyond Highway 80 with minor damage to some fences and trees. The maximum wind speed was 105 mph. The width was 300 yards. The length was 3.2 miles.",
+      "lat": 32.31,
+      "lon": -90.35,
+      "ugc": "MSC049",
+      "ugc_name": "Hinds",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-JAN-7",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612041253",
       "standard_time_display": "2026-12-04 06:53 CST",
       "standard_time_zone": "CST",
@@ -182,7 +206,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-7",
+      "report_id": "iem-lsr-JAN-8",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612041355",
       "standard_time_display": "2026-12-04 07:55 CST",
@@ -204,7 +228,29 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-8",
+      "report_id": "iem-lsr-JAN-9",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612041530",
+      "standard_time_display": "2026-12-04 09:30 CST",
+      "standard_time_zone": "CST",
+      "wfo": "JAN",
+      "report_type": "FLASH FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "3 SW Jackson",
+      "county": "Hinds",
+      "state": "MS",
+      "source": "Broadcast Media",
+      "remark": "&&",
+      "lat": 32.27,
+      "lon": -90.23,
+      "ugc": "MSC049",
+      "ugc_name": "Hinds",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-JAN-10",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612041600",
       "standard_time_display": "2026-12-04 10:00 CST",
@@ -226,7 +272,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-9",
+      "report_id": "iem-lsr-JAN-11",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612041608",
       "standard_time_display": "2026-12-04 10:08 CST",
@@ -248,7 +294,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-10",
+      "report_id": "iem-lsr-JAN-12",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612041618",
       "standard_time_display": "2026-12-04 10:18 CST",
@@ -276,7 +322,7 @@
       "wfo": "JAN",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-04T17:54:44Z"
+      "generated_utc": "2026-12-05T17:55:44Z"
     },
     "primary_links": [
       {

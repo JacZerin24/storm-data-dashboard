@@ -7,12 +7,117 @@
     "wfo": "TAE",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-04T17:55:19Z",
+    "generated_utc": "2026-12-05T17:56:18Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=TAE&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-1",
+      "properties": {
+        "report_id": "iem-lsr-TAE-1",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202612042112",
+        "standard_time_display": "2026-12-04 16:12 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Early",
+        "city": "2 NE Saffold",
+        "state": "GA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Numerous pictures and video of a rotating wall cloud in the area with a brief TDS (tornadic debris signature) appearing on radar. Likely a brief tornado touchdown. No damage reported so far."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.02,
+          31.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-2",
+      "properties": {
+        "report_id": "iem-lsr-TAE-2",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202612042217",
+        "standard_time_display": "2026-12-04 17:17 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Early",
+        "city": "5 NE Hentown",
+        "state": "GA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Tornadic debris signature (TDS) on radar with a corresponding picture of a wall cloud from this area. There was likely a brief tornado touchdown in this rural area based on the TDS with no damage reported so far."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.8,
+          31.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-3",
+      "properties": {
+        "report_id": "iem-lsr-TAE-3",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202612050336",
+        "standard_time_display": "2026-12-04 22:36 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Madison",
+        "city": "2 NE Cherry Lake",
+        "state": "FL",
+        "magnitude": 7.43,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Rainfall total of 7.43 inches at the Cherry Lake Weatherstem_ most of which fell within a few hours."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.41,
+          30.61
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-4",
+      "properties": {
+        "report_id": "iem-lsr-TAE-4",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612050345",
+        "standard_time_display": "2026-12-04 22:45 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Madison",
+        "city": "Cherry Lake",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "social media report of water over roadways_ washed out roads_ and ditches flooded in the Cherry Lake area."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.43,
+          30.58
+        ]
+      }
+    }
+  ]
 }

@@ -6,7 +6,7 @@
     "wfo": "AFC",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-04T17:54:09Z",
+    "generated_utc": "2026-12-05T17:55:07Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,10 +17,16 @@
     "year": 2026,
     "month": 12,
     "wfo": "AFC",
-    "total_candidate_reports": 0,
-    "mapped_candidate_reports": 0,
-    "candidate_report_counts": {},
-    "candidate_report_type_counts": {},
+    "total_candidate_reports": 3,
+    "mapped_candidate_reports": 3,
+    "candidate_report_counts": {
+      "thunderstorm_wind": 1,
+      "winter": 2
+    },
+    "candidate_report_type_counts": {
+      "NON-TSTM WND GST": 1,
+      "SNOW": 2
+    },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
@@ -40,14 +46,81 @@
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=AFC&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ],
-  "candidate_reports": [],
+  "candidate_reports": [
+    {
+      "report_id": "iem-lsr-AFC-1",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612020000",
+      "standard_time_display": "2026-12-01 15:00 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AFC",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 10.0,
+      "magnitude_qualifier": null,
+      "city": "Turnagain Pass",
+      "county": "Kenai Peninsula",
+      "state": "AK",
+      "source": "Mesonet",
+      "remark": "24 Hour estimate between 3:00 PM Nov 30 and 3:00 PM Dec 1 from Turnagain Pass Snotel. Most of the snowfall was observed between 10:00 PM Nov 30 and 1:00 PM Dec 1.",
+      "lat": 60.8,
+      "lon": -149.19,
+      "ugc": "AKC122",
+      "ugc_name": "Kenai Peninsula",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AFC-2",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612032300",
+      "standard_time_display": "2026-12-03 14:00 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AFC",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 7.0,
+      "magnitude_qualifier": null,
+      "city": "Turnagain Pass",
+      "county": "Kenai Peninsula",
+      "state": "AK",
+      "source": "Mesonet",
+      "remark": "24 Hour estimate between 2:00 PM Dec 2 and 2:00 PM Dec 3 from Turnagain Pass Snotel. Most of the snowfall was observed between 12:00 AM and 1:00 PM on Dec 3.",
+      "lat": 60.8,
+      "lon": -149.19,
+      "ugc": "AKC122",
+      "ugc_name": "Kenai Peninsula",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AFC-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612050109",
+      "standard_time_display": "2026-12-04 16:09 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AFC",
+      "report_type": "NON-TSTM WND GST",
+      "event_category": "thunderstorm_wind",
+      "magnitude": 77.0,
+      "magnitude_qualifier": null,
+      "city": "Shemya",
+      "county": "Aleutians West",
+      "state": "AK",
+      "source": "ASOS/AWOS",
+      "remark": "&&",
+      "lat": 52.72,
+      "lon": 174.12,
+      "ugc": "AKC016",
+      "ugc_name": "Aleutians West",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    }
+  ],
   "product_collections": {
     "metadata": {
       "schema_version": "0.2.4",
       "wfo": "AFC",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-04T17:54:09Z"
+      "generated_utc": "2026-12-05T17:55:08Z"
     },
     "primary_links": [
       {
