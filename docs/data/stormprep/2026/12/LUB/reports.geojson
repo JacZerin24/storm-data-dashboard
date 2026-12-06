@@ -7,12 +7,611 @@
     "wfo": "LUB",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-05T17:55:50Z",
+    "generated_utc": "2026-12-06T17:50:41Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LUB&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-1",
+      "properties": {
+        "report_id": "iem-lsr-LUB-1",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612052107",
+        "standard_time_display": "2026-12-05 15:07 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Cottle",
+        "city": "10 S Paducah",
+        "state": "TX",
+        "magnitude": 1.75,
+        "magnitude_units": null,
+        "source": "Co-Op Observer",
+        "event_narrative": "Time estimated by radar."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.38,
+          33.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-2",
+      "properties": {
+        "report_id": "iem-lsr-LUB-2",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060133",
+        "standard_time_display": "2026-12-05 18:33 MST",
+        "wfo": "LUB",
+        "county_or_zone": "Yoakum",
+        "city": "7 NE Higginbotham",
+        "state": "TX",
+        "magnitude": 63.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Measured by Denver City Mesonet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.94,
+          32.99
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-3",
+      "properties": {
+        "report_id": "iem-lsr-LUB-3",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060138",
+        "standard_time_display": "2026-12-05 18:38 MST",
+        "wfo": "LUB",
+        "county_or_zone": "Bailey",
+        "city": "1 SW Muleshoe",
+        "state": "TX",
+        "magnitude": 66.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Muleshoe WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.74,
+          34.21
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-4",
+      "properties": {
+        "report_id": "iem-lsr-LUB-4",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060150",
+        "standard_time_display": "2026-12-05 18:50 MST",
+        "wfo": "LUB",
+        "county_or_zone": "Lamb",
+        "city": "9 N Sudan",
+        "state": "TX",
+        "magnitude": 61.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Earth WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.56,
+          34.19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-5",
+      "properties": {
+        "report_id": "iem-lsr-LUB-5",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060152",
+        "standard_time_display": "2026-12-05 18:52 MST",
+        "wfo": "LUB",
+        "county_or_zone": "Cochran",
+        "city": "8 SW Sundown",
+        "state": "TX",
+        "magnitude": 61.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Sundown WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.61,
+          33.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-6",
+      "properties": {
+        "report_id": "iem-lsr-LUB-6",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060210",
+        "standard_time_display": "2026-12-05 19:10 MST",
+        "wfo": "LUB",
+        "county_or_zone": "Hockley",
+        "city": "4 S Levelland",
+        "state": "TX",
+        "magnitude": 62.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Levelland WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.36,
+          33.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-7",
+      "properties": {
+        "report_id": "iem-lsr-LUB-7",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060213",
+        "standard_time_display": "2026-12-05 19:13 MST",
+        "wfo": "LUB",
+        "county_or_zone": "Hockley",
+        "city": "4 S Levelland",
+        "state": "TX",
+        "magnitude": 64.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Levelland WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.36,
+          33.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-8",
+      "properties": {
+        "report_id": "iem-lsr-LUB-8",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060222",
+        "standard_time_display": "2026-12-05 19:22 MST",
+        "wfo": "LUB",
+        "county_or_zone": "Hockley",
+        "city": "Smyer",
+        "state": "TX",
+        "magnitude": 65.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Smyer WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.17,
+          33.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-9",
+      "properties": {
+        "report_id": "iem-lsr-LUB-9",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060226",
+        "standard_time_display": "2026-12-05 19:26 MST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "1 NE Wolfforth",
+        "state": "TX",
+        "magnitude": 66.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Wolfforth WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.01,
+          33.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-10",
+      "properties": {
+        "report_id": "iem-lsr-LUB-10",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060231",
+        "standard_time_display": "2026-12-05 19:31 MST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "2 NW Reese Center",
+        "state": "TX",
+        "magnitude": 64.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Reese WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.05,
+          33.61
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-11",
+      "properties": {
+        "report_id": "iem-lsr-LUB-11",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060234",
+        "standard_time_display": "2026-12-05 20:34 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "5 E Reese Center",
+        "state": "TX",
+        "magnitude": 64.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Lubbock 6WSW WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.94,
+          33.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-12",
+      "properties": {
+        "report_id": "iem-lsr-LUB-12",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060235",
+        "standard_time_display": "2026-12-05 20:35 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Lynn",
+        "city": "New Home",
+        "state": "TX",
+        "magnitude": 60.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "New Home WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.91,
+          33.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-13",
+      "properties": {
+        "report_id": "iem-lsr-LUB-13",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060237",
+        "standard_time_display": "2026-12-05 20:37 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "3 W Lubbock",
+        "state": "TX",
+        "magnitude": 64.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Lubbock 3WNW WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.9,
+          33.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-14",
+      "properties": {
+        "report_id": "iem-lsr-LUB-14",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060240",
+        "standard_time_display": "2026-12-05 20:40 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "4 S Lubbock",
+        "state": "TX",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Broadcast Media",
+        "event_narrative": "Reports of powerlines down resulting in loss of power in the area."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.87,
+          33.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-15",
+      "properties": {
+        "report_id": "iem-lsr-LUB-15",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060242",
+        "standard_time_display": "2026-12-05 20:42 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "4 SE Lubbock",
+        "state": "TX",
+        "magnitude": 61.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Lubbock 4SE WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.81,
+          33.54
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-16",
+      "properties": {
+        "report_id": "iem-lsr-LUB-16",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060252",
+        "standard_time_display": "2026-12-05 20:52 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "2 NE Slaton",
+        "state": "TX",
+        "magnitude": 61.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Slaton WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.62,
+          33.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-17",
+      "properties": {
+        "report_id": "iem-lsr-LUB-17",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060253",
+        "standard_time_display": "2026-12-05 20:53 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "1 NW Lubbock Int. Airpo",
+        "state": "TX",
+        "magnitude": 68.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.82,
+          33.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-18",
+      "properties": {
+        "report_id": "iem-lsr-LUB-18",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060253",
+        "standard_time_display": "2026-12-05 20:53 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "1 NW Lubbock Int. Airpo",
+        "state": "TX",
+        "magnitude": 68.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.82,
+          33.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-19",
+      "properties": {
+        "report_id": "iem-lsr-LUB-19",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060255",
+        "standard_time_display": "2026-12-05 20:55 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Lubbock",
+        "city": "6 NW Idalou",
+        "state": "TX",
+        "magnitude": 67.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "New Deal WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.73,
+          33.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-20",
+      "properties": {
+        "report_id": "iem-lsr-LUB-20",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060310",
+        "standard_time_display": "2026-12-05 21:10 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Crosby",
+        "city": "1 SE Ralls",
+        "state": "TX",
+        "magnitude": 72.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Ralls WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.38,
+          33.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-21",
+      "properties": {
+        "report_id": "iem-lsr-LUB-21",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060334",
+        "standard_time_display": "2026-12-05 21:34 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Dickens",
+        "city": "3 NW Mcadoo",
+        "state": "TX",
+        "magnitude": 63.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "McAdoo WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.04,
+          33.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-22",
+      "properties": {
+        "report_id": "iem-lsr-LUB-22",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060336",
+        "standard_time_display": "2026-12-05 21:36 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Dickens",
+        "city": "3 NW Mcadoo",
+        "state": "TX",
+        "magnitude": 70.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "McAdoo WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.04,
+          33.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LUB-23",
+      "properties": {
+        "report_id": "iem-lsr-LUB-23",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612060352",
+        "standard_time_display": "2026-12-05 21:52 CST",
+        "wfo": "LUB",
+        "county_or_zone": "Motley",
+        "city": "5 SW Matador",
+        "state": "TX",
+        "magnitude": 79.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Matador WTM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.9,
+          33.99
+        ]
+      }
+    }
+  ]
 }

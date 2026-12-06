@@ -7,12 +7,65 @@
     "wfo": "FGF",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-05T17:55:30Z",
+    "generated_utc": "2026-12-06T17:50:10Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGF-1",
+      "properties": {
+        "report_id": "iem-lsr-FGF-1",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612061410",
+        "standard_time_display": "2026-12-06 08:10 CST",
+        "wfo": "FGF",
+        "county_or_zone": "Kittson",
+        "city": "7 NE Karlstad",
+        "state": "MN",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.42,
+          48.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-FGF-2",
+      "properties": {
+        "report_id": "iem-lsr-FGF-2",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612061517",
+        "standard_time_display": "2026-12-06 09:17 CST",
+        "wfo": "FGF",
+        "county_or_zone": "Red Lake",
+        "city": "1 E Red Lake Falls",
+        "state": "MN",
+        "magnitude": 0.2,
+        "magnitude_units": null,
+        "source": "Emergency Mngr",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.26,
+          47.89
+        ]
+      }
+    }
+  ]
 }

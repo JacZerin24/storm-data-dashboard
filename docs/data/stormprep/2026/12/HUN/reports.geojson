@@ -7,12 +7,39 @@
     "wfo": "HUN",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-05T17:55:40Z",
+    "generated_utc": "2026-12-06T17:50:27Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HUN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HUN-1",
+      "properties": {
+        "report_id": "iem-lsr-HUN-1",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612061615",
+        "standard_time_display": "2026-12-06 10:15 CST",
+        "wfo": "HUN",
+        "county_or_zone": "Franklin",
+        "city": "1 NE Russellville",
+        "state": "AL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Emergency Mngr",
+        "event_narrative": "Home flooded on Auburn Street. Female had to be removed from the home."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.71,
+          34.52
+        ]
+      }
+    }
+  ]
 }
