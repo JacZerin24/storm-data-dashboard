@@ -7,12 +7,169 @@
     "wfo": "OKX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-06T17:50:54Z",
+    "generated_utc": "2026-12-07T22:48:12Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=OKX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OKX-1",
+      "properties": {
+        "report_id": "iem-lsr-OKX-1",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612071030",
+        "standard_time_display": "2026-12-07 05:30 EST",
+        "wfo": "OKX",
+        "county_or_zone": "Nassau",
+        "city": "2 S Freeport",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "Tidal gauge at Freeport reached moderate flood stage of 6.5 ft MLLW. It peaked at 6.78 ft MLLW from 612AM to 624AM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57,
+          40.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OKX-2",
+      "properties": {
+        "report_id": "iem-lsr-OKX-2",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612071709",
+        "standard_time_display": "2026-12-07 12:09 EST",
+        "wfo": "OKX",
+        "county_or_zone": "Orange",
+        "city": "Sarah Wells Trail",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Tree down on road."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.24,
+          41.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OKX-3",
+      "properties": {
+        "report_id": "iem-lsr-OKX-3",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612071712",
+        "standard_time_display": "2026-12-07 12:12 EST",
+        "wfo": "OKX",
+        "county_or_zone": "Orange",
+        "city": "2 S Harriman",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Tree on wires down over the roadway."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.14,
+          41.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OKX-4",
+      "properties": {
+        "report_id": "iem-lsr-OKX-4",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612071727",
+        "standard_time_display": "2026-12-07 12:27 EST",
+        "wfo": "OKX",
+        "county_or_zone": "Orange",
+        "city": "3 SW Fort Montgomery",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Tree Down on Palisades Interstate Parkway southbound north of Exit 19 - Seven Lakes Parkway (Highlands) right lane of 2 lanes blocked."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.03,
+          41.31
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OKX-5",
+      "properties": {
+        "report_id": "iem-lsr-OKX-5",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612071735",
+        "standard_time_display": "2026-12-07 12:35 EST",
+        "wfo": "OKX",
+        "county_or_zone": "Westchester",
+        "city": "White Plains Airport",
+        "state": "NY",
+        "magnitude": 60.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7,
+          41.06
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-OKX-6",
+      "properties": {
+        "report_id": "iem-lsr-OKX-6",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612071922",
+        "standard_time_display": "2026-12-07 14:22 EST",
+        "wfo": "OKX",
+        "county_or_zone": "Middlesex",
+        "city": "Westbrook",
+        "state": "CT",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Tree down on power lines_ blocking Toby Hill Road."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.45,
+          41.3
+        ]
+      }
+    }
+  ]
 }

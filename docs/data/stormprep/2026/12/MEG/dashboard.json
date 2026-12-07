@@ -6,7 +6,7 @@
     "wfo": "MEG",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-06T17:50:44Z",
+    "generated_utc": "2026-12-07T22:48:01Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,23 +17,27 @@
     "year": 2026,
     "month": 12,
     "wfo": "MEG",
-    "total_candidate_reports": 6,
-    "mapped_candidate_reports": 6,
+    "total_candidate_reports": 12,
+    "mapped_candidate_reports": 12,
     "candidate_report_counts": {
-      "flooding": 3,
-      "thunderstorm_wind": 3
+      "flooding": 5,
+      "thunderstorm_wind": 6,
+      "tornado": 1
     },
     "candidate_report_type_counts": {
-      "FLASH FLOOD": 3,
-      "TSTM WND DMG": 2,
-      "TSTM WND GST": 1
+      "FLASH FLOOD": 5,
+      "NON-TSTM WND DMG": 1,
+      "TORNADO": 1,
+      "TSTM WND DMG": 3,
+      "TSTM WND GST": 2
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
     "source_warnings": [
       "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=MEG&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-      "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+      "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+      "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
     ]
   },
   "sources": {
@@ -45,11 +49,34 @@
   },
   "source_warnings": [
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=MEG&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ],
   "candidate_reports": [
     {
       "report_id": "iem-lsr-MEG-1",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612060729",
+      "standard_time_display": "2026-12-06 01:29 CST",
+      "standard_time_zone": "CST",
+      "wfo": "MEG",
+      "report_type": "TSTM WND GST",
+      "event_category": "thunderstorm_wind",
+      "magnitude": 61.0,
+      "magnitude_qualifier": null,
+      "city": "2 SW Cardwell",
+      "county": "Dunklin",
+      "state": "MO",
+      "source": "Mesonet",
+      "remark": null,
+      "lat": 36.02,
+      "lon": -90.31,
+      "ugc": "MOC069",
+      "ugc_name": "Dunklin",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MEG-2",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612060729",
       "standard_time_display": "2026-12-06 01:29 CST",
@@ -71,7 +98,29 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MEG-2",
+      "report_id": "iem-lsr-MEG-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612061242",
+      "standard_time_display": "2026-12-06 06:42 CST",
+      "standard_time_zone": "CST",
+      "wfo": "MEG",
+      "report_type": "TORNADO",
+      "event_category": "tornado",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "3 W Aberdeen",
+      "county": "Monroe",
+      "state": "MS",
+      "source": "NWS Storm Survey",
+      "remark": "An EF1 tornado affected the west side of Aberdeen_ MS. Minor home damage was observed with numerous trees snapped and uprooted.",
+      "lat": 33.82,
+      "lon": -88.6,
+      "ugc": "MSC095",
+      "ugc_name": "Monroe",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MEG-4",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061243",
       "standard_time_display": "2026-12-06 06:43 CST",
@@ -93,7 +142,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MEG-3",
+      "report_id": "iem-lsr-MEG-5",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061244",
       "standard_time_display": "2026-12-06 06:44 CST",
@@ -115,7 +164,73 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MEG-4",
+      "report_id": "iem-lsr-MEG-6",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612061400",
+      "standard_time_display": "2026-12-06 08:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "MEG",
+      "report_type": "FLASH FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "3 SE Frayser",
+      "county": "Shelby",
+      "state": "TN",
+      "source": "Public",
+      "remark": "Flash flooding observed at Wales Ave and Jackson Ave. Stalled car in the intersection in approx 2 feet of water.",
+      "lat": 35.19,
+      "lon": -89.93,
+      "ugc": "TNC157",
+      "ugc_name": "Shelby",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MEG-7",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612061452",
+      "standard_time_display": "2026-12-06 08:52 CST",
+      "standard_time_zone": "CST",
+      "wfo": "MEG",
+      "report_type": "TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "4 N New Hamilton",
+      "county": "Monroe",
+      "state": "MS",
+      "source": "Law Enforcement",
+      "remark": "Two trees down on Pickle Road.",
+      "lat": 33.79,
+      "lon": -88.43,
+      "ugc": "MSC095",
+      "ugc_name": "Monroe",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MEG-8",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612061452",
+      "standard_time_display": "2026-12-06 08:52 CST",
+      "standard_time_zone": "CST",
+      "wfo": "MEG",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "4 N New Hamilton",
+      "county": "Monroe",
+      "state": "MS",
+      "source": "Law Enforcement",
+      "remark": "Two trees down on Pickle Road.",
+      "lat": 33.79,
+      "lon": -88.43,
+      "ugc": "MSC095",
+      "ugc_name": "Monroe",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MEG-9",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061518",
       "standard_time_display": "2026-12-06 09:18 CST",
@@ -137,7 +252,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MEG-5",
+      "report_id": "iem-lsr-MEG-10",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061556",
       "standard_time_display": "2026-12-06 09:56 CST",
@@ -159,7 +274,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MEG-6",
+      "report_id": "iem-lsr-MEG-11",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061642",
       "standard_time_display": "2026-12-06 10:42 CST",
@@ -179,6 +294,28 @@
       "ugc": "MSC141",
       "ugc_name": "Tishomingo",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MEG-12",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612061826",
+      "standard_time_display": "2026-12-06 12:26 CST",
+      "standard_time_zone": "CST",
+      "wfo": "MEG",
+      "report_type": "FLASH FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 NE New Hamilton",
+      "county": "Monroe",
+      "state": "MS",
+      "source": "Public",
+      "remark": "Fast-flowing water covering Center Hill Road. Road is impassable.",
+      "lat": 33.77,
+      "lon": -88.43,
+      "ugc": "MSC095",
+      "ugc_name": "Monroe",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MEG&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -187,7 +324,7 @@
       "wfo": "MEG",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-06T17:50:44Z"
+      "generated_utc": "2026-12-07T22:48:01Z"
     },
     "primary_links": [
       {

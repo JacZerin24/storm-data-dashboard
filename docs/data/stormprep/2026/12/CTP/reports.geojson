@@ -7,12 +7,143 @@
     "wfo": "CTP",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-06T17:50:00Z",
+    "generated_utc": "2026-12-07T22:47:18Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=CTP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CTP-1",
+      "properties": {
+        "report_id": "iem-lsr-CTP-1",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070951",
+        "standard_time_display": "2026-12-07 04:51 EST",
+        "wfo": "CTP",
+        "county_or_zone": "Clearfield",
+        "city": "3 N Rockton",
+        "state": "PA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Utility Company",
+        "event_narrative": "Tree and wires down in the 100 block of Flowing Well Road in Rockton."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.65,
+          41.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CTP-2",
+      "properties": {
+        "report_id": "iem-lsr-CTP-2",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070955",
+        "standard_time_display": "2026-12-07 04:55 EST",
+        "wfo": "CTP",
+        "county_or_zone": "Cambria",
+        "city": "1 N Geistown",
+        "state": "PA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Tree on wires 219 Timber Mtn Ln."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.87,
+          40.31
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CTP-3",
+      "properties": {
+        "report_id": "iem-lsr-CTP-3",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070958",
+        "standard_time_display": "2026-12-07 04:58 EST",
+        "wfo": "CTP",
+        "county_or_zone": "Cambria",
+        "city": "2 N Scalp Level",
+        "state": "PA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Tree down on roadway near the intersection of Industrial Park Road and Elton Road."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.83,
+          40.28
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CTP-4",
+      "properties": {
+        "report_id": "iem-lsr-CTP-4",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612071013",
+        "standard_time_display": "2026-12-07 05:13 EST",
+        "wfo": "CTP",
+        "county_or_zone": "Clearfield",
+        "city": "1 N Woodland",
+        "state": "PA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Large tree down on Barrett Road blocking the roadway near the interchange with US Route 322."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.38,
+          41.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CTP-5",
+      "properties": {
+        "report_id": "iem-lsr-CTP-5",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612071411",
+        "standard_time_display": "2026-12-07 09:11 EST",
+        "wfo": "CTP",
+        "county_or_zone": "Somerset",
+        "city": "3 SE Somerset",
+        "state": "PA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Emergency Mngr",
+        "event_narrative": "Numerous reports of trees and wires down across Somerset County."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.03,
+          39.98
+        ]
+      }
+    }
+  ]
 }

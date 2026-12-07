@@ -7,12 +7,65 @@
     "wfo": "DTX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-06T17:50:04Z",
+    "generated_utc": "2026-12-07T22:47:22Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=DTX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-DTX-1",
+      "properties": {
+        "report_id": "iem-lsr-DTX-1",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202612070117",
+        "standard_time_display": "2026-12-06 20:17 EST",
+        "wfo": "DTX",
+        "county_or_zone": "Wayne",
+        "city": "3 SW Canton",
+        "state": "MI",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "NWS Storm Survey",
+        "event_narrative": "Confirmed EF0 with max winds of 75 mph and path length of 0.5 mile. The period of the Tornado report was 1 minute."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.51,
+          42.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-DTX-2",
+      "properties": {
+        "report_id": "iem-lsr-DTX-2",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070118",
+        "standard_time_display": "2026-12-06 20:18 EST",
+        "wfo": "DTX",
+        "county_or_zone": "Wayne",
+        "city": "2 SW Canton",
+        "state": "MI",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Damage to shingles_ siding_ and several trees reported near the intersection of Geddes Rd and S Beck Rd."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.5,
+          42.28
+        ]
+      }
+    }
+  ]
 }

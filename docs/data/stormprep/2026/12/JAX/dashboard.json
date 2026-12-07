@@ -6,7 +6,7 @@
     "wfo": "JAX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-06T17:50:33Z",
+    "generated_utc": "2026-12-07T22:47:49Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,10 +17,14 @@
     "year": 2026,
     "month": 12,
     "wfo": "JAX",
-    "total_candidate_reports": 0,
-    "mapped_candidate_reports": 0,
-    "candidate_report_counts": {},
-    "candidate_report_type_counts": {},
+    "total_candidate_reports": 2,
+    "mapped_candidate_reports": 2,
+    "candidate_report_counts": {
+      "thunderstorm_wind": 2
+    },
+    "candidate_report_type_counts": {
+      "TSTM WND GST": 2
+    },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
@@ -40,14 +44,59 @@
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=JAX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ],
-  "candidate_reports": [],
+  "candidate_reports": [
+    {
+      "report_id": "iem-lsr-JAX-1",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612071906",
+      "standard_time_display": "2026-12-07 14:06 EST",
+      "standard_time_zone": "EST",
+      "wfo": "JAX",
+      "report_type": "TSTM WND GST",
+      "event_category": "thunderstorm_wind",
+      "magnitude": 40.0,
+      "magnitude_qualifier": null,
+      "city": "3 S Fort Caroline",
+      "county": "Duval",
+      "state": "FL",
+      "source": "ASOS/AWOS",
+      "remark": "Craig Airport in Jacksonville FL_ reported thunderstorm wind gust of 40mph. Observation Site ID: KCRG Data Provider: Synoptic (ASOS/AWOS)",
+      "lat": 30.34,
+      "lon": -81.51,
+      "ugc": "FLC031",
+      "ugc_name": "Duval",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-JAX-2",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612071910",
+      "standard_time_display": "2026-12-07 14:10 EST",
+      "standard_time_zone": "EST",
+      "wfo": "JAX",
+      "report_type": "TSTM WND GST",
+      "event_category": "thunderstorm_wind",
+      "magnitude": 42.0,
+      "magnitude_qualifier": null,
+      "city": "Fort Caroline",
+      "county": "Duval",
+      "state": "FL",
+      "source": "Mesonet",
+      "remark": "Reported thunderstorm wind gust of 42mph. Observation Site ID: 2106W Data Provider: Synoptic (WEATHERSTEM)",
+      "lat": 30.39,
+      "lon": -81.5,
+      "ugc": "FLC031",
+      "ugc_name": "Duval",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    }
+  ],
   "product_collections": {
     "metadata": {
       "schema_version": "0.2.4",
       "wfo": "JAX",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-06T17:50:33Z"
+      "generated_utc": "2026-12-07T22:47:49Z"
     },
     "primary_links": [
       {

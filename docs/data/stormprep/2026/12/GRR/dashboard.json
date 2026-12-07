@@ -6,7 +6,7 @@
     "wfo": "GRR",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-06T17:50:22Z",
+    "generated_utc": "2026-12-07T22:47:36Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,10 +17,14 @@
     "year": 2026,
     "month": 12,
     "wfo": "GRR",
-    "total_candidate_reports": 0,
-    "mapped_candidate_reports": 0,
-    "candidate_report_counts": {},
-    "candidate_report_type_counts": {},
+    "total_candidate_reports": 1,
+    "mapped_candidate_reports": 1,
+    "candidate_report_counts": {
+      "thunderstorm_wind": 1
+    },
+    "candidate_report_type_counts": {
+      "NON-TSTM WND DMG": 1
+    },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
@@ -40,14 +44,37 @@
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=GRR&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ],
-  "candidate_reports": [],
+  "candidate_reports": [
+    {
+      "report_id": "iem-lsr-GRR-1",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612070915",
+      "standard_time_display": "2026-12-07 03:15 CST",
+      "standard_time_zone": "CST",
+      "wfo": "GRR",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 W Kalamazoo",
+      "county": "Kalamazoo",
+      "state": "MI",
+      "source": "Broadcast Media",
+      "remark": "Tree fell on powerlines. Time estimated.",
+      "lat": 42.27,
+      "lon": -85.62,
+      "ugc": "MIC077",
+      "ugc_name": "Kalamazoo",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GRR&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    }
+  ],
   "product_collections": {
     "metadata": {
       "schema_version": "0.2.4",
       "wfo": "GRR",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-06T17:50:23Z"
+      "generated_utc": "2026-12-07T22:47:36Z"
     },
     "primary_links": [
       {

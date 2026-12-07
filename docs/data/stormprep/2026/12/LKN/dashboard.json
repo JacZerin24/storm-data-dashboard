@@ -6,7 +6,7 @@
     "wfo": "LKN",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-06T17:50:37Z",
+    "generated_utc": "2026-12-07T22:47:53Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,13 +17,14 @@
     "year": 2026,
     "month": 12,
     "wfo": "LKN",
-    "total_candidate_reports": 50,
-    "mapped_candidate_reports": 50,
+    "total_candidate_reports": 53,
+    "mapped_candidate_reports": 53,
     "candidate_report_counts": {
-      "winter": 50
+      "winter": 53
     },
     "candidate_report_type_counts": {
-      "SNOW": 50
+      "SNOW": 50,
+      "SNOW/ICE DAMAGE": 3
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -48,6 +49,28 @@
     {
       "report_id": "iem-lsr-LKN-1",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612041345",
+      "standard_time_display": "2026-12-04 05:45 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "SNOW/ICE DAMAGE",
+      "event_category": "winter",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 NE Deeth",
+      "county": "Elko",
+      "state": "NV",
+      "source": "Department of Hig",
+      "remark": "E I-80 closed near Deeth due to winter weather at mile marker 337 from 5:45-8:42AM. The period of the Snow/Ice Damage report was 2 hours 57 minutes. Elevation: 5360 feet",
+      "lat": 41.09,
+      "lon": -115.24,
+      "ugc": "NVC007",
+      "ugc_name": "Elko",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-2",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612041930",
       "standard_time_display": "2026-12-04 11:30 PST",
       "standard_time_zone": "PST",
@@ -68,7 +91,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-2",
+      "report_id": "iem-lsr-LKN-3",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612042105",
       "standard_time_display": "2026-12-04 13:05 PST",
@@ -90,7 +113,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-3",
+      "report_id": "iem-lsr-LKN-4",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612050100",
       "standard_time_display": "2026-12-04 17:00 PST",
@@ -112,7 +135,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-4",
+      "report_id": "iem-lsr-LKN-5",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612050109",
       "standard_time_display": "2026-12-04 17:09 PST",
@@ -134,7 +157,29 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-5",
+      "report_id": "iem-lsr-LKN-6",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612050123",
+      "standard_time_display": "2026-12-04 17:23 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "SNOW/ICE DAMAGE",
+      "event_category": "winter",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "3 NE Emigrant Pass",
+      "county": "Eureka",
+      "state": "NV",
+      "source": "Department of Hig",
+      "remark": "E I-80 closed due to multiple vehicle and semi spinouts. Road closed from 5:23AM 12/4 - 1:37PM 12/5. The period of the Snow/Ice Damage report was 20 hours 14 minutes. Elevation: 6027 feet",
+      "lat": 40.66,
+      "lon": -116.26,
+      "ugc": "NVC011",
+      "ugc_name": "Eureka",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-7",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612050134",
       "standard_time_display": "2026-12-04 17:34 PST",
@@ -156,7 +201,29 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-6",
+      "report_id": "iem-lsr-LKN-8",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612050331",
+      "standard_time_display": "2026-12-04 19:31 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "SNOW/ICE DAMAGE",
+      "event_category": "winter",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 E Austin",
+      "county": "Lander",
+      "state": "NV",
+      "source": "Department of Hig",
+      "remark": "US-50 was closed in both directions between SR-305 and SR-376 due to heavy winter storm. Motorists were becoming trapped on Austin Summit and search and rescues were needed to get people off the summit. Closed from 7:31 PM 12/4 - 9:14 AM 12/5. The period of the Snow/Ice Damage report was 13 hours 43 minutes. Elevation: 7497 feet",
+      "lat": 39.48,
+      "lon": -117.04,
+      "ugc": "NVC015",
+      "ugc_name": "Lander",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-9",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612050800",
       "standard_time_display": "2026-12-05 00:00 PST",
@@ -178,7 +245,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-7",
+      "report_id": "iem-lsr-LKN-10",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612051400",
       "standard_time_display": "2026-12-05 06:00 PST",
@@ -200,7 +267,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-8",
+      "report_id": "iem-lsr-LKN-11",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612051500",
       "standard_time_display": "2026-12-05 07:00 PST",
@@ -222,7 +289,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-9",
+      "report_id": "iem-lsr-LKN-12",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612051500",
       "standard_time_display": "2026-12-05 07:00 PST",
@@ -244,7 +311,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-10",
+      "report_id": "iem-lsr-LKN-13",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612051600",
       "standard_time_display": "2026-12-05 08:00 PST",
@@ -266,7 +333,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-11",
+      "report_id": "iem-lsr-LKN-14",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -288,7 +355,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-12",
+      "report_id": "iem-lsr-LKN-15",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -310,7 +377,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-13",
+      "report_id": "iem-lsr-LKN-16",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -332,7 +399,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-14",
+      "report_id": "iem-lsr-LKN-17",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -354,7 +421,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-15",
+      "report_id": "iem-lsr-LKN-18",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -376,7 +443,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-16",
+      "report_id": "iem-lsr-LKN-19",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -398,7 +465,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-17",
+      "report_id": "iem-lsr-LKN-20",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -420,7 +487,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-18",
+      "report_id": "iem-lsr-LKN-21",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -442,7 +509,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-19",
+      "report_id": "iem-lsr-LKN-22",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -464,7 +531,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-20",
+      "report_id": "iem-lsr-LKN-23",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -486,7 +553,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-21",
+      "report_id": "iem-lsr-LKN-24",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -508,7 +575,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-22",
+      "report_id": "iem-lsr-LKN-25",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -530,7 +597,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-23",
+      "report_id": "iem-lsr-LKN-26",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -552,7 +619,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-24",
+      "report_id": "iem-lsr-LKN-27",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -574,7 +641,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-25",
+      "report_id": "iem-lsr-LKN-28",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -596,7 +663,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-26",
+      "report_id": "iem-lsr-LKN-29",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -618,7 +685,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-27",
+      "report_id": "iem-lsr-LKN-30",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -640,7 +707,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-28",
+      "report_id": "iem-lsr-LKN-31",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -662,7 +729,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-29",
+      "report_id": "iem-lsr-LKN-32",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -684,7 +751,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-30",
+      "report_id": "iem-lsr-LKN-33",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -706,7 +773,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-31",
+      "report_id": "iem-lsr-LKN-34",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -728,7 +795,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-32",
+      "report_id": "iem-lsr-LKN-35",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -750,7 +817,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-33",
+      "report_id": "iem-lsr-LKN-36",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -772,7 +839,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-34",
+      "report_id": "iem-lsr-LKN-37",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -794,7 +861,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-35",
+      "report_id": "iem-lsr-LKN-38",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -816,7 +883,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-36",
+      "report_id": "iem-lsr-LKN-39",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -838,7 +905,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-37",
+      "report_id": "iem-lsr-LKN-40",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -860,7 +927,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-38",
+      "report_id": "iem-lsr-LKN-41",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -882,7 +949,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-39",
+      "report_id": "iem-lsr-LKN-42",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -904,7 +971,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-40",
+      "report_id": "iem-lsr-LKN-43",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -926,7 +993,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-41",
+      "report_id": "iem-lsr-LKN-44",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -948,7 +1015,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-42",
+      "report_id": "iem-lsr-LKN-45",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -970,7 +1037,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-43",
+      "report_id": "iem-lsr-LKN-46",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -992,7 +1059,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-44",
+      "report_id": "iem-lsr-LKN-47",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -1014,7 +1081,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-45",
+      "report_id": "iem-lsr-LKN-48",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -1036,7 +1103,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-46",
+      "report_id": "iem-lsr-LKN-49",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -1058,7 +1125,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-47",
+      "report_id": "iem-lsr-LKN-50",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -1080,7 +1147,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-48",
+      "report_id": "iem-lsr-LKN-51",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -1102,7 +1169,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-49",
+      "report_id": "iem-lsr-LKN-52",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -1124,7 +1191,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LKN-50",
+      "report_id": "iem-lsr-LKN-53",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612052000",
       "standard_time_display": "2026-12-05 12:00 PST",
@@ -1152,7 +1219,7 @@
       "wfo": "LKN",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-06T17:50:38Z"
+      "generated_utc": "2026-12-07T22:47:54Z"
     },
     "primary_links": [
       {

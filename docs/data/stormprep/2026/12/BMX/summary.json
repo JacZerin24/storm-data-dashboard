@@ -3,21 +3,24 @@
   "year": 2026,
   "month": 12,
   "wfo": "BMX",
-  "total_candidate_reports": 6,
-  "mapped_candidate_reports": 6,
+  "total_candidate_reports": 24,
+  "mapped_candidate_reports": 24,
   "candidate_report_counts": {
     "other": 2,
-    "thunderstorm_wind": 4
+    "thunderstorm_wind": 12,
+    "tornado": 10
   },
   "candidate_report_type_counts": {
     "LIGHTNING": 2,
-    "TSTM WND DMG": 4
+    "TORNADO": 10,
+    "TSTM WND DMG": 12
   },
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=BMX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ]
 }

@@ -7,12 +7,585 @@
     "wfo": "BUF",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-06T17:49:55Z",
+    "generated_utc": "2026-12-07T22:47:12Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=BUF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-1",
+      "properties": {
+        "report_id": "iem-lsr-BUF-1",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612062300",
+        "standard_time_display": "2026-12-06 18:00 EST",
+        "wfo": "BUF",
+        "county_or_zone": null,
+        "city": "2 NW Westfield",
+        "state": "La",
+        "magnitude": 56.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: BARN6 Data Provider: Synoptic (HADS)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6,
+          42.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-2",
+      "properties": {
+        "report_id": "iem-lsr-BUF-2",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612062320",
+        "standard_time_display": "2026-12-06 18:20 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Chautauqua",
+        "city": "2 SW Fredonia",
+        "state": "NY",
+        "magnitude": 54.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: NYSFRED Data Provider: Synoptic (NYSM)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37,
+          42.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-3",
+      "properties": {
+        "report_id": "iem-lsr-BUF-3",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070130",
+        "standard_time_display": "2026-12-06 20:30 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Chautauqua",
+        "city": "Fredonia",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Numerous reports of power outages with downed trees and powerlines in the Dunkirk and Fredonia area. Reports received via Facebook."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.33,
+          42.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-4",
+      "properties": {
+        "report_id": "iem-lsr-BUF-4",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070148",
+        "standard_time_display": "2026-12-06 20:48 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Ontario",
+        "city": "3 E Honeoye",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Power pole broken and powerlines down on Egypt Road. Time estimated."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.45,
+          42.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-5",
+      "properties": {
+        "report_id": "iem-lsr-BUF-5",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070205",
+        "standard_time_display": "2026-12-06 21:05 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Wayne",
+        "city": "3 W Newark",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Tree down on house. Time estimated."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.16,
+          43.04
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-6",
+      "properties": {
+        "report_id": "iem-lsr-BUF-6",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070259",
+        "standard_time_display": "2026-12-06 21:59 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Jefferson",
+        "city": "3 S Dexter",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Utility pole snapped on state route 3."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.04,
+          43.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-7",
+      "properties": {
+        "report_id": "iem-lsr-BUF-7",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070310",
+        "standard_time_display": "2026-12-06 22:10 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Chautauqua",
+        "city": "1 NW Dunkirk",
+        "state": "NY",
+        "magnitude": 54.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: NDBCDBLN6 Data Provider: Synoptic (NDBC)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35,
+          42.49
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-8",
+      "properties": {
+        "report_id": "iem-lsr-BUF-8",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070315",
+        "standard_time_display": "2026-12-06 22:15 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Erie",
+        "city": "3 E West Falls",
+        "state": "NY",
+        "magnitude": 56.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: NYSEAUR Data Provider: Synoptic (NYSM)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.63,
+          42.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-9",
+      "properties": {
+        "report_id": "iem-lsr-BUF-9",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070330",
+        "standard_time_display": "2026-12-06 22:30 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Cattaraugus",
+        "city": "3 E Lime Lake-Machias",
+        "state": "NY",
+        "magnitude": 52.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: NYSDELE Data Provider: Synoptic (NYSM)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.42,
+          42.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-10",
+      "properties": {
+        "report_id": "iem-lsr-BUF-10",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070410",
+        "standard_time_display": "2026-12-06 23:10 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Jefferson",
+        "city": "1 N Dexter",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Tree and wires are down at the intersection of SR 12E and Star School House Road."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.04,
+          44.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-11",
+      "properties": {
+        "report_id": "iem-lsr-BUF-11",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070412",
+        "standard_time_display": "2026-12-06 23:12 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Allegany",
+        "city": "2 SW Wellsville",
+        "state": "NY",
+        "magnitude": 53.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "Observation Site ID: KELZ Data Provider: Synoptic (ASOS/AWOS)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.98,
+          42.11
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-12",
+      "properties": {
+        "report_id": "iem-lsr-BUF-12",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070429",
+        "standard_time_display": "2026-12-06 23:29 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Erie",
+        "city": "2 S Wales Center",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Tree and powerlines down across a driveway on Hunters Creek Road south of Wales Center. Report received via Facebook."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.53,
+          42.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-13",
+      "properties": {
+        "report_id": "iem-lsr-BUF-13",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070436",
+        "standard_time_display": "2026-12-06 23:36 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Erie",
+        "city": "Buffalo Airport",
+        "state": "NY",
+        "magnitude": 54.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.74,
+          42.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-14",
+      "properties": {
+        "report_id": "iem-lsr-BUF-14",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070443",
+        "standard_time_display": "2026-12-06 23:43 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Erie",
+        "city": "4 N Eden",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Report of downed powerlines near Lakeview Road and Route 20. Received report via Facebook."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.92,
+          42.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-15",
+      "properties": {
+        "report_id": "iem-lsr-BUF-15",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070448",
+        "standard_time_display": "2026-12-06 23:48 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Jefferson",
+        "city": "4 NE Adams Center",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Tree down across Deer Run Road."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.95,
+          43.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-16",
+      "properties": {
+        "report_id": "iem-lsr-BUF-16",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070451",
+        "standard_time_display": "2026-12-06 23:51 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Erie",
+        "city": "2 N Hamburg",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Tree down on house near Hamburg. Report received via Facebook."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.82,
+          42.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-17",
+      "properties": {
+        "report_id": "iem-lsr-BUF-17",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070500",
+        "standard_time_display": "2026-12-07 00:00 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Ontario",
+        "city": "3 NE South Bristol",
+        "state": "NY",
+        "magnitude": 52.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: NYSSBRI Data Provider: Synoptic (NYSM)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.36,
+          42.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-18",
+      "properties": {
+        "report_id": "iem-lsr-BUF-18",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070600",
+        "standard_time_display": "2026-12-07 01:00 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Jefferson",
+        "city": "Carthage",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Tree down in Carthage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62,
+          43.99
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-19",
+      "properties": {
+        "report_id": "iem-lsr-BUF-19",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070600",
+        "standard_time_display": "2026-12-07 01:00 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Jefferson",
+        "city": "Clayton",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "multiple reports of trees and wires down in Clayton."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.08,
+          44.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-20",
+      "properties": {
+        "report_id": "iem-lsr-BUF-20",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070600",
+        "standard_time_display": "2026-12-07 01:00 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Jefferson",
+        "city": "Ellisburg",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Tree and wires down."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.13,
+          43.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-21",
+      "properties": {
+        "report_id": "iem-lsr-BUF-21",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070600",
+        "standard_time_display": "2026-12-07 01:00 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Jefferson",
+        "city": "Watertown",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Several trees and wires down."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9,
+          43.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-BUF-22",
+      "properties": {
+        "report_id": "iem-lsr-BUF-22",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612071443",
+        "standard_time_display": "2026-12-07 09:43 EST",
+        "wfo": "BUF",
+        "county_or_zone": "Erie",
+        "city": "2 W Elma Center",
+        "state": "NY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Tree down blocking Pound Road in Elma. Report received via Facebook."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.68,
+          42.84
+        ]
+      }
+    }
+  ]
 }
