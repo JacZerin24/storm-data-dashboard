@@ -6,7 +6,7 @@
     "wfo": "GSP",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-07T22:47:37Z",
+    "generated_utc": "2026-12-08T21:19:42Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,14 +17,16 @@
     "year": 2026,
     "month": 12,
     "wfo": "GSP",
-    "total_candidate_reports": 17,
-    "mapped_candidate_reports": 17,
+    "total_candidate_reports": 18,
+    "mapped_candidate_reports": 18,
     "candidate_report_counts": {
       "flooding": 6,
-      "thunderstorm_wind": 11
+      "thunderstorm_wind": 11,
+      "tornado": 1
     },
     "candidate_report_type_counts": {
       "FLASH FLOOD": 6,
+      "TORNADO": 1,
       "TSTM WND DMG": 11
     },
     "nws_api_alert_count": 0,
@@ -32,7 +34,8 @@
     "tornado_track_count": 0,
     "source_warnings": [
       "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=GSP&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-      "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+      "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+      "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
     ]
   },
   "sources": {
@@ -44,7 +47,8 @@
   },
   "source_warnings": [
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=GSP&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ],
   "candidate_reports": [
     {
@@ -72,6 +76,28 @@
     {
       "report_id": "iem-lsr-GSP-2",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612070017",
+      "standard_time_display": "2026-12-06 19:17 EST",
+      "standard_time_zone": "EST",
+      "wfo": "GSP",
+      "report_type": "TORNADO",
+      "event_category": "tornado",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 SE Mill Spring",
+      "county": "Polk",
+      "state": "NC",
+      "source": "Public",
+      "remark": "Damage Survey team found an EF0 tornado in Polk County_ NC from the severe storms on the evening of Sunday_ December 6th. A brief_ weak tornado developed on Smith Waldrop Road in Polk County. The first damage observed was a couple of snapped tree tops. The tornado traveled east-northeast along Smith Waldrop Road where a narrow path of snapped tree tops and a couple of downed trees were observed. Additional snapped tree tops and limbs were observed south of John Shehan Road before dissipating. We appreciate the assistance of Polk County Emergency Management.",
+      "lat": 35.28,
+      "lon": -82.13,
+      "ugc": "NCC149",
+      "ugc_name": "Polk",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-GSP-3",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070103",
       "standard_time_display": "2026-12-06 20:03 EST",
       "standard_time_zone": "EST",
@@ -92,7 +118,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-3",
+      "report_id": "iem-lsr-GSP-4",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070123",
       "standard_time_display": "2026-12-06 20:23 EST",
@@ -114,7 +140,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-4",
+      "report_id": "iem-lsr-GSP-5",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070132",
       "standard_time_display": "2026-12-06 20:32 EST",
@@ -136,7 +162,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-5",
+      "report_id": "iem-lsr-GSP-6",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070145",
       "standard_time_display": "2026-12-06 20:45 EST",
@@ -158,7 +184,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-6",
+      "report_id": "iem-lsr-GSP-7",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070202",
       "standard_time_display": "2026-12-06 21:02 EST",
@@ -180,7 +206,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-7",
+      "report_id": "iem-lsr-GSP-8",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070206",
       "standard_time_display": "2026-12-06 21:06 EST",
@@ -202,7 +228,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-8",
+      "report_id": "iem-lsr-GSP-9",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070210",
       "standard_time_display": "2026-12-06 21:10 EST",
@@ -224,7 +250,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-9",
+      "report_id": "iem-lsr-GSP-10",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070220",
       "standard_time_display": "2026-12-06 21:20 EST",
@@ -246,7 +272,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-10",
+      "report_id": "iem-lsr-GSP-11",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070230",
       "standard_time_display": "2026-12-06 21:30 EST",
@@ -268,7 +294,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-11",
+      "report_id": "iem-lsr-GSP-12",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070230",
       "standard_time_display": "2026-12-06 21:30 EST",
@@ -290,7 +316,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-12",
+      "report_id": "iem-lsr-GSP-13",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070245",
       "standard_time_display": "2026-12-06 21:45 EST",
@@ -312,7 +338,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-13",
+      "report_id": "iem-lsr-GSP-14",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070245",
       "standard_time_display": "2026-12-06 21:45 EST",
@@ -334,7 +360,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-14",
+      "report_id": "iem-lsr-GSP-15",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070325",
       "standard_time_display": "2026-12-06 22:25 EST",
@@ -356,7 +382,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-15",
+      "report_id": "iem-lsr-GSP-16",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070328",
       "standard_time_display": "2026-12-06 22:28 EST",
@@ -378,7 +404,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-16",
+      "report_id": "iem-lsr-GSP-17",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070333",
       "standard_time_display": "2026-12-06 22:33 EST",
@@ -400,7 +426,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=GSP&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-GSP-17",
+      "report_id": "iem-lsr-GSP-18",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612070357",
       "standard_time_display": "2026-12-06 22:57 EST",
@@ -428,7 +454,7 @@
       "wfo": "GSP",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-07T22:47:37Z"
+      "generated_utc": "2026-12-08T21:19:42Z"
     },
     "primary_links": [
       {

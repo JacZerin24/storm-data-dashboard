@@ -3,18 +3,20 @@
   "year": 2026,
   "month": 12,
   "wfo": "SHV",
-  "total_candidate_reports": 41,
-  "mapped_candidate_reports": 41,
+  "total_candidate_reports": 43,
+  "mapped_candidate_reports": 43,
   "candidate_report_counts": {
     "flooding": 5,
     "hail": 2,
     "other": 4,
-    "thunderstorm_wind": 30
+    "thunderstorm_wind": 30,
+    "tornado": 2
   },
   "candidate_report_type_counts": {
     "FLASH FLOOD": 5,
     "HAIL": 2,
     "RAIN": 4,
+    "TORNADO": 2,
     "TSTM WND DMG": 30
   },
   "nws_api_alert_count": 0,
@@ -22,6 +24,7 @@
   "tornado_track_count": 0,
   "source_warnings": [
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=SHV&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ]
 }
