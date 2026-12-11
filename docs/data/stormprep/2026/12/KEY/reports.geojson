@@ -7,12 +7,39 @@
     "wfo": "KEY",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-10T00:02:09Z",
+    "generated_utc": "2026-12-11T02:33:35Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=KEY&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-KEY-1",
+      "properties": {
+        "report_id": "iem-lsr-KEY-1",
+        "report_type": "WATERSPOUT",
+        "event_category": "tornado",
+        "valid_utc": "202612102130",
+        "standard_time_display": "2026-12-10 16:30 EST",
+        "wfo": "KEY",
+        "county_or_zone": "GMZ053",
+        "city": "6 S Key Colony Beach",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "A report of two waterspouts was submitted via social media by a member of the public in Key Colony Beach. The waterspouts were associated with a line of clouds that were oriented from west to east ahead of an approaching cold front. In the photo included with the report_ both waterspouts have vertical condensation funnels. The waterspout on the left had a slightly thicker condensation funnel that extended approximately 1/5th of the way down from the base of the parent cloud_ and a faint condensation shell was visible in the photo. This waterspout lingered for approximately 20 minutes. The condensation funnel never lowered farther_ and no spray ring was visible. The waterspout on the right had a slightly narrower condensation funnel_ and lingered only for a couple of minutes. No spray ring was associated with the waterspout on the right as well."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.98,
+          24.64
+        ]
+      }
+    }
+  ]
 }

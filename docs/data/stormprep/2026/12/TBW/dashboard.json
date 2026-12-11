@@ -6,7 +6,7 @@
     "wfo": "TBW",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-10T00:02:58Z",
+    "generated_utc": "2026-12-11T02:34:10Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,17 @@
     "year": 2026,
     "month": 12,
     "wfo": "TBW",
-    "total_candidate_reports": 2,
-    "mapped_candidate_reports": 2,
+    "total_candidate_reports": 4,
+    "mapped_candidate_reports": 4,
     "candidate_report_counts": {
       "hail": 1,
-      "marine": 1
+      "marine": 2,
+      "thunderstorm_wind": 1
     },
     "candidate_report_type_counts": {
       "HAIL": 1,
-      "MARINE TSTM WIND": 1
+      "MARINE TSTM WIND": 2,
+      "TSTM WND DMG": 1
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -90,6 +92,50 @@
       "ugc": "FLC071",
       "ugc_name": "Lee",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=TBW&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-TBW-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612100934",
+      "standard_time_display": "2026-12-10 04:34 EST",
+      "standard_time_zone": "EST",
+      "wfo": "TBW",
+      "report_type": "TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "1 SW Moon Lake Estates",
+      "county": "Pasco",
+      "state": "FL",
+      "source": "Broadcast Media",
+      "remark": "Broadcast media relayed a picture of several large downed branches along with what appeared to be a few pieces of aluminum panels or siding near Lake Dr and Jerome Dr in the Moon Lake neighborhood.",
+      "lat": 28.3,
+      "lon": -82.61,
+      "ugc": "FLC101",
+      "ugc_name": "Pasco",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=TBW&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-TBW-4",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612101000",
+      "standard_time_display": "2026-12-10 05:00 EST",
+      "standard_time_zone": "EST",
+      "wfo": "TBW",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 46.0,
+      "magnitude_qualifier": null,
+      "city": "3 N Belleair",
+      "county": null,
+      "state": null,
+      "source": "Buoy",
+      "remark": "NOS-NWLON station CWBF1 Clearwater Beach Pier 60.",
+      "lat": 27.98,
+      "lon": -82.83,
+      "ugc": null,
+      "ugc_name": null,
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=TBW&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -98,7 +144,7 @@
       "wfo": "TBW",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-10T00:02:59Z"
+      "generated_utc": "2026-12-11T02:34:10Z"
     },
     "primary_links": [
       {
