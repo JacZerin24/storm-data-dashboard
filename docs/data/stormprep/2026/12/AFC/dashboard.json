@@ -6,7 +6,7 @@
     "wfo": "AFC",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-12T02:23:59Z",
+    "generated_utc": "2026-12-13T01:06:24Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,16 @@
     "year": 2026,
     "month": 12,
     "wfo": "AFC",
-    "total_candidate_reports": 5,
-    "mapped_candidate_reports": 5,
+    "total_candidate_reports": 8,
+    "mapped_candidate_reports": 8,
     "candidate_report_counts": {
       "thunderstorm_wind": 3,
-      "winter": 2
+      "winter": 5
     },
     "candidate_report_type_counts": {
       "NON-TSTM WND GST": 3,
-      "SNOW": 2
+      "SNOW": 4,
+      "SNOW/ICE DAMAGE": 1
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -156,6 +157,72 @@
       "ugc": "AKC016",
       "ugc_name": "Aleutians West",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AFC-6",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612111500",
+      "standard_time_display": "2026-12-11 06:00 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AFC",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.0,
+      "magnitude_qualifier": null,
+      "city": "2 NE Girdwood",
+      "county": "Anchorage",
+      "state": "AK",
+      "source": "Mesonet",
+      "remark": "Observation Site ID: COOPAYBA2 Data Provider: Synoptic (COOPA)",
+      "lat": 60.96,
+      "lon": -149.11,
+      "ugc": "AKC020",
+      "ugc_name": "Anchorage",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AFC-7",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612111500",
+      "standard_time_display": "2026-12-11 06:00 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AFC",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.0,
+      "magnitude_qualifier": null,
+      "city": "3 E Girdwood",
+      "county": "Anchorage",
+      "state": "AK",
+      "source": "Mesonet",
+      "remark": "Observation Site ID: COOPAYTA2 Data Provider: Synoptic (UCOOP)",
+      "lat": 60.96,
+      "lon": -149.07,
+      "ugc": "AKC020",
+      "ugc_name": "Anchorage",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AFC-8",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612121923",
+      "standard_time_display": "2026-12-12 10:23 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AFC",
+      "report_type": "SNOW/ICE DAMAGE",
+      "event_category": "winter",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "Turnagain Pass",
+      "county": "Kenai Peninsula",
+      "state": "AK",
+      "source": "Department of Hig",
+      "remark": "Disabled Vehicle on Seward Hwy. All lanes closed as of 915am in both directions from mile marker 67 to mile marker 75 due to two Semi Trucks stuck in the roadway. Crews are actively working to get the highway cleared. Roads are currently impassable in Turnagain Pass.",
+      "lat": 60.8,
+      "lon": -149.18,
+      "ugc": "AKC122",
+      "ugc_name": "Kenai Peninsula",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -164,7 +231,7 @@
       "wfo": "AFC",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-12T02:23:59Z"
+      "generated_utc": "2026-12-13T01:06:25Z"
     },
     "primary_links": [
       {

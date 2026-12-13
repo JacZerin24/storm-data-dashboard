@@ -6,7 +6,7 @@
     "wfo": "LCH",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-12T02:24:41Z",
+    "generated_utc": "2026-12-13T01:07:10Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,13 +17,15 @@
     "year": 2026,
     "month": 12,
     "wfo": "LCH",
-    "total_candidate_reports": 10,
-    "mapped_candidate_reports": 10,
+    "total_candidate_reports": 13,
+    "mapped_candidate_reports": 13,
     "candidate_report_counts": {
+      "marine": 3,
       "thunderstorm_wind": 7,
       "tornado": 3
     },
     "candidate_report_type_counts": {
+      "MARINE TSTM WIND": 3,
       "TORNADO": 3,
       "TSTM WND DMG": 7
     },
@@ -268,6 +270,72 @@
       "ugc": "LAC079",
       "ugc_name": "Rapides",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LCH&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LCH-11",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612121735",
+      "standard_time_display": "2026-12-12 11:35 CST",
+      "standard_time_zone": "CST",
+      "wfo": "LCH",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 48.0,
+      "magnitude_qualifier": null,
+      "city": "1 SW Sabine Pass",
+      "county": "Jefferson",
+      "state": "TX",
+      "source": "Mesonet",
+      "remark": "Observation Site ID: WFT159896 Data Provider: Synoptic (TEMPEST)",
+      "lat": 29.73,
+      "lon": -93.9,
+      "ugc": "TXC245",
+      "ugc_name": "Jefferson",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LCH&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LCH-12",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612121836",
+      "standard_time_display": "2026-12-12 12:36 CST",
+      "standard_time_zone": "CST",
+      "wfo": "LCH",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 52.0,
+      "magnitude_qualifier": null,
+      "city": "3 SW Cameron",
+      "county": null,
+      "state": null,
+      "source": "Mesonet",
+      "remark": "The NOS gage at Calcasieu Point recorded a wind gust to 45 knots or 52 mph. Observation Site ID: CAPL1 Data Provider: Synoptic (NOS-NWLON)",
+      "lat": 29.77,
+      "lon": -93.34,
+      "ugc": null,
+      "ugc_name": null,
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LCH&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LCH-13",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612121836",
+      "standard_time_display": "2026-12-12 12:36 CST",
+      "standard_time_zone": "CST",
+      "wfo": "LCH",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 52.0,
+      "magnitude_qualifier": null,
+      "city": "3 SW Cameron",
+      "county": null,
+      "state": "Gu",
+      "source": "Mesonet",
+      "remark": "The NOS gage at Calcasieu Point recorded a wind gust to 45 knots or 52 mph. Observation Site ID: CAPL1 Data Provider: Synoptic (NOS-NWLON)",
+      "lat": 29.77,
+      "lon": -93.34,
+      "ugc": null,
+      "ugc_name": null,
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LCH&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -276,7 +344,7 @@
       "wfo": "LCH",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-12T02:24:41Z"
+      "generated_utc": "2026-12-13T01:07:10Z"
     },
     "primary_links": [
       {
