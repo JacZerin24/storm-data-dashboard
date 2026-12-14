@@ -6,7 +6,7 @@
     "wfo": "HNX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-13T01:07:01Z",
+    "generated_utc": "2026-12-14T00:48:13Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,15 @@
     "year": 2026,
     "month": 12,
     "wfo": "HNX",
-    "total_candidate_reports": 43,
-    "mapped_candidate_reports": 43,
+    "total_candidate_reports": 46,
+    "mapped_candidate_reports": 46,
     "candidate_report_counts": {
       "flooding": 26,
-      "other": 17
+      "other": 20
     },
     "candidate_report_type_counts": {
       "FLOOD": 26,
-      "FOG": 8,
+      "FOG": 11,
       "LANDSLIDE": 2,
       "RAIN": 7
     },
@@ -33,7 +33,7 @@
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
     "source_warnings": [
-      "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=HNX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
+      "NWS alerts fetch failed: 403 Client Error: Forbidden for url: https://api.weather.gov/alerts?office=HNX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
       "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
     ]
   },
@@ -45,7 +45,7 @@
     "dat_tornado_tracks": null
   },
   "source_warnings": [
-    "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=HNX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
+    "NWS alerts fetch failed: 403 Client Error: Forbidden for url: https://api.weather.gov/alerts?office=HNX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ],
   "candidate_reports": [
@@ -994,6 +994,72 @@
       "ugc": "CAC019",
       "ugc_name": "Fresno",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HNX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-HNX-44",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612131540",
+      "standard_time_display": "2026-12-13 07:40 PST",
+      "standard_time_zone": "PST",
+      "wfo": "HNX",
+      "report_type": "FOG",
+      "event_category": "other",
+      "magnitude": 0.1,
+      "magnitude_qualifier": null,
+      "city": "7 NE Hanford",
+      "county": "Kings",
+      "state": "CA",
+      "source": "NWS Employee",
+      "remark": "Visibility near 500 feet along 6th Ave in Kings County north of Highway 198 to just south of Kingsburg.",
+      "lat": 36.4,
+      "lon": -119.56,
+      "ugc": "CAC031",
+      "ugc_name": "Kings",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HNX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-HNX-45",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612131541",
+      "standard_time_display": "2026-12-13 07:41 PST",
+      "standard_time_zone": "PST",
+      "wfo": "HNX",
+      "report_type": "FOG",
+      "event_category": "other",
+      "magnitude": 0.1,
+      "magnitude_qualifier": null,
+      "city": "4 SW Goshen",
+      "county": "Kings",
+      "state": "CA",
+      "source": "NWS Employee",
+      "remark": "NWS employee reports visibility at 500 feet or less in dense fog on CA-198.",
+      "lat": 36.33,
+      "lon": -119.49,
+      "ugc": "CAC031",
+      "ugc_name": "Kings",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HNX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-HNX-46",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612131551",
+      "standard_time_display": "2026-12-13 07:51 PST",
+      "standard_time_zone": "PST",
+      "wfo": "HNX",
+      "report_type": "FOG",
+      "event_category": "other",
+      "magnitude": 0.1,
+      "magnitude_qualifier": null,
+      "city": "1 NE Tulare",
+      "county": "Tulare",
+      "state": "CA",
+      "source": "Public",
+      "remark": "Public caller JR reports visibility at a tenth of a mile in dense fog in Tulare.",
+      "lat": 36.21,
+      "lon": -119.33,
+      "ugc": "CAC107",
+      "ugc_name": "Tulare",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HNX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -1002,7 +1068,7 @@
       "wfo": "HNX",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-13T01:07:01Z"
+      "generated_utc": "2026-12-14T00:48:13Z"
     },
     "primary_links": [
       {

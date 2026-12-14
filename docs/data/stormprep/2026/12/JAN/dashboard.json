@@ -6,7 +6,7 @@
     "wfo": "JAN",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-13T01:07:06Z",
+    "generated_utc": "2026-12-14T00:48:18Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,16 +17,16 @@
     "year": 2026,
     "month": 12,
     "wfo": "JAN",
-    "total_candidate_reports": 52,
-    "mapped_candidate_reports": 52,
+    "total_candidate_reports": 53,
+    "mapped_candidate_reports": 53,
     "candidate_report_counts": {
-      "flooding": 4,
+      "flooding": 5,
       "hail": 2,
       "thunderstorm_wind": 19,
       "tornado": 27
     },
     "candidate_report_type_counts": {
-      "FLASH FLOOD": 4,
+      "FLASH FLOOD": 5,
       "HAIL": 2,
       "TORNADO": 27,
       "TSTM WND DMG": 18,
@@ -36,7 +36,7 @@
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
     "source_warnings": [
-      "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=JAN&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
+      "NWS alerts fetch failed: 403 Client Error: Forbidden for url: https://api.weather.gov/alerts?office=JAN&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
       "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
       "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
     ]
@@ -49,7 +49,7 @@
     "dat_tornado_tracks": null
   },
   "source_warnings": [
-    "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=JAN&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
+    "NWS alerts fetch failed: 403 Client Error: Forbidden for url: https://api.weather.gov/alerts?office=JAN&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
     "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ],
@@ -849,6 +849,28 @@
     {
       "report_id": "iem-lsr-JAN-37",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612061400",
+      "standard_time_display": "2026-12-06 08:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "JAN",
+      "report_type": "FLASH FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "6 N Oak Ridge",
+      "county": "Warren",
+      "state": "MS",
+      "source": "Emergency Mngr",
+      "remark": "Flash flooding resulted in the flow of mud and debris across multiple sections of MS Hwy 3 in northern Warren County.",
+      "lat": 32.57,
+      "lon": -90.7,
+      "ugc": "MSC149",
+      "ugc_name": "Warren",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-JAN-38",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061414",
       "standard_time_display": "2026-12-06 08:14 CST",
       "standard_time_zone": "CST",
@@ -869,7 +891,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-38",
+      "report_id": "iem-lsr-JAN-39",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061431",
       "standard_time_display": "2026-12-06 08:31 CST",
@@ -891,7 +913,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-39",
+      "report_id": "iem-lsr-JAN-40",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061434",
       "standard_time_display": "2026-12-06 08:34 CST",
@@ -913,7 +935,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-40",
+      "report_id": "iem-lsr-JAN-41",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061523",
       "standard_time_display": "2026-12-06 09:23 CST",
@@ -935,7 +957,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-41",
+      "report_id": "iem-lsr-JAN-42",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061532",
       "standard_time_display": "2026-12-06 09:32 CST",
@@ -957,7 +979,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-42",
+      "report_id": "iem-lsr-JAN-43",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061532",
       "standard_time_display": "2026-12-06 09:32 CST",
@@ -979,7 +1001,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-43",
+      "report_id": "iem-lsr-JAN-44",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061532",
       "standard_time_display": "2026-12-06 09:32 CST",
@@ -1001,7 +1023,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-44",
+      "report_id": "iem-lsr-JAN-45",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061532",
       "standard_time_display": "2026-12-06 09:32 CST",
@@ -1023,7 +1045,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-45",
+      "report_id": "iem-lsr-JAN-46",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061545",
       "standard_time_display": "2026-12-06 09:45 CST",
@@ -1045,7 +1067,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-46",
+      "report_id": "iem-lsr-JAN-47",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061557",
       "standard_time_display": "2026-12-06 09:57 CST",
@@ -1067,7 +1089,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-47",
+      "report_id": "iem-lsr-JAN-48",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061557",
       "standard_time_display": "2026-12-06 09:57 CST",
@@ -1089,7 +1111,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-48",
+      "report_id": "iem-lsr-JAN-49",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061605",
       "standard_time_display": "2026-12-06 10:05 CST",
@@ -1111,7 +1133,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-49",
+      "report_id": "iem-lsr-JAN-50",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061610",
       "standard_time_display": "2026-12-06 10:10 CST",
@@ -1133,7 +1155,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-50",
+      "report_id": "iem-lsr-JAN-51",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612061700",
       "standard_time_display": "2026-12-06 11:00 CST",
@@ -1155,7 +1177,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-51",
+      "report_id": "iem-lsr-JAN-52",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612062019",
       "standard_time_display": "2026-12-06 14:19 CST",
@@ -1177,7 +1199,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JAN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-JAN-52",
+      "report_id": "iem-lsr-JAN-53",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612062119",
       "standard_time_display": "2026-12-06 15:19 CST",
@@ -1205,7 +1227,7 @@
       "wfo": "JAN",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-13T01:07:07Z"
+      "generated_utc": "2026-12-14T00:48:18Z"
     },
     "primary_links": [
       {

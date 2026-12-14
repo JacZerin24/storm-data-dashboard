@@ -3,16 +3,16 @@
   "year": 2026,
   "month": 12,
   "wfo": "JAN",
-  "total_candidate_reports": 52,
-  "mapped_candidate_reports": 52,
+  "total_candidate_reports": 53,
+  "mapped_candidate_reports": 53,
   "candidate_report_counts": {
-    "flooding": 4,
+    "flooding": 5,
     "hail": 2,
     "thunderstorm_wind": 19,
     "tornado": 27
   },
   "candidate_report_type_counts": {
-    "FLASH FLOOD": 4,
+    "FLASH FLOOD": 5,
     "HAIL": 2,
     "TORNADO": 27,
     "TSTM WND DMG": 18,
@@ -22,7 +22,7 @@
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
-    "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=JAN&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
+    "NWS alerts fetch failed: 403 Client Error: Forbidden for url: https://api.weather.gov/alerts?office=JAN&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
     "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ]
