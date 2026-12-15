@@ -3,23 +3,23 @@
   "year": 2026,
   "month": 12,
   "wfo": "GJT",
-  "total_candidate_reports": 293,
-  "mapped_candidate_reports": 293,
+  "total_candidate_reports": 314,
+  "mapped_candidate_reports": 314,
   "candidate_report_counts": {
     "other": 104,
     "thunderstorm_wind": 11,
-    "winter": 178
+    "winter": 199
   },
   "candidate_report_type_counts": {
     "NON-TSTM WND GST": 11,
     "RAIN": 104,
-    "SNOW": 178
+    "SNOW": 199
   },
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
-    "NWS alerts fetch failed: 403 Client Error: Forbidden for url: https://api.weather.gov/alerts?office=GJT&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
+    "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=GJT&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ]
 }

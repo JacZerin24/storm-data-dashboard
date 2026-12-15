@@ -6,7 +6,7 @@
     "wfo": "HNX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-14T00:48:13Z",
+    "generated_utc": "2026-12-15T06:33:06Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,15 @@
     "year": 2026,
     "month": 12,
     "wfo": "HNX",
-    "total_candidate_reports": 46,
-    "mapped_candidate_reports": 46,
+    "total_candidate_reports": 50,
+    "mapped_candidate_reports": 50,
     "candidate_report_counts": {
       "flooding": 26,
-      "other": 20
+      "other": 24
     },
     "candidate_report_type_counts": {
       "FLOOD": 26,
-      "FOG": 11,
+      "FOG": 15,
       "LANDSLIDE": 2,
       "RAIN": 7
     },
@@ -33,7 +33,7 @@
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
     "source_warnings": [
-      "NWS alerts fetch failed: 403 Client Error: Forbidden for url: https://api.weather.gov/alerts?office=HNX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
+      "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=HNX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
       "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
     ]
   },
@@ -45,7 +45,7 @@
     "dat_tornado_tracks": null
   },
   "source_warnings": [
-    "NWS alerts fetch failed: 403 Client Error: Forbidden for url: https://api.weather.gov/alerts?office=HNX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
+    "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=HNX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ],
   "candidate_reports": [
@@ -1060,6 +1060,94 @@
       "ugc": "CAC107",
       "ugc_name": "Tulare",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HNX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-HNX-47",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612141520",
+      "standard_time_display": "2026-12-14 07:20 PST",
+      "standard_time_zone": "PST",
+      "wfo": "HNX",
+      "report_type": "FOG",
+      "event_category": "other",
+      "magnitude": 0.0,
+      "magnitude_qualifier": null,
+      "city": "4 E Hanford",
+      "county": "Kings",
+      "state": "CA",
+      "source": "NWS Employee",
+      "remark": "Dense Fog_ visibility quickly falls to 0-250 feet on Hwy 198 near 8th Ave. Also near zero along 10th street in Hanford near Home Garden.",
+      "lat": 36.33,
+      "lon": -119.58,
+      "ugc": "CAC031",
+      "ugc_name": "Kings",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HNX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-HNX-48",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612141540",
+      "standard_time_display": "2026-12-14 07:40 PST",
+      "standard_time_zone": "PST",
+      "wfo": "HNX",
+      "report_type": "FOG",
+      "event_category": "other",
+      "magnitude": 0.06,
+      "magnitude_qualifier": null,
+      "city": "6 S Kingsburg",
+      "county": "Kings",
+      "state": "CA",
+      "source": "NWS Employee",
+      "remark": "Visibility around 300 feet on 6th Ave near Denver Ave.",
+      "lat": 36.43,
+      "lon": -119.56,
+      "ugc": "CAC031",
+      "ugc_name": "Kings",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HNX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-HNX-49",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612141545",
+      "standard_time_display": "2026-12-14 07:45 PST",
+      "standard_time_zone": "PST",
+      "wfo": "HNX",
+      "report_type": "FOG",
+      "event_category": "other",
+      "magnitude": 0.04,
+      "magnitude_qualifier": null,
+      "city": "2 NE Hanford",
+      "county": "Kings",
+      "state": "CA",
+      "source": "NWS Employee",
+      "remark": "Visibility near 200 ft along Grangeville Ave from 6th Ave to 10th Ave.",
+      "lat": 36.34,
+      "lon": -119.61,
+      "ugc": "CAC031",
+      "ugc_name": "Kings",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HNX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-HNX-50",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612141600",
+      "standard_time_display": "2026-12-14 08:00 PST",
+      "standard_time_zone": "PST",
+      "wfo": "HNX",
+      "report_type": "FOG",
+      "event_category": "other",
+      "magnitude": 0.04,
+      "magnitude_qualifier": null,
+      "city": "1 SE Hanford",
+      "county": "Kings",
+      "state": "CA",
+      "source": "NWS Employee",
+      "remark": "Visibility near 200 ft at NWS Hanford.",
+      "lat": 36.31,
+      "lon": -119.63,
+      "ugc": "CAC031",
+      "ugc_name": "Kings",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HNX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -1068,7 +1156,7 @@
       "wfo": "HNX",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-14T00:48:13Z"
+      "generated_utc": "2026-12-15T06:33:07Z"
     },
     "primary_links": [
       {
