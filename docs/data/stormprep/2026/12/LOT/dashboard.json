@@ -6,7 +6,7 @@
     "wfo": "LOT",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-15T06:33:19Z",
+    "generated_utc": "2026-12-16T04:19:11Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,12 +17,14 @@
     "year": 2026,
     "month": 12,
     "wfo": "LOT",
-    "total_candidate_reports": 12,
-    "mapped_candidate_reports": 12,
+    "total_candidate_reports": 13,
+    "mapped_candidate_reports": 13,
     "candidate_report_counts": {
+      "thunderstorm_wind": 1,
       "winter": 12
     },
     "candidate_report_type_counts": {
+      "NON-TSTM WND DMG": 1,
       "SNOW": 12
     },
     "nws_api_alert_count": 0,
@@ -48,6 +50,28 @@
     {
       "report_id": "iem-lsr-LOT-1",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612122340",
+      "standard_time_display": "2026-12-12 17:40 CST",
+      "standard_time_zone": "CST",
+      "wfo": "LOT",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 N Jefferson Park - Ch",
+      "county": "Cook",
+      "state": "IL",
+      "source": "Broadcast Media",
+      "remark": "*** 1 INJ *** A large tree fell near the 6900 block of North Wildwood Avenue. Local broadcast media reported that a 10-year old girl was struck by the tree causing an injury. Peak wind gusts measured at both Chicago O'Hare and Midway were 44 mph for the day.",
+      "lat": 42.01,
+      "lon": -87.77,
+      "ugc": "ILC031",
+      "ugc_name": "Cook",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LOT-2",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612141800",
       "standard_time_display": "2026-12-14 12:00 CST",
       "standard_time_zone": "CST",
@@ -68,7 +92,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-2",
+      "report_id": "iem-lsr-LOT-3",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612141800",
       "standard_time_display": "2026-12-14 12:00 CST",
@@ -90,7 +114,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-3",
+      "report_id": "iem-lsr-LOT-4",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612141800",
       "standard_time_display": "2026-12-14 12:00 CST",
@@ -112,7 +136,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-4",
+      "report_id": "iem-lsr-LOT-5",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612142250",
       "standard_time_display": "2026-12-14 16:50 CST",
@@ -134,7 +158,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-5",
+      "report_id": "iem-lsr-LOT-6",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612150130",
       "standard_time_display": "2026-12-14 19:30 CST",
@@ -156,7 +180,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-6",
+      "report_id": "iem-lsr-LOT-7",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612150137",
       "standard_time_display": "2026-12-14 19:37 CST",
@@ -178,7 +202,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-7",
+      "report_id": "iem-lsr-LOT-8",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612150200",
       "standard_time_display": "2026-12-14 20:00 CST",
@@ -200,7 +224,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-8",
+      "report_id": "iem-lsr-LOT-9",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612150255",
       "standard_time_display": "2026-12-14 20:55 CST",
@@ -222,7 +246,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-9",
+      "report_id": "iem-lsr-LOT-10",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612150300",
       "standard_time_display": "2026-12-14 21:00 CST",
@@ -244,7 +268,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-10",
+      "report_id": "iem-lsr-LOT-11",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612150415",
       "standard_time_display": "2026-12-14 22:15 CST",
@@ -266,7 +290,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-11",
+      "report_id": "iem-lsr-LOT-12",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612150420",
       "standard_time_display": "2026-12-14 22:20 CST",
@@ -288,7 +312,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LOT&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-LOT-12",
+      "report_id": "iem-lsr-LOT-13",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612150510",
       "standard_time_display": "2026-12-14 23:10 CST",
@@ -316,7 +340,7 @@
       "wfo": "LOT",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-15T06:33:19Z"
+      "generated_utc": "2026-12-16T04:19:11Z"
     },
     "primary_links": [
       {
