@@ -7,7 +7,7 @@
     "wfo": "HUN",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-16T04:18:58Z",
+    "generated_utc": "2026-12-16T19:30:16Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -2022,18 +2022,18 @@
       "id": "iem-lsr-HUN-78",
       "properties": {
         "report_id": "iem-lsr-HUN-78",
-        "report_type": "TSTM WND DMG",
-        "event_category": "thunderstorm_wind",
-        "valid_utc": "202612150024",
-        "standard_time_display": "2026-12-14 18:24 CST",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202612150021",
+        "standard_time_display": "2026-12-14 18:21 CST",
         "wfo": "HUN",
         "county_or_zone": "Jackson",
         "city": "3 SW Skyline",
         "state": "AL",
         "magnitude": null,
         "magnitude_units": null,
-        "source": "911 Call Center",
-        "event_narrative": "911 call center reported a trailer over the roadway with additional debris around it. Additional analysis will be done to assess if a tornado was present."
+        "source": "NWS Storm Survey",
+        "event_narrative": "NWS Survey found evidence of an EF-1 tornado in the Skyline community along CR 17."
       },
       "geometry": {
         "type": "Point",
@@ -2058,6 +2058,32 @@
         "state": "AL",
         "magnitude": null,
         "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "911 call center reported a trailer over the roadway with additional debris around it. Additional analysis will be done to assess if a tornado was present."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.15,
+          34.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HUN-80",
+      "properties": {
+        "report_id": "iem-lsr-HUN-80",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612150024",
+        "standard_time_display": "2026-12-14 18:24 CST",
+        "wfo": "HUN",
+        "county_or_zone": "Jackson",
+        "city": "3 SW Skyline",
+        "state": "AL",
+        "magnitude": null,
+        "magnitude_units": null,
         "source": "Emergency Mngr",
         "event_narrative": "EMA reported damage to a structure_ mostly cosmetic_ along CR 17 in Jackson County. Additional analysis will be used to assess if a tornado was present."
       },
@@ -2071,9 +2097,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-HUN-80",
+      "id": "iem-lsr-HUN-81",
       "properties": {
-        "report_id": "iem-lsr-HUN-80",
+        "report_id": "iem-lsr-HUN-81",
         "report_type": "TSTM WND DMG",
         "event_category": "thunderstorm_wind",
         "valid_utc": "202612150025",

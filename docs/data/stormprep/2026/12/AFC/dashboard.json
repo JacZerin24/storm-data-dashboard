@@ -6,7 +6,7 @@
     "wfo": "AFC",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-16T04:16:46Z",
+    "generated_utc": "2026-12-16T19:25:26Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,15 @@
     "year": 2026,
     "month": 12,
     "wfo": "AFC",
-    "total_candidate_reports": 29,
-    "mapped_candidate_reports": 29,
+    "total_candidate_reports": 31,
+    "mapped_candidate_reports": 31,
     "candidate_report_counts": {
       "thunderstorm_wind": 3,
-      "winter": 26
+      "winter": 28
     },
     "candidate_report_type_counts": {
       "NON-TSTM WND GST": 3,
-      "SNOW": 25,
+      "SNOW": 27,
       "SNOW/ICE DAMAGE": 1
     },
     "nws_api_alert_count": 0,
@@ -685,6 +685,50 @@
       "ugc": "AKC020",
       "ugc_name": "Anchorage",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AFC-30",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612160730",
+      "standard_time_display": "2026-12-15 22:30 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AFC",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 10.0,
+      "magnitude_qualifier": null,
+      "city": "Kodiak",
+      "county": "Kodiak Island",
+      "state": "AK",
+      "source": "Trained Spotter",
+      "remark": "10 inches of snowfall since 12:00 PM 12/15.",
+      "lat": 57.79,
+      "lon": -152.4,
+      "ugc": "AKC150",
+      "ugc_name": "Kodiak Island",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AFC-31",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612160739",
+      "standard_time_display": "2026-12-15 22:39 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AFC",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 8.0,
+      "magnitude_qualifier": null,
+      "city": "Kodiak",
+      "county": "Kodiak Island",
+      "state": "AK",
+      "source": "Law Enforcement",
+      "remark": "Kodiak Police Dispatch said 8 inches of snow since 12:00 PM.",
+      "lat": 57.8,
+      "lon": -152.37,
+      "ugc": "AKC150",
+      "ugc_name": "Kodiak Island",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AFC&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -693,7 +737,7 @@
       "wfo": "AFC",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-16T04:16:46Z"
+      "generated_utc": "2026-12-16T19:25:33Z"
     },
     "primary_links": [
       {
