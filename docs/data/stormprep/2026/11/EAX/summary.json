@@ -3,15 +3,23 @@
   "year": 2026,
   "month": 11,
   "wfo": "EAX",
-  "total_candidate_reports": 0,
-  "mapped_candidate_reports": 0,
-  "candidate_report_counts": {},
-  "candidate_report_type_counts": {},
+  "total_candidate_reports": 12,
+  "mapped_candidate_reports": 12,
+  "candidate_report_counts": {
+    "thunderstorm_wind": 1,
+    "tornado": 1,
+    "winter": 10
+  },
+  "candidate_report_type_counts": {
+    "SNOW": 10,
+    "TORNADO": 1,
+    "TSTM WND DMG": 1
+  },
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
-    "LSR fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ]
 }
