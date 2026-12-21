@@ -3,18 +3,15 @@
   "year": 2026,
   "month": 12,
   "wfo": "EPZ",
-  "total_candidate_reports": 1,
-  "mapped_candidate_reports": 1,
-  "candidate_report_counts": {
-    "winter": 1
-  },
-  "candidate_report_type_counts": {
-    "SNOW SQUALL": 1
-  },
+  "total_candidate_reports": 0,
+  "mapped_candidate_reports": 0,
+  "candidate_report_counts": {},
+  "candidate_report_type_counts": {},
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
+    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/gis/lsr.py?wfo=EPZ&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=EPZ&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ]

@@ -3,26 +3,15 @@
   "year": 2026,
   "month": 11,
   "wfo": "SGX",
-  "total_candidate_reports": 17,
-  "mapped_candidate_reports": 17,
-  "candidate_report_counts": {
-    "flooding": 9,
-    "marine": 3,
-    "other": 1,
-    "thunderstorm_wind": 4
-  },
-  "candidate_report_type_counts": {
-    "COASTAL FLOOD": 5,
-    "FLOOD": 4,
-    "HIGH SURF": 1,
-    "MARINE TSTM WIND": 2,
-    "RAIN": 1,
-    "TSTM WND GST": 4
-  },
+  "total_candidate_reports": 0,
+  "mapped_candidate_reports": 0,
+  "candidate_report_counts": {},
+  "candidate_report_type_counts": {},
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
+    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/gis/lsr.py?wfo=SGX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ]
 }

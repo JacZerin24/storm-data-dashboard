@@ -6,7 +6,7 @@
     "wfo": "CRP",
     "start_utc": "2026-10-01T00:00:00Z",
     "end_utc": "2026-11-01T00:00:00Z",
-    "generated_utc": "2026-12-20T15:16:03Z",
+    "generated_utc": "2026-12-21T23:30:38Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,18 +17,15 @@
     "year": 2026,
     "month": 10,
     "wfo": "CRP",
-    "total_candidate_reports": 1,
-    "mapped_candidate_reports": 1,
-    "candidate_report_counts": {
-      "flooding": 1
-    },
-    "candidate_report_type_counts": {
-      "FLASH FLOOD": 1
-    },
+    "total_candidate_reports": 0,
+    "mapped_candidate_reports": 0,
+    "candidate_report_counts": {},
+    "candidate_report_type_counts": {},
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
     "source_warnings": [
+      "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/gis/lsr.py?wfo=CRP&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
     ]
   },
@@ -40,39 +37,17 @@
     "dat_tornado_tracks": null
   },
   "source_warnings": [
+    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/gis/lsr.py?wfo=CRP&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ],
-  "candidate_reports": [
-    {
-      "report_id": "iem-lsr-CRP-1",
-      "source_dataset": "IEM Local Storm Reports archive",
-      "valid_utc": "202610011113",
-      "standard_time_display": "2026-10-01 05:13 CST",
-      "standard_time_zone": "CST",
-      "wfo": "CRP",
-      "report_type": "FLASH FLOOD",
-      "event_category": "flooding",
-      "magnitude": null,
-      "magnitude_qualifier": null,
-      "city": "3 ESE Orvil",
-      "county": "Webb",
-      "state": "TX",
-      "source": "Law Enforcement",
-      "remark": "Reports of flooded streets or water partially covering roadways over the north side of Laredo. Mainly between Bob Bullock Loop and I-35 north of Shiloh Drive. Time taken from Laredo Police Department social media post.",
-      "lat": 27.61,
-      "lon": -99.46,
-      "ugc": "TXC479",
-      "ugc_name": "Webb",
-      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=CRP&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv"
-    }
-  ],
+  "candidate_reports": [],
   "product_collections": {
     "metadata": {
       "schema_version": "0.2.4",
       "wfo": "CRP",
       "start_utc": "2026-10-01T00:00:00Z",
       "end_utc": "2026-11-01T00:00:00Z",
-      "generated_utc": "2026-12-20T15:16:03Z"
+      "generated_utc": "2026-12-21T23:31:38Z"
     },
     "primary_links": [
       {
