@@ -7,12 +7,169 @@
     "wfo": "ARX",
     "start_utc": "2026-10-01T00:00:00Z",
     "end_utc": "2026-11-01T00:00:00Z",
-    "generated_utc": "2026-12-21T23:15:31Z",
+    "generated_utc": "2026-12-22T16:43:59Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=ARX&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-ARX-1",
+      "properties": {
+        "report_id": "iem-lsr-ARX-1",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202610011200",
+        "standard_time_display": "2026-10-01 06:00 CST",
+        "wfo": "ARX",
+        "county_or_zone": "Crawford",
+        "city": "1 S De Soto",
+        "state": "WI",
+        "magnitude": 1.02,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.19,
+          43.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-ARX-2",
+      "properties": {
+        "report_id": "iem-lsr-ARX-2",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202610011200",
+        "standard_time_display": "2026-10-01 06:00 CST",
+        "wfo": "ARX",
+        "county_or_zone": "Grant",
+        "city": "1 W Platteville",
+        "state": "WI",
+        "magnitude": 1.3,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.49,
+          42.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-ARX-3",
+      "properties": {
+        "report_id": "iem-lsr-ARX-3",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202610012217",
+        "standard_time_display": "2026-10-01 16:17 CST",
+        "wfo": "ARX",
+        "county_or_zone": "Olmsted",
+        "city": "3 SW Cummingsville",
+        "state": "MN",
+        "magnitude": 0.2,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.3,
+          43.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-ARX-4",
+      "properties": {
+        "report_id": "iem-lsr-ARX-4",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202610021200",
+        "standard_time_display": "2026-10-02 06:00 CST",
+        "wfo": "ARX",
+        "county_or_zone": "Crawford",
+        "city": "1 S De Soto",
+        "state": "WI",
+        "magnitude": 0.14,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.19,
+          43.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-ARX-5",
+      "properties": {
+        "report_id": "iem-lsr-ARX-5",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202610161200",
+        "standard_time_display": "2026-10-16 06:00 CST",
+        "wfo": "ARX",
+        "county_or_zone": "Crawford",
+        "city": "1 S De Soto",
+        "state": "WI",
+        "magnitude": 1.07,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.19,
+          43.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-ARX-6",
+      "properties": {
+        "report_id": "iem-lsr-ARX-6",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202610161352",
+        "standard_time_display": "2026-10-16 07:52 CST",
+        "wfo": "ARX",
+        "county_or_zone": "Olmsted",
+        "city": "3 SW Cummingsville",
+        "state": "MN",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.3,
+          43.85
+        ]
+      }
+    }
+  ]
 }

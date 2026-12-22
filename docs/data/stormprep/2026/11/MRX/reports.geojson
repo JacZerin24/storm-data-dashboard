@@ -7,12 +7,507 @@
     "wfo": "MRX",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-12-21T22:26:09Z",
+    "generated_utc": "2026-12-22T16:43:35Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MRX&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-1",
+      "properties": {
+        "report_id": "iem-lsr-MRX-1",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611040900",
+        "standard_time_display": "2026-11-04 04:00 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Sevier",
+        "city": "3 SE Wears Valley",
+        "state": "TN",
+        "magnitude": 56.0,
+        "magnitude_units": null,
+        "source": "Park/Forest Servi",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.61,
+          35.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-2",
+      "properties": {
+        "report_id": "iem-lsr-MRX-2",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611041310",
+        "standard_time_display": "2026-11-04 08:10 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Blount",
+        "city": "Cades Cove",
+        "state": "TN",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Park/Forest Servi",
+        "event_narrative": "Cades Cove Loop Road temporarily closed this morning due to downed trees."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.83,
+          35.61
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-3",
+      "properties": {
+        "report_id": "iem-lsr-MRX-3",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611041515",
+        "standard_time_display": "2026-11-04 10:15 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Greene",
+        "city": "2 S Camp Creek",
+        "state": "TN",
+        "magnitude": 53.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.76,
+          36.06
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-4",
+      "properties": {
+        "report_id": "iem-lsr-MRX-4",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611050715",
+        "standard_time_display": "2026-11-05 02:15 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Polk",
+        "city": "2 W Mccaysville-Copperh",
+        "state": "TN",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Law Enforcement",
+        "event_narrative": "Report of water going into homes in the Grassy Creek community."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.41,
+          35.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-5",
+      "properties": {
+        "report_id": "iem-lsr-MRX-5",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611050725",
+        "standard_time_display": "2026-11-05 02:25 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Polk",
+        "city": "Mccaysville-Copperhill",
+        "state": "TN",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Local Official",
+        "event_narrative": "Ocoee River came out of its banks with numerous downtown streets flooded."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.37,
+          34.99
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-6",
+      "properties": {
+        "report_id": "iem-lsr-MRX-6",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611141215",
+        "standard_time_display": "2026-11-14 07:15 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Sevier",
+        "city": "LeConte Lodge",
+        "state": "TN",
+        "magnitude": 7.5,
+        "magnitude_units": null,
+        "source": "Co-Op Observer",
+        "event_narrative": "7.5 inches of storm total snowfall measured at Mount LeConte Lodge."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.44,
+          35.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-7",
+      "properties": {
+        "report_id": "iem-lsr-MRX-7",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611141315",
+        "standard_time_display": "2026-11-14 08:15 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Carter",
+        "city": "4 SW Roan Mountain",
+        "state": "TN",
+        "magnitude": 3.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.13,
+          36.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-8",
+      "properties": {
+        "report_id": "iem-lsr-MRX-8",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611141700",
+        "standard_time_display": "2026-11-14 12:00 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Carter",
+        "city": "4 S Roan Mountain",
+        "state": "TN",
+        "magnitude": 3.3,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.1,
+          36.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-9",
+      "properties": {
+        "report_id": "iem-lsr-MRX-9",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611271415",
+        "standard_time_display": "2026-11-27 09:15 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Lee",
+        "city": "3 E Jonesville",
+        "state": "VA",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Spotter reports 1 inch of snow on grassy and elevated surfaces. Roads clear."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.06,
+          36.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-10",
+      "properties": {
+        "report_id": "iem-lsr-MRX-10",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611271456",
+        "standard_time_display": "2026-11-27 09:56 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Carter",
+        "city": "Roan Mountain",
+        "state": "TN",
+        "magnitude": 2.0,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Trained spotter / former NWS employee reports 2 inches of snow covering the ground in Roan Mountain at 3800-foot elevation."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.07,
+          36.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-11",
+      "properties": {
+        "report_id": "iem-lsr-MRX-11",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611271506",
+        "standard_time_display": "2026-11-27 10:06 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Sevier",
+        "city": "3 N Newfound Gap",
+        "state": "TN",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Inch of snow covering grassy / elevated surfaces at LeConte Lodge. Elevation 6360 feet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.44,
+          35.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-12",
+      "properties": {
+        "report_id": "iem-lsr-MRX-12",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611271601",
+        "standard_time_display": "2026-11-27 11:01 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Washington",
+        "city": "Abingdon",
+        "state": "VA",
+        "magnitude": 0.5,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Dusting to 1/2 an inch of snow on grassy surfaces per social media / public reports."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.98,
+          36.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-13",
+      "properties": {
+        "report_id": "iem-lsr-MRX-13",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202611271633",
+        "standard_time_display": "2026-11-27 11:33 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Scott",
+        "city": "Oneida",
+        "state": "TN",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Public report relayed via social media."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.52,
+          36.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-14",
+      "properties": {
+        "report_id": "iem-lsr-MRX-14",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611291600",
+        "standard_time_display": "2026-11-29 11:00 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Sevier",
+        "city": "3 E Wears Valley",
+        "state": "TN",
+        "magnitude": 57.0,
+        "magnitude_units": null,
+        "source": "Park/Forest Srvc",
+        "event_narrative": "Measured gust at Cove Mountain."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.61,
+          35.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-15",
+      "properties": {
+        "report_id": "iem-lsr-MRX-15",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611291945",
+        "standard_time_display": "2026-11-29 14:45 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Sevier",
+        "city": "Gatlinburg",
+        "state": "TN",
+        "magnitude": 48.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Elevation: 1665 feet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.5,
+          35.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-16",
+      "properties": {
+        "report_id": "iem-lsr-MRX-16",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611292016",
+        "standard_time_display": "2026-11-29 15:16 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Monroe",
+        "city": "3 NE Coker Creek",
+        "state": "TN",
+        "magnitude": 50.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Elevation: 1835 feet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.24,
+          35.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-17",
+      "properties": {
+        "report_id": "iem-lsr-MRX-17",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611300000",
+        "standard_time_display": "2026-11-29 19:00 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Sevier",
+        "city": "3 N Elkmont",
+        "state": "TN",
+        "magnitude": 81.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Cove Mountain max wind gust."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.59,
+          35.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-18",
+      "properties": {
+        "report_id": "iem-lsr-MRX-18",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611300015",
+        "standard_time_display": "2026-11-29 19:15 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Greene",
+        "city": "2 S Camp Creek",
+        "state": "TN",
+        "magnitude": 55.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.76,
+          36.06
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MRX-19",
+      "properties": {
+        "report_id": "iem-lsr-MRX-19",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611300130",
+        "standard_time_display": "2026-11-29 20:30 EST",
+        "wfo": "MRX",
+        "county_or_zone": "Greene",
+        "city": "2 S Camp Creek",
+        "state": "TN",
+        "magnitude": 61.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.76,
+          36.06
+        ]
+      }
+    }
+  ]
 }

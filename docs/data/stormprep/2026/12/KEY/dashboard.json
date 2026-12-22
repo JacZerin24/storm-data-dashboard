@@ -6,7 +6,7 @@
     "wfo": "KEY",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-21T19:57:22Z",
+    "generated_utc": "2026-12-22T16:42:05Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,17 +17,25 @@
     "year": 2026,
     "month": 12,
     "wfo": "KEY",
-    "total_candidate_reports": 0,
-    "mapped_candidate_reports": 0,
-    "candidate_report_counts": {},
-    "candidate_report_type_counts": {},
+    "total_candidate_reports": 3,
+    "mapped_candidate_reports": 3,
+    "candidate_report_counts": {
+      "marine": 1,
+      "thunderstorm_wind": 1,
+      "tornado": 1
+    },
+    "candidate_report_type_counts": {
+      "MARINE TSTM WIND": 1,
+      "NON-TSTM WND GST": 1,
+      "WATERSPOUT": 1
+    },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
     "source_warnings": [
-      "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/gis/lsr.py?wfo=KEY&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=KEY&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-      "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+      "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+      "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
     ]
   },
   "sources": {
@@ -38,18 +46,85 @@
     "dat_tornado_tracks": null
   },
   "source_warnings": [
-    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/gis/lsr.py?wfo=KEY&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=KEY&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ],
-  "candidate_reports": [],
+  "candidate_reports": [
+    {
+      "report_id": "iem-lsr-KEY-1",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612102130",
+      "standard_time_display": "2026-12-10 16:30 EST",
+      "standard_time_zone": "EST",
+      "wfo": "KEY",
+      "report_type": "WATERSPOUT",
+      "event_category": "tornado",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "6 S Key Colony Beach",
+      "county": "GMZ053",
+      "state": "FL",
+      "source": "Public",
+      "remark": "A report of two waterspouts was submitted via social media by a member of the public in Key Colony Beach. The waterspouts were associated with a line of clouds that were oriented from west to east ahead of an approaching cold front. In the photo included with the report_ both waterspouts have vertical condensation funnels. The waterspout on the left had a slightly thicker condensation funnel that extended approximately 1/5th of the way down from the base of the parent cloud_ and a faint condensation shell was visible in the photo. This waterspout lingered for approximately 20 minutes. The condensation funnel never lowered farther_ and no spray ring was visible. The waterspout on the right had a slightly narrower condensation funnel_ and lingered only for a couple of minutes. No spray ring was associated with the waterspout on the right as well.",
+      "lat": 24.64,
+      "lon": -80.98,
+      "ugc": "GMZ053",
+      "ugc_name": "Straits of Florida from Craig Key to west end of Seven Mile Bridge out 20 NM",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=KEY&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-KEY-2",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612150401",
+      "standard_time_display": "2026-12-14 23:01 EST",
+      "standard_time_zone": "EST",
+      "wfo": "KEY",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 46.0,
+      "magnitude_qualifier": null,
+      "city": "Alligator Reef Light",
+      "county": "GMZ052",
+      "state": "FL",
+      "source": "Mesonet",
+      "remark": "A SW wind gust of 40 knots or 46 mph was recorded by the XHKB Weatherflow mesonet site at Alligator Reef Light.",
+      "lat": 24.85,
+      "lon": -80.62,
+      "ugc": "GMZ052",
+      "ugc_name": "Straits of Florida from Ocean Reef to Craig Key out 20 NM",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=KEY&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-KEY-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612151036",
+      "standard_time_display": "2026-12-15 05:36 EST",
+      "standard_time_zone": "EST",
+      "wfo": "KEY",
+      "report_type": "NON-TSTM WND GST",
+      "event_category": "thunderstorm_wind",
+      "magnitude": 40.0,
+      "magnitude_qualifier": null,
+      "city": "Smith Shoal Light",
+      "county": "GMZ033",
+      "state": "FL",
+      "source": "Mesonet",
+      "remark": "A NNW wind gust of 35 knots or 40 mph was recorded by the XHKB Weatherflow mesonet site Smith Shoal Light.",
+      "lat": 24.72,
+      "lon": -81.92,
+      "ugc": "GMZ033",
+      "ugc_name": "Gulf of America from East Cape Sable to Chokoloskee 20 to 60 NM out and beyond 5 fathoms",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=KEY&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    }
+  ],
   "product_collections": {
     "metadata": {
       "schema_version": "0.2.4",
       "wfo": "KEY",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-21T19:58:23Z"
+      "generated_utc": "2026-12-22T16:42:06Z"
     },
     "primary_links": [
       {

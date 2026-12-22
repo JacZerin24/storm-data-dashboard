@@ -7,12 +7,247 @@
     "wfo": "CLE",
     "start_utc": "2026-10-01T00:00:00Z",
     "end_utc": "2026-11-01T00:00:00Z",
-    "generated_utc": "2026-12-21T23:29:38Z",
+    "generated_utc": "2026-12-22T16:44:05Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=CLE&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CLE-1",
+      "properties": {
+        "report_id": "iem-lsr-CLE-1",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610140650",
+        "standard_time_display": "2026-10-14 01:50 EST",
+        "wfo": "CLE",
+        "county_or_zone": "Ottawa",
+        "city": "1 SSW South Bass Island",
+        "state": "OH",
+        "magnitude": 39.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Mesonet station SBIO1 9 NE Port Clinton."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.84,
+          41.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CLE-2",
+      "properties": {
+        "report_id": "iem-lsr-CLE-2",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610140650",
+        "standard_time_display": "2026-10-14 01:50 EST",
+        "wfo": "CLE",
+        "county_or_zone": "Ottawa",
+        "city": "1 SSW South Bass Island",
+        "state": "OH",
+        "magnitude": 39.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Corrects previous tstm wnd gst report from 1 SSW South Bass Island. Mesonet station SBIO1 9 NE Port Clinton."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.84,
+          41.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CLE-3",
+      "properties": {
+        "report_id": "iem-lsr-CLE-3",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610160915",
+        "standard_time_display": "2026-10-16 04:15 EST",
+        "wfo": "CLE",
+        "county_or_zone": "Ottawa",
+        "city": "1 SSW South Bass Island",
+        "state": "OH",
+        "magnitude": 44.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Mesonet station SBIO1 9 NE Port Clinton."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.84,
+          41.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CLE-4",
+      "properties": {
+        "report_id": "iem-lsr-CLE-4",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610161052",
+        "standard_time_display": "2026-10-16 05:52 EST",
+        "wfo": "CLE",
+        "county_or_zone": "Cuyahoga",
+        "city": "1 NNE Cleveland",
+        "state": "OH",
+        "magnitude": 39.0,
+        "magnitude_units": null,
+        "source": "ASOS",
+        "event_narrative": "ASOS station KBKL Cleveland measured a 34 kt marine thunderstorm wind gust."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.68,
+          41.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CLE-5",
+      "properties": {
+        "report_id": "iem-lsr-CLE-5",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610161240",
+        "standard_time_display": "2026-10-16 07:40 EST",
+        "wfo": "CLE",
+        "county_or_zone": "LEZ146",
+        "city": "5 NW Cleveland",
+        "state": "OH",
+        "magnitude": 40.0,
+        "magnitude_units": null,
+        "source": "Buoy",
+        "event_narrative": "Corrects previous tstm wnd gst report from 5 NW Cleveland. Station 45176 - Cleveland Intake Crib Buoy."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.77,
+          41.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CLE-6",
+      "properties": {
+        "report_id": "iem-lsr-CLE-6",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610161240",
+        "standard_time_display": "2026-10-16 07:40 EST",
+        "wfo": "CLE",
+        "county_or_zone": "LEZ146",
+        "city": "5 NW Cleveland",
+        "state": "OH",
+        "magnitude": 40.0,
+        "magnitude_units": null,
+        "source": "Buoy",
+        "event_narrative": "Station 45176 - Cleveland Intake Crib Buoy."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.77,
+          41.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CLE-7",
+      "properties": {
+        "report_id": "iem-lsr-CLE-7",
+        "report_type": "WATERSPOUT",
+        "event_category": "tornado",
+        "valid_utc": "202610162134",
+        "standard_time_display": "2026-10-16 16:34 EST",
+        "wfo": "CLE",
+        "county_or_zone": "LEZ145",
+        "city": "5 NNW Lorain",
+        "state": "OH",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Video of a waterspout offshore Lakeview Beach."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.23,
+          41.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CLE-8",
+      "properties": {
+        "report_id": "iem-lsr-CLE-8",
+        "report_type": "WATERSPOUT",
+        "event_category": "tornado",
+        "valid_utc": "202610162143",
+        "standard_time_display": "2026-10-16 16:43 EST",
+        "wfo": "CLE",
+        "county_or_zone": "LEZ145",
+        "city": "4 NNW Lorain",
+        "state": "OH",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Webcam image of a waterspout on Lake Erie offshore the Lorain County lighthouse."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.21,
+          41.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-CLE-9",
+      "properties": {
+        "report_id": "iem-lsr-CLE-9",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610162200",
+        "standard_time_display": "2026-10-16 17:00 EST",
+        "wfo": "CLE",
+        "county_or_zone": "Lorain",
+        "city": "Sheffield Lake",
+        "state": "OH",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Reports of tree and property damage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.1,
+          41.49
+        ]
+      }
+    }
+  ]
 }

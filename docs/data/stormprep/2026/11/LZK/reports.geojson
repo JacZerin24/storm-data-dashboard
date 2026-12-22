@@ -7,12 +7,195 @@
     "wfo": "LZK",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-12-21T22:15:03Z",
+    "generated_utc": "2026-12-22T16:43:30Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LZK&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LZK-1",
+      "properties": {
+        "report_id": "iem-lsr-LZK-1",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202611222105",
+        "standard_time_display": "2026-11-22 15:05 CST",
+        "wfo": "LZK",
+        "county_or_zone": "ARC053",
+        "city": "Poyen",
+        "state": "AR",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Quarter size hail report from mPing near Poyen."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.64,
+          34.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LZK-2",
+      "properties": {
+        "report_id": "iem-lsr-LZK-2",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611222117",
+        "standard_time_display": "2026-11-22 15:17 CST",
+        "wfo": "LZK",
+        "county_or_zone": "ARC053",
+        "city": "1 W Prattsville",
+        "state": "AR",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Dispatch reports relayed to media of large trees down in the Prattsville area and along US 270 between Poyen and Prattsville."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.56,
+          34.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LZK-3",
+      "properties": {
+        "report_id": "iem-lsr-LZK-3",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202611222257",
+        "standard_time_display": "2026-11-22 16:57 CST",
+        "wfo": "LZK",
+        "county_or_zone": "ARC011",
+        "city": "1 NE Warren",
+        "state": "AR",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Media report of a quarter sized hail near Warren."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.06,
+          33.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LZK-4",
+      "properties": {
+        "report_id": "iem-lsr-LZK-4",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611291630",
+        "standard_time_display": "2026-11-29 10:30 CST",
+        "wfo": "LZK",
+        "county_or_zone": "Jackson",
+        "city": "2 NW Spriggs Mill",
+        "state": "AR",
+        "magnitude": 58.0,
+        "magnitude_units": null,
+        "source": "Department of Hig",
+        "event_narrative": "Delayed report. ARDOT station measured 58 mph wind gust."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.35,
+          35.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LZK-5",
+      "properties": {
+        "report_id": "iem-lsr-LZK-5",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611291700",
+        "standard_time_display": "2026-11-29 11:00 CST",
+        "wfo": "LZK",
+        "county_or_zone": "Garland",
+        "city": "4 E Gulpha Gorge",
+        "state": "AR",
+        "magnitude": 51.0,
+        "magnitude_units": null,
+        "source": "Department of Hig",
+        "event_narrative": "Delayed report. ARDOT station measured 51 mph non-thunderstorm wind gust."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.97,
+          34.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LZK-6",
+      "properties": {
+        "report_id": "iem-lsr-LZK-6",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611291806",
+        "standard_time_display": "2026-11-29 12:06 CST",
+        "wfo": "LZK",
+        "county_or_zone": "Clark",
+        "city": "1 E Arkadelphia",
+        "state": "AR",
+        "magnitude": 50.0,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Trained storm spotter estimated 50 mph winds & power outages in Arkadelphia."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.05,
+          34.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-LZK-7",
+      "properties": {
+        "report_id": "iem-lsr-LZK-7",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611291855",
+        "standard_time_display": "2026-11-29 12:55 CST",
+        "wfo": "LZK",
+        "county_or_zone": "Montgomery",
+        "city": "4 SW Mimosa",
+        "state": "AR",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Co-Op Observer",
+        "event_narrative": "NWS Observer reported tree down on power lines due to gusty winds."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.77,
+          34.45
+        ]
+      }
+    }
+  ]
 }

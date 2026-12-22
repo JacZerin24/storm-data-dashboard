@@ -7,12 +7,663 @@
     "wfo": "TAE",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-21T20:52:18Z",
+    "generated_utc": "2026-12-22T16:42:47Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=TAE&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-1",
+      "properties": {
+        "report_id": "iem-lsr-TAE-1",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202612042112",
+        "standard_time_display": "2026-12-04 16:12 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Early",
+        "city": "2 NE Saffold",
+        "state": "GA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Numerous pictures and video of a rotating wall cloud in the area with a brief TDS (tornadic debris signature) appearing on radar. Likely a brief tornado touchdown. No damage reported so far."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.02,
+          31.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-2",
+      "properties": {
+        "report_id": "iem-lsr-TAE-2",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202612042217",
+        "standard_time_display": "2026-12-04 17:17 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Early",
+        "city": "5 NE Hentown",
+        "state": "GA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Tornadic debris signature (TDS) on radar with a corresponding picture of a wall cloud from this area. There was likely a brief tornado touchdown in this rural area based on the TDS with no damage reported so far."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.8,
+          31.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-3",
+      "properties": {
+        "report_id": "iem-lsr-TAE-3",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202612050336",
+        "standard_time_display": "2026-12-04 22:36 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Madison",
+        "city": "2 NE Cherry Lake",
+        "state": "FL",
+        "magnitude": 7.43,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Rainfall total of 7.43 inches at the Cherry Lake Weatherstem_ most of which fell within a few hours."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.41,
+          30.61
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-4",
+      "properties": {
+        "report_id": "iem-lsr-TAE-4",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612050345",
+        "standard_time_display": "2026-12-04 22:45 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Madison",
+        "city": "Cherry Lake",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "social media report of water over roadways_ washed out roads_ and ditches flooded in the Cherry Lake area."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.43,
+          30.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-5",
+      "properties": {
+        "report_id": "iem-lsr-TAE-5",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612062344",
+        "standard_time_display": "2026-12-06 18:44 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Geneva",
+        "city": "1 E Hartford",
+        "state": "AL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Geneva County 911 Call Center reported power lines down on the east side of Hartford_ AL."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.68,
+          31.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-6",
+      "properties": {
+        "report_id": "iem-lsr-TAE-6",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612070944",
+        "standard_time_display": "2026-12-07 04:44 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Grady",
+        "city": "2 NW Elpino",
+        "state": "GA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Power lines and power poles damaged along highway 112. Possible tornado damage. Time from radar."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.26,
+          31.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-7",
+      "properties": {
+        "report_id": "iem-lsr-TAE-7",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612132305",
+        "standard_time_display": "2026-12-13 18:05 EST",
+        "wfo": "TAE",
+        "county_or_zone": "GMZ772",
+        "city": "43 S Cape San Blas",
+        "state": "FL",
+        "magnitude": 39.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Buoy 42027."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.3,
+          29.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-8",
+      "properties": {
+        "report_id": "iem-lsr-TAE-8",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612132305",
+        "standard_time_display": "2026-12-13 18:05 EST",
+        "wfo": "TAE",
+        "county_or_zone": "GMZ772",
+        "city": "43 S Cape San Blas",
+        "state": "FL",
+        "magnitude": 45.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Buoy 42027."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.3,
+          29.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-9",
+      "properties": {
+        "report_id": "iem-lsr-TAE-9",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612132324",
+        "standard_time_display": "2026-12-13 18:24 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Walton",
+        "city": "Miramar Beach",
+        "state": "FL",
+        "magnitude": 39.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.36,
+          30.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-10",
+      "properties": {
+        "report_id": "iem-lsr-TAE-10",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612132354",
+        "standard_time_display": "2026-12-13 18:54 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Walton",
+        "city": "1 NE Choctaw Beach",
+        "state": "FL",
+        "magnitude": 50.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.33,
+          30.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-11",
+      "properties": {
+        "report_id": "iem-lsr-TAE-11",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612140047",
+        "standard_time_display": "2026-12-13 19:47 EST",
+        "wfo": "TAE",
+        "county_or_zone": "GMZ735",
+        "city": "2 E Saint Andrews State",
+        "state": "FL",
+        "magnitude": 44.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.71,
+          30.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-12",
+      "properties": {
+        "report_id": "iem-lsr-TAE-12",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202612140915",
+        "standard_time_display": "2026-12-14 04:15 EST",
+        "wfo": "TAE",
+        "county_or_zone": "GMZ765",
+        "city": "Horseshoe Point",
+        "state": "FL",
+        "magnitude": 43.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Horseshoe Beach Weatherstem gusted to 43 mph."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.29,
+          29.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-13",
+      "properties": {
+        "report_id": "iem-lsr-TAE-13",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612140958",
+        "standard_time_display": "2026-12-14 04:58 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Dixie",
+        "city": "4 NW Shamrock",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Utility Company",
+        "event_narrative": "Trees down on power lines along NW 358 Hwy."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.19,
+          29.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-14",
+      "properties": {
+        "report_id": "iem-lsr-TAE-14",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612141005",
+        "standard_time_display": "2026-12-14 05:05 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Dixie",
+        "city": "2 NW Jonesboro",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Trees down along NW Highway 19."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.32,
+          29.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-15",
+      "properties": {
+        "report_id": "iem-lsr-TAE-15",
+        "report_type": "NON-TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612141030",
+        "standard_time_display": "2026-12-14 05:30 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Dixie",
+        "city": "2 NE Suwannee",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Utility Company",
+        "event_narrative": "Trees down on power lines."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.12,
+          29.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-16",
+      "properties": {
+        "report_id": "iem-lsr-TAE-16",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612141100",
+        "standard_time_display": "2026-12-14 06:00 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Taylor",
+        "city": "1 NW Steinhatchee",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Emergency Mngr",
+        "event_narrative": "Water covered several roads in Steinhatchee_ including at intersections of 1st and 1st_ and at 3rd and 3rd."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.4,
+          29.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-17",
+      "properties": {
+        "report_id": "iem-lsr-TAE-17",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612141108",
+        "standard_time_display": "2026-12-14 06:08 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Dixie",
+        "city": "2 NW Guaranto Springs",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Utility Company",
+        "event_narrative": "Trees down on power lines."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.96,
+          29.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-18",
+      "properties": {
+        "report_id": "iem-lsr-TAE-18",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612141130",
+        "standard_time_display": "2026-12-14 06:30 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Dixie",
+        "city": "Horseshoe Point",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Emergency Mngr",
+        "event_narrative": "Force of waves during coastal flooding pushed riprap onto Main Street."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.3,
+          29.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-19",
+      "properties": {
+        "report_id": "iem-lsr-TAE-19",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612141130",
+        "standard_time_display": "2026-12-14 06:30 EST",
+        "wfo": "TAE",
+        "county_or_zone": "GMZ765",
+        "city": "Suwannee",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Emergency Mngr",
+        "event_narrative": "2.5 feet of water over Mullett Road near Suwannee."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.15,
+          29.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-20",
+      "properties": {
+        "report_id": "iem-lsr-TAE-20",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202612141200",
+        "standard_time_display": "2026-12-14 07:00 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Dixie",
+        "city": "1 SE Jena",
+        "state": "FL",
+        "magnitude": 6.06,
+        "magnitude_units": null,
+        "source": "CoCoRaHS",
+        "event_narrative": "Observation Site ID: FL-TY-8 Data Provider: CoCoRaHS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.36,
+          29.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-21",
+      "properties": {
+        "report_id": "iem-lsr-TAE-21",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612141200",
+        "standard_time_display": "2026-12-14 07:00 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Lafayette",
+        "city": "3 S Grady",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Portions of SE Badger Road went underwater."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.93,
+          29.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-22",
+      "properties": {
+        "report_id": "iem-lsr-TAE-22",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202612141300",
+        "standard_time_display": "2026-12-14 08:00 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Lafayette",
+        "city": "3 W Cooks Hammock",
+        "state": "FL",
+        "magnitude": 5.5,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: COOPCKSF1 Data Provider: Synoptic (UCOOP)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.33,
+          29.92
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-23",
+      "properties": {
+        "report_id": "iem-lsr-TAE-23",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202612141630",
+        "standard_time_display": "2026-12-14 11:30 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Dixie",
+        "city": "Fletcher",
+        "state": "FL",
+        "magnitude": 5.89,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "FSWN Dixie County Emergency Services Station 3. Observed rain amount since 7 PM EST on Sunday 12/13. Observation Site ID: 1475W Data Provider: Synoptic (WEATHERSTEM)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.99,
+          29.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-24",
+      "properties": {
+        "report_id": "iem-lsr-TAE-24",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202612141700",
+        "standard_time_display": "2026-12-14 12:00 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Taylor",
+        "city": "1 E Steinhatchee",
+        "state": "FL",
+        "magnitude": 6.21,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "FSWN Taylor Steinhatchee School. 24-hour rainfall amount."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.38,
+          29.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TAE-25",
+      "properties": {
+        "report_id": "iem-lsr-TAE-25",
+        "report_type": "RAIN",
+        "event_category": "other",
+        "valid_utc": "202612142035",
+        "standard_time_display": "2026-12-14 15:35 EST",
+        "wfo": "TAE",
+        "county_or_zone": "Lafayette",
+        "city": "2 W Grady",
+        "state": "FL",
+        "magnitude": 8.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "24-hour rainfall of 8 inches since Sunday evening... still raining lightly. FSWN Lafayette Community Center."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.96,
+          29.95
+        ]
+      }
+    }
+  ]
 }

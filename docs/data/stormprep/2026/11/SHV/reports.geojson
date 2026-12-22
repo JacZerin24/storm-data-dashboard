@@ -7,12 +7,247 @@
     "wfo": "SHV",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-12-21T22:53:21Z",
+    "generated_utc": "2026-12-22T16:43:48Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=SHV&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SHV-1",
+      "properties": {
+        "report_id": "iem-lsr-SHV-1",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611030836",
+        "standard_time_display": "2026-11-03 02:36 CST",
+        "wfo": "SHV",
+        "county_or_zone": "McCurtain",
+        "city": "Valliant",
+        "state": "OK",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Emergency Manager",
+        "event_narrative": "Trees downed near N. Johnson and E. Lucas in Valliant_ Oklahoma."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.09,
+          34.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SHV-2",
+      "properties": {
+        "report_id": "iem-lsr-SHV-2",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202611031617",
+        "standard_time_display": "2026-11-03 10:17 CST",
+        "wfo": "SHV",
+        "county_or_zone": "Caddo",
+        "city": "4 E Oil City",
+        "state": "LA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "NWS Storm Survey",
+        "event_narrative": "This EF-0 tornado_ with peak winds of 75 mph and a peak width of 50 yards_ began near the Texas and Louisiana border to the west of Mooringsport_ LA on Parish Road 136 between the Black Bayou and Highway 49. The tornado did mainly tree damage along the roughly one and three-quarter mile track length_ ending just to the west of Interstate 49 in Caddo Parish_ LA. The period of the Tornado report was 1 minute."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.91,
+          32.73
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SHV-3",
+      "properties": {
+        "report_id": "iem-lsr-SHV-3",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202611031721",
+        "standard_time_display": "2026-11-03 11:21 CST",
+        "wfo": "SHV",
+        "county_or_zone": "De Soto",
+        "city": "7 W Keachi",
+        "state": "LA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "An EF-0 tornado_ with peak winds of 75 mph and a peak width of 150 yards_ began just south of Holmes Road in far northwestern DeSoto Parish in a rural and wooded area. It then continued northeastward in a predominantly rural area_ crossing into far southwestern Caddo Parish and ending just west of Four Forks Road and south of the Four Forks community. Despite the radar showing a few tornadic debris signatures_ the damage was confined to relatively light tree damage with no tree snaps or uproots. The period of the Tornado report was 6 minutes."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.03,
+          32.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SHV-4",
+      "properties": {
+        "report_id": "iem-lsr-SHV-4",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611031815",
+        "standard_time_display": "2026-11-03 12:15 CST",
+        "wfo": "SHV",
+        "county_or_zone": "Columbia",
+        "city": "2 S Magnolia",
+        "state": "AR",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Department of Hig",
+        "event_narrative": "Report of a tree down on AR-19 south of Magnolia."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.24,
+          33.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SHV-5",
+      "properties": {
+        "report_id": "iem-lsr-SHV-5",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611031831",
+        "standard_time_display": "2026-11-03 12:31 CST",
+        "wfo": "SHV",
+        "county_or_zone": "Caddo",
+        "city": "Shreveport",
+        "state": "LA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Report of ponding water on I-20 near Independence Stadium."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.79,
+          32.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SHV-6",
+      "properties": {
+        "report_id": "iem-lsr-SHV-6",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611031848",
+        "standard_time_display": "2026-11-03 12:48 CST",
+        "wfo": "SHV",
+        "county_or_zone": "Bossier",
+        "city": "2 N Bossier City",
+        "state": "LA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "NWS Employee",
+        "event_narrative": "Flooding on Benton Rd at 220."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.73,
+          32.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SHV-7",
+      "properties": {
+        "report_id": "iem-lsr-SHV-7",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611031850",
+        "standard_time_display": "2026-11-03 12:50 CST",
+        "wfo": "SHV",
+        "county_or_zone": "Columbia",
+        "city": "2 S Magnolia",
+        "state": "AR",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Department of Hig",
+        "event_narrative": "Report of a tree down on AR-19 south of Magnolia."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.24,
+          33.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SHV-8",
+      "properties": {
+        "report_id": "iem-lsr-SHV-8",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611031908",
+        "standard_time_display": "2026-11-03 13:08 CST",
+        "wfo": "SHV",
+        "county_or_zone": "Webster",
+        "city": "1 N Doyline",
+        "state": "LA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "911 Call Center",
+        "event_narrative": "Report of a tree down on LA-164 near Doyline."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.41,
+          32.54
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SHV-9",
+      "properties": {
+        "report_id": "iem-lsr-SHV-9",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202611031920",
+        "standard_time_display": "2026-11-03 13:20 CST",
+        "wfo": "SHV",
+        "county_or_zone": "Bossier",
+        "city": "1 W Bossier City",
+        "state": "LA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "NWS Employee",
+        "event_narrative": "Report of a car stalled in flooding on Traffic St in Bossier City."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.74,
+          32.52
+        ]
+      }
+    }
+  ]
 }

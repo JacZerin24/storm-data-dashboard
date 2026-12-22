@@ -6,7 +6,7 @@
     "wfo": "BRO",
     "start_utc": "2026-10-01T00:00:00Z",
     "end_utc": "2026-11-01T00:00:00Z",
-    "generated_utc": "2026-12-21T23:22:34Z",
+    "generated_utc": "2026-12-22T16:44:02Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,20 @@
     "year": 2026,
     "month": 10,
     "wfo": "BRO",
-    "total_candidate_reports": 0,
-    "mapped_candidate_reports": 0,
-    "candidate_report_counts": {},
-    "candidate_report_type_counts": {},
+    "total_candidate_reports": 3,
+    "mapped_candidate_reports": 3,
+    "candidate_report_counts": {
+      "flooding": 1,
+      "thunderstorm_wind": 2
+    },
+    "candidate_report_type_counts": {
+      "FLASH FLOOD": 1,
+      "NON-TSTM WND DMG": 2
+    },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
     "tornado_track_count": 0,
     "source_warnings": [
-      "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/gis/lsr.py?wfo=BRO&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
     ]
   },
@@ -37,17 +42,83 @@
     "dat_tornado_tracks": null
   },
   "source_warnings": [
-    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/gis/lsr.py?wfo=BRO&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ],
-  "candidate_reports": [],
+  "candidate_reports": [
+    {
+      "report_id": "iem-lsr-BRO-1",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202610020337",
+      "standard_time_display": "2026-10-01 21:37 CST",
+      "standard_time_zone": "CST",
+      "wfo": "BRO",
+      "report_type": "FLASH FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "5 WNW Sullivan City",
+      "county": "Starr",
+      "state": "TX",
+      "source": "Law Enforcement",
+      "remark": "Law enforcement reported a couple of road closures.",
+      "lat": 26.3,
+      "lon": -98.63,
+      "ugc": "TXC427",
+      "ugc_name": "Starr",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=BRO&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-BRO-2",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202610170825",
+      "standard_time_display": "2026-10-17 02:25 CST",
+      "standard_time_zone": "CST",
+      "wfo": "BRO",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "4 WSW Harlingen",
+      "county": "Cameron",
+      "state": "TX",
+      "source": "Broadcast Media",
+      "remark": "Corrects report time (3:25 AM) from previous non-tstm wnd dmg report from 4 WSW Harlingen. Broadcast media member reported the canopy of a gas station was blown over by the winds at the corner of old 83 and Dilworth Road.",
+      "lat": 26.18,
+      "lon": -97.75,
+      "ugc": "TXC061",
+      "ugc_name": "Cameron",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=BRO&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-BRO-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202610172025",
+      "standard_time_display": "2026-10-17 14:25 CST",
+      "standard_time_zone": "CST",
+      "wfo": "BRO",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "4 WSW Harlingen",
+      "county": "Cameron",
+      "state": "TX",
+      "source": "Broadcast Media",
+      "remark": "Broadcast media member reported the canopy of a gas station was blown over by the winds at the corner of old 83 and Dilworth Road.",
+      "lat": 26.18,
+      "lon": -97.75,
+      "ugc": "TXC061",
+      "ugc_name": "Cameron",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=BRO&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv"
+    }
+  ],
   "product_collections": {
     "metadata": {
       "schema_version": "0.2.4",
       "wfo": "BRO",
       "start_utc": "2026-10-01T00:00:00Z",
       "end_utc": "2026-11-01T00:00:00Z",
-      "generated_utc": "2026-12-21T23:23:34Z"
+      "generated_utc": "2026-12-22T16:44:02Z"
     },
     "primary_links": [
       {

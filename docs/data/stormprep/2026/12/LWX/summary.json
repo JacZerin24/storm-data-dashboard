@@ -3,15 +3,27 @@
   "year": 2026,
   "month": 12,
   "wfo": "LWX",
-  "total_candidate_reports": 0,
-  "mapped_candidate_reports": 0,
-  "candidate_report_counts": {},
-  "candidate_report_type_counts": {},
+  "total_candidate_reports": 118,
+  "mapped_candidate_reports": 118,
+  "candidate_report_counts": {
+    "marine": 4,
+    "other": 2,
+    "thunderstorm_wind": 69,
+    "winter": 43
+  },
+  "candidate_report_type_counts": {
+    "LANDSLIDE": 1,
+    "MARINE TSTM WIND": 4,
+    "NON-TSTM WND DMG": 28,
+    "NON-TSTM WND GST": 40,
+    "RAIN": 1,
+    "SNOW": 43,
+    "TSTM WND GST": 1
+  },
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
-    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/gis/lsr.py?wfo=LWX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=LWX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ]

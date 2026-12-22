@@ -7,12 +7,143 @@
     "wfo": "TSA",
     "start_utc": "2026-11-01T00:00:00Z",
     "end_utc": "2026-12-01T00:00:00Z",
-    "generated_utc": "2026-12-21T23:02:25Z",
+    "generated_utc": "2026-12-22T16:43:52Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=TSA&sts=2026-11-01T00%3A00%3A00Z&ets=2026-12-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TSA-1",
+      "properties": {
+        "report_id": "iem-lsr-TSA-1",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202611030517",
+        "standard_time_display": "2026-11-02 23:17 CST",
+        "wfo": "TSA",
+        "county_or_zone": "Rogers",
+        "city": "4 SW Talala",
+        "state": "OK",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "NWS Storm Survey",
+        "event_narrative": "A tornado snapped numerous large tree limbs_ moved into terrain that was inaccessible by road_ and produced a TDS from the KINX WSR-88D radar."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.75,
+          36.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TSA-2",
+      "properties": {
+        "report_id": "iem-lsr-TSA-2",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611030710",
+        "standard_time_display": "2026-11-03 01:10 CST",
+        "wfo": "TSA",
+        "county_or_zone": "Mayes",
+        "city": "1 NE Adair",
+        "state": "OK",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Emergency Manager",
+        "event_narrative": "Possibly associated w/ tornado."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.26,
+          36.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TSA-3",
+      "properties": {
+        "report_id": "iem-lsr-TSA-3",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202611030710",
+        "standard_time_display": "2026-11-03 01:10 CST",
+        "wfo": "TSA",
+        "county_or_zone": "Mayes",
+        "city": "2 NE Adair",
+        "state": "OK",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "NWS Storm Survey",
+        "event_narrative": "A tornado damaged a home_ severely damaged an outbuilding_ uprooted numerous trees_ and snapped several wooden power poles."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.25,
+          36.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TSA-4",
+      "properties": {
+        "report_id": "iem-lsr-TSA-4",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202611030815",
+        "standard_time_display": "2026-11-03 02:15 CST",
+        "wfo": "TSA",
+        "county_or_zone": "Choctaw",
+        "city": "Fort Towson",
+        "state": "OK",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Emergency Manager",
+        "event_narrative": "Strong thunderstorm wind uprooted trees and damaged outbuildings."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.27,
+          34.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TSA-5",
+      "properties": {
+        "report_id": "iem-lsr-TSA-5",
+        "report_type": "TORNADO",
+        "event_category": "tornado",
+        "valid_utc": "202611030816",
+        "standard_time_display": "2026-11-03 02:16 CST",
+        "wfo": "TSA",
+        "county_or_zone": "Crawford",
+        "city": "2 NW Cedarville",
+        "state": "AR",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "NWS Storm Survey",
+        "event_narrative": "A tornado uprooted numerous trees_ snapped the trunks of a couple trees_ and snapped numerous large tree limbs. The tornado produced a tornadic debris signature from the KSRX WSR-88D_ and was rated EF-1 based on the damage it produced."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.4,
+          35.58
+        ]
+      }
+    }
+  ]
 }

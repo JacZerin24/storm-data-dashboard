@@ -7,12 +7,533 @@
     "wfo": "HGX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-21T19:45:13Z",
+    "generated_utc": "2026-12-22T16:41:57Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=HGX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-1",
+      "properties": {
+        "report_id": "iem-lsr-HGX-1",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612131625",
+        "standard_time_display": "2026-12-13 10:25 CST",
+        "wfo": "HGX",
+        "county_or_zone": null,
+        "city": "22 E Galveston",
+        "state": null,
+        "magnitude": 46.0,
+        "magnitude_units": null,
+        "source": "Buoy",
+        "event_narrative": "Wind gust to 40 knots at the buoy 20 NM east of Galveston. Observation Site ID: KGVW Data Provider: Synoptic (ASOS/AWOS)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.55,
+          29.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-2",
+      "properties": {
+        "report_id": "iem-lsr-HGX-2",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202612131649",
+        "standard_time_display": "2026-12-13 10:49 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Galveston",
+        "city": "15 SW High Island",
+        "state": "TX",
+        "magnitude": 40.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: WFCRB Data Provider: Synoptic (WeatherFlow)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.62,
+          29.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-3",
+      "properties": {
+        "report_id": "iem-lsr-HGX-3",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202612131700",
+        "standard_time_display": "2026-12-13 11:00 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Galveston",
+        "city": "2 N High Island",
+        "state": "TX",
+        "magnitude": 46.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: HIST2 Data Provider: Synoptic (MARITIME)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.39,
+          29.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-4",
+      "properties": {
+        "report_id": "iem-lsr-HGX-4",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132030",
+        "standard_time_display": "2026-12-13 14:30 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Brazoria",
+        "city": "3 NE West Columbia",
+        "state": "TX",
+        "magnitude": 1.25,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Verified by picture."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.63,
+          29.19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-5",
+      "properties": {
+        "report_id": "iem-lsr-HGX-5",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132051",
+        "standard_time_display": "2026-12-13 14:51 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Brazoria",
+        "city": "3 S Bonney",
+        "state": "TX",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.44,
+          29.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-6",
+      "properties": {
+        "report_id": "iem-lsr-HGX-6",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132125",
+        "standard_time_display": "2026-12-13 15:25 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Fort Bend",
+        "city": "6 S Katy",
+        "state": "TX",
+        "magnitude": 0.75,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.8,
+          29.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-7",
+      "properties": {
+        "report_id": "iem-lsr-HGX-7",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132128",
+        "standard_time_display": "2026-12-13 15:28 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Fort Bend",
+        "city": "1 W Fulshear",
+        "state": "TX",
+        "magnitude": 1.25,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Verified with picture."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.9,
+          29.69
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-8",
+      "properties": {
+        "report_id": "iem-lsr-HGX-8",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132132",
+        "standard_time_display": "2026-12-13 15:32 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Fort Bend",
+        "city": "4 N Fulshear",
+        "state": "TX",
+        "magnitude": 1.5,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.87,
+          29.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-9",
+      "properties": {
+        "report_id": "iem-lsr-HGX-9",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132135",
+        "standard_time_display": "2026-12-13 15:35 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Harris",
+        "city": "1 S Katy",
+        "state": "TX",
+        "magnitude": 1.5,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Verified with picture."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.82,
+          29.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-10",
+      "properties": {
+        "report_id": "iem-lsr-HGX-10",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132138",
+        "standard_time_display": "2026-12-13 15:38 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Waller",
+        "city": "5 NW Katy",
+        "state": "TX",
+        "magnitude": 1.75,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Golf ball sized hail reported at FM Highway 2855 and Stockdick School Road."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.89,
+          29.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-11",
+      "properties": {
+        "report_id": "iem-lsr-HGX-11",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612132210",
+        "standard_time_display": "2026-12-13 16:10 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Harris",
+        "city": "1 W Tomball",
+        "state": "TX",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "NWS Employee",
+        "event_narrative": "A NWS employee shared a photo of damage in Tomball with 4 to 6 power poles knocked down along Hicks Street east of TX 249. Winds were estimated at 65 mph."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.63,
+          30.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-12",
+      "properties": {
+        "report_id": "iem-lsr-HGX-12",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132214",
+        "standard_time_display": "2026-12-13 16:14 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Harris",
+        "city": "2 SW Tomball",
+        "state": "TX",
+        "magnitude": 1.5,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.64,
+          30.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-13",
+      "properties": {
+        "report_id": "iem-lsr-HGX-13",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132219",
+        "standard_time_display": "2026-12-13 16:19 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Harris",
+        "city": "1 SW Tomball",
+        "state": "TX",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "&&"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.63,
+          30.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-14",
+      "properties": {
+        "report_id": "iem-lsr-HGX-14",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612132245",
+        "standard_time_display": "2026-12-13 16:45 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Montgomery",
+        "city": "4 N Willis",
+        "state": "TX",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Fire Dept/Rescue",
+        "event_narrative": "Trees down."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.49,
+          30.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-15",
+      "properties": {
+        "report_id": "iem-lsr-HGX-15",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612132245",
+        "standard_time_display": "2026-12-13 16:45 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Montgomery",
+        "city": "5 NW Willis",
+        "state": "TX",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Fire Dept/Rescue",
+        "event_narrative": "Trees down in Walnut Cove neighborhood."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.54,
+          30.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-16",
+      "properties": {
+        "report_id": "iem-lsr-HGX-16",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132317",
+        "standard_time_display": "2026-12-13 17:17 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Trinity",
+        "city": "8 E Trinity",
+        "state": "TX",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Broadcast Media",
+        "event_narrative": "Broadcast media shared reports of quarter sized hail in Sebastopol."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.25,
+          30.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-17",
+      "properties": {
+        "report_id": "iem-lsr-HGX-17",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132317",
+        "standard_time_display": "2026-12-13 17:17 CST",
+        "wfo": "HGX",
+        "county_or_zone": "San Jacinto",
+        "city": "6 SE Trinity",
+        "state": "TX",
+        "magnitude": 1.75,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "mPING report."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.31,
+          30.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-18",
+      "properties": {
+        "report_id": "iem-lsr-HGX-18",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132320",
+        "standard_time_display": "2026-12-13 17:20 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Trinity",
+        "city": "3 E Trinity",
+        "state": "TX",
+        "magnitude": 3.0,
+        "magnitude_units": null,
+        "source": "Broadcast Media",
+        "event_narrative": "Broadcast media shared a photo showing several large hailstones from the Westwood Shores area in Trinity. Hailstones ranged from approximately 1 to 3 inches in size."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.33,
+          30.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-19",
+      "properties": {
+        "report_id": "iem-lsr-HGX-19",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132320",
+        "standard_time_display": "2026-12-13 17:20 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Trinity",
+        "city": "3 SE Trinity",
+        "state": "TX",
+        "magnitude": 4.0,
+        "magnitude_units": null,
+        "source": "Broadcast Media",
+        "event_narrative": "Broadcast media shared a photo showing a large hailstone from the Lake L Subdivision on Trinity's east side. Hailstone size was estimated at 3 to 4 inches."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.33,
+          30.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-HGX-20",
+      "properties": {
+        "report_id": "iem-lsr-HGX-20",
+        "report_type": "HAIL",
+        "event_category": "hail",
+        "valid_utc": "202612132325",
+        "standard_time_display": "2026-12-13 17:25 CST",
+        "wfo": "HGX",
+        "county_or_zone": "Trinity",
+        "city": "Trinity",
+        "state": "TX",
+        "magnitude": 1.75,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "A member of the public reported hail in Trinity_ sharing a photo of the hailstone on social media. Hailstone size was estimated at 1.75 inches."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.38,
+          30.95
+        ]
+      }
+    }
+  ]
 }
