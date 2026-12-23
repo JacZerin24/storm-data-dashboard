@@ -6,7 +6,7 @@
     "wfo": "EPZ",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-22T16:41:32Z",
+    "generated_utc": "2026-12-23T16:40:09Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,12 +17,14 @@
     "year": 2026,
     "month": 12,
     "wfo": "EPZ",
-    "total_candidate_reports": 1,
-    "mapped_candidate_reports": 1,
+    "total_candidate_reports": 2,
+    "mapped_candidate_reports": 2,
     "candidate_report_counts": {
+      "thunderstorm_wind": 1,
       "winter": 1
     },
     "candidate_report_type_counts": {
+      "NON-TSTM WND DMG": 1,
       "SNOW SQUALL": 1
     },
     "nws_api_alert_count": 0,
@@ -66,6 +68,28 @@
       "ugc": "NMC035",
       "ugc_name": "Otero",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=EPZ&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-EPZ-2",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612222205",
+      "standard_time_display": "2026-12-22 15:05 MST",
+      "standard_time_zone": "MST",
+      "wfo": "EPZ",
+      "report_type": "NON-TSTM WND DMG",
+      "event_category": "thunderstorm_wind",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "1 W Fort Bliss",
+      "county": "El Paso",
+      "state": "TX",
+      "source": "911 Call Center",
+      "remark": "911 reports and social media reports show part of an apartment building's roof blew off in the winds.",
+      "lat": 31.81,
+      "lon": -106.44,
+      "ugc": "TXC141",
+      "ugc_name": "El Paso",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=EPZ&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -74,7 +98,7 @@
       "wfo": "EPZ",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-22T16:41:32Z"
+      "generated_utc": "2026-12-23T16:40:12Z"
     },
     "primary_links": [
       {

@@ -3,18 +3,22 @@
   "year": 2026,
   "month": 12,
   "wfo": "HNX",
-  "total_candidate_reports": 158,
-  "mapped_candidate_reports": 158,
+  "total_candidate_reports": 167,
+  "mapped_candidate_reports": 167,
   "candidate_report_counts": {
     "flooding": 26,
     "hail": 2,
-    "other": 130
+    "other": 131,
+    "thunderstorm_wind": 7,
+    "tornado": 1
   },
   "candidate_report_type_counts": {
     "FLOOD": 26,
-    "FOG": 120,
+    "FOG": 121,
+    "FUNNEL CLOUD": 1,
     "HAIL": 2,
     "LANDSLIDE": 2,
+    "NON-TSTM WND GST": 7,
     "RAIN": 8
   },
   "nws_api_alert_count": 0,
@@ -22,6 +26,7 @@
   "tornado_track_count": 0,
   "source_warnings": [
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=HNX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ]
 }
