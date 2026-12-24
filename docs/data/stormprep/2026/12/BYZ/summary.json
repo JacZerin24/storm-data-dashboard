@@ -3,15 +3,15 @@
   "year": 2026,
   "month": 12,
   "wfo": "BYZ",
-  "total_candidate_reports": 441,
-  "mapped_candidate_reports": 441,
+  "total_candidate_reports": 451,
+  "mapped_candidate_reports": 451,
   "candidate_report_counts": {
     "other": 19,
-    "thunderstorm_wind": 295,
+    "thunderstorm_wind": 305,
     "winter": 127
   },
   "candidate_report_type_counts": {
-    "NON-TSTM WND GST": 295,
+    "NON-TSTM WND GST": 305,
     "RAIN": 19,
     "SNOW": 127
   },
@@ -19,7 +19,7 @@
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
-    "NWS alerts fetch failed: 500 Server Error: Internal Server Error for url: https://api.weather.gov/alerts?office=BYZ&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
+    "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=BYZ&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ]
 }

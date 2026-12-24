@@ -7,12 +7,507 @@
     "wfo": "JKL",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-23T16:49:09Z",
+    "generated_utc": "2026-12-24T16:30:40Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=JKL&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-1",
+      "properties": {
+        "report_id": "iem-lsr-JKL-1",
+        "report_type": "TSTM WND DMG",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612061831",
+        "standard_time_display": "2026-12-06 13:31 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Laurel",
+        "city": "1 S Keavy",
+        "state": "KY",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Department of Hig",
+        "event_narrative": "The Laurel County Road Department reported a tree down in the 1000 block of Mill Creek Road in Corbin."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.16,
+          36.99
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-2",
+      "properties": {
+        "report_id": "iem-lsr-JKL-2",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612161100",
+        "standard_time_display": "2026-12-16 06:00 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Clay",
+        "city": "Oneida",
+        "state": "KY",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Co-Op Observer",
+        "event_narrative": "COOP Observer: Oneida (ODAK2)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.65,
+          37.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-3",
+      "properties": {
+        "report_id": "iem-lsr-JKL-3",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612161125",
+        "standard_time_display": "2026-12-16 06:25 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Wolfe",
+        "city": "Campton",
+        "state": "KY",
+        "magnitude": 1.9,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Plummer Street in Campton KY saw 1.9 inches of snow as of 6:25 AM this morning.."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.56,
+          37.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-4",
+      "properties": {
+        "report_id": "iem-lsr-JKL-4",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612161200",
+        "standard_time_display": "2026-12-16 07:00 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Pulaski",
+        "city": "2 W Rockcastle Springs",
+        "state": "KY",
+        "magnitude": 1.5,
+        "magnitude_units": null,
+        "source": "CoCoRaHS",
+        "event_narrative": "CoCoRaHS KY-PL-5: Somerset 15.2 ESE."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.34,
+          37.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-5",
+      "properties": {
+        "report_id": "iem-lsr-JKL-5",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612161200",
+        "standard_time_display": "2026-12-16 07:00 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Laurel",
+        "city": "1 SE Templer",
+        "state": "KY",
+        "magnitude": 2.0,
+        "magnitude_units": null,
+        "source": "CoCoRaHS",
+        "event_narrative": "A CoCoRaHS observber (KY-LL-10) reported 2 inches of snowfall 5.5 miles E of Livingston."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.12,
+          37.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-6",
+      "properties": {
+        "report_id": "iem-lsr-JKL-6",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612161200",
+        "standard_time_display": "2026-12-16 07:00 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Laurel",
+        "city": "1 SE Templer",
+        "state": "KY",
+        "magnitude": 2.0,
+        "magnitude_units": null,
+        "source": "CoCoRaHS",
+        "event_narrative": "CoCoRaHS KY-LL-10: Livingston 5.5 E."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.12,
+          37.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-7",
+      "properties": {
+        "report_id": "iem-lsr-JKL-7",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612161244",
+        "standard_time_display": "2026-12-16 07:44 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Perry",
+        "city": "2 S Ned",
+        "state": "KY",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Measured 1 inch of overnight snowfall."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.27,
+          37.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-8",
+      "properties": {
+        "report_id": "iem-lsr-JKL-8",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612161244",
+        "standard_time_display": "2026-12-16 07:44 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Perry",
+        "city": "2 S Ned",
+        "state": "KY",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Public reported 1 inch of overnight snowfall near Wendell H Ford Airport."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.27,
+          37.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-9",
+      "properties": {
+        "report_id": "iem-lsr-JKL-9",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612161245",
+        "standard_time_display": "2026-12-16 07:45 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Wolfe",
+        "city": "1 E High Falls",
+        "state": "KY",
+        "magnitude": 2.1,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "As of 7:45 AM_ 2.1 inches of snow had fallen about 1.25 miles west of the intersection of KY-15 and the Mountain Parkway Spur."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.57,
+          37.73
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-10",
+      "properties": {
+        "report_id": "iem-lsr-JKL-10",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612171626",
+        "standard_time_display": "2026-12-17 11:26 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Laurel",
+        "city": "London",
+        "state": "KY",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Photo of measured snow depth from Katie Richmond on Facebook. Unspecified location in London KY."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.08,
+          37.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-11",
+      "properties": {
+        "report_id": "iem-lsr-JKL-11",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612171700",
+        "standard_time_display": "2026-12-17 12:00 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Breathitt",
+        "city": "Dumont",
+        "state": "KY",
+        "magnitude": 0.5,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Former NWS employee reports 0.5 inches of measured snow off Quicksand road."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.36,
+          37.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-12",
+      "properties": {
+        "report_id": "iem-lsr-JKL-12",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612171715",
+        "standard_time_display": "2026-12-17 12:15 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Jackson",
+        "city": "2 N Loam",
+        "state": "KY",
+        "magnitude": 2.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Public reported 2 inches of snow as of 12:15 PM. They also reported 1.5 inches fell between 10 and 11 AM EST."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.14,
+          37.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-13",
+      "properties": {
+        "report_id": "iem-lsr-JKL-13",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612171800",
+        "standard_time_display": "2026-12-17 13:00 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Bell",
+        "city": "2 SW Beverly",
+        "state": "KY",
+        "magnitude": 1.0,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "A trained spotter reported 1 inch of snow 2 miles SW of Beverly."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.55,
+          36.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-14",
+      "properties": {
+        "report_id": "iem-lsr-JKL-14",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612171850",
+        "standard_time_display": "2026-12-17 13:50 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Floyd",
+        "city": "2 E Dotson",
+        "state": "KY",
+        "magnitude": 0.6,
+        "magnitude_units": null,
+        "source": "Co-Op Observer",
+        "event_narrative": "A Co-OP Observer reported that 0.6 inches of snow had fallen as of 1:50 PM EST."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.83,
+          37.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-15",
+      "properties": {
+        "report_id": "iem-lsr-JKL-15",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612171856",
+        "standard_time_display": "2026-12-17 13:56 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Breathitt",
+        "city": "2 E Guerrant",
+        "state": "KY",
+        "magnitude": 1.3,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "Twitter post by Johnny Ray Feltner_ measurement not photographed."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.46,
+          37.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-16",
+      "properties": {
+        "report_id": "iem-lsr-JKL-16",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612171930",
+        "standard_time_display": "2026-12-17 14:30 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Breathitt",
+        "city": "2 SW Foraker",
+        "state": "KY",
+        "magnitude": 1.5,
+        "magnitude_units": null,
+        "source": "NWS Employee",
+        "event_narrative": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.16,
+          37.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-17",
+      "properties": {
+        "report_id": "iem-lsr-JKL-17",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612172100",
+        "standard_time_display": "2026-12-17 16:00 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Breathitt",
+        "city": "NWS Office/Julian Carro",
+        "state": "KY",
+        "magnitude": 1.6,
+        "magnitude_units": null,
+        "source": "Official NWS Obs",
+        "event_narrative": "1.6 inches of snow had fallen at the NWS Jackson WFO by 4 PM EST."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.31,
+          37.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-18",
+      "properties": {
+        "report_id": "iem-lsr-JKL-18",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612181200",
+        "standard_time_display": "2026-12-18 07:00 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Breathitt",
+        "city": "Dumont",
+        "state": "KY",
+        "magnitude": 0.6,
+        "magnitude_units": null,
+        "source": "CoCoRaHS",
+        "event_narrative": "CoCoRaHS station KY-BE-9 Jackson 1.9 SSE."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.36,
+          37.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-JKL-19",
+      "properties": {
+        "report_id": "iem-lsr-JKL-19",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612181200",
+        "standard_time_display": "2026-12-18 07:00 EST",
+        "wfo": "JKL",
+        "county_or_zone": "Pulaski",
+        "city": "2 W Rockcastle Springs",
+        "state": "KY",
+        "magnitude": 2.2,
+        "magnitude_units": null,
+        "source": "CoCoRaHS",
+        "event_narrative": "Station KY-PL-5 Somerset 15.2 ESE."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.34,
+          37.02
+        ]
+      }
+    }
+  ]
 }

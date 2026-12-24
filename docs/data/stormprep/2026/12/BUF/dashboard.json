@@ -6,7 +6,7 @@
     "wfo": "BUF",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-23T16:36:33Z",
+    "generated_utc": "2026-12-24T16:27:53Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,13 +17,15 @@
     "year": 2026,
     "month": 12,
     "wfo": "BUF",
-    "total_candidate_reports": 74,
-    "mapped_candidate_reports": 74,
+    "total_candidate_reports": 76,
+    "mapped_candidate_reports": 76,
     "candidate_report_counts": {
+      "marine": 2,
       "thunderstorm_wind": 22,
       "winter": 52
     },
     "candidate_report_type_counts": {
+      "MARINE TSTM WIND": 2,
       "NON-TSTM WND DMG": 14,
       "NON-TSTM WND GST": 8,
       "SNOW": 52
@@ -1675,6 +1677,50 @@
       "ugc": "NYC075",
       "ugc_name": "Oswego",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=BUF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-BUF-75",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612241200",
+      "standard_time_display": "2026-12-24 07:00 EST",
+      "standard_time_zone": "EST",
+      "wfo": "BUF",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 40.0,
+      "magnitude_qualifier": null,
+      "city": "2 SW Buffalo",
+      "county": "LEZ041",
+      "state": "LE",
+      "source": "C-MAN Station",
+      "remark": "35 knot thunderstorm wind gust at Buffalo Coast Guard (BUFN6).",
+      "lat": 42.88,
+      "lon": -78.89,
+      "ugc": "LEZ041",
+      "ugc_name": "Dunkirk to Buffalo NY",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=BUF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-BUF-76",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612241400",
+      "standard_time_display": "2026-12-24 09:00 EST",
+      "standard_time_zone": "EST",
+      "wfo": "BUF",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 45.0,
+      "magnitude_qualifier": null,
+      "city": "4 N Irondequoit",
+      "county": "LOZ043",
+      "state": "LO",
+      "source": "C-MAN Station",
+      "remark": "Marine thunderstorm wind gust of 39 knots at Rochester Coast Guard (RPRN6).",
+      "lat": 43.26,
+      "lon": -77.6,
+      "ugc": "LOZ043",
+      "ugc_name": "Hamlin Beach to Sodus Bay NY",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=BUF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -1683,7 +1729,7 @@
       "wfo": "BUF",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-23T16:36:40Z"
+      "generated_utc": "2026-12-24T16:27:53Z"
     },
     "primary_links": [
       {

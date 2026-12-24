@@ -6,7 +6,7 @@
     "wfo": "LKN",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-23T16:50:58Z",
+    "generated_utc": "2026-12-24T16:31:11Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,14 +17,16 @@
     "year": 2026,
     "month": 12,
     "wfo": "LKN",
-    "total_candidate_reports": 68,
-    "mapped_candidate_reports": 68,
+    "total_candidate_reports": 70,
+    "mapped_candidate_reports": 70,
     "candidate_report_counts": {
+      "heat_cold": 2,
       "other": 1,
       "thunderstorm_wind": 13,
       "winter": 54
     },
     "candidate_report_type_counts": {
+      "EXTREME COLD": 2,
       "HIGH SUST WINDS": 1,
       "NON-TSTM WND GST": 13,
       "SNOW": 51,
@@ -1545,6 +1547,50 @@
       "ugc": "NVC023",
       "ugc_name": "Nye",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-69",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612231234",
+      "standard_time_display": "2026-12-23 04:34 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "EXTREME COLD",
+      "event_category": "heat_cold",
+      "magnitude": -12.0,
+      "magnitude_qualifier": null,
+      "city": "10 SE Shoshone",
+      "county": "White Pine",
+      "state": "NV",
+      "source": "Mesonet",
+      "remark": "Decathon Canyon RAWS (DECN2). Elevation 8490 feet.",
+      "lat": 38.8,
+      "lon": -114.28,
+      "ugc": "NVC033",
+      "ugc_name": "White Pine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-LKN-70",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612231520",
+      "standard_time_display": "2026-12-23 07:20 PST",
+      "standard_time_zone": "PST",
+      "wfo": "LKN",
+      "report_type": "EXTREME COLD",
+      "event_category": "heat_cold",
+      "magnitude": -15.0,
+      "magnitude_qualifier": null,
+      "city": "Ely Airport",
+      "county": "White Pine",
+      "state": "NV",
+      "source": "ASOS/AWOS",
+      "remark": "Ely Airport ASOS (KELY). Elevation 6257 feet.",
+      "lat": 39.3,
+      "lon": -114.85,
+      "ugc": "NVC033",
+      "ugc_name": "White Pine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=LKN&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -1553,7 +1599,7 @@
       "wfo": "LKN",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-23T16:51:17Z"
+      "generated_utc": "2026-12-24T16:31:12Z"
     },
     "primary_links": [
       {

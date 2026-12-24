@@ -3,15 +3,23 @@
   "year": 2026,
   "month": 12,
   "wfo": "TFX",
-  "total_candidate_reports": 0,
-  "mapped_candidate_reports": 0,
-  "candidate_report_counts": {},
-  "candidate_report_type_counts": {},
+  "total_candidate_reports": 313,
+  "mapped_candidate_reports": 313,
+  "candidate_report_counts": {
+    "other": 22,
+    "thunderstorm_wind": 228,
+    "winter": 63
+  },
+  "candidate_report_type_counts": {
+    "HIGH SUST WINDS": 22,
+    "NON-TSTM WND GST": 228,
+    "SNOW": 48,
+    "SNOW SQUALL": 15
+  },
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
-    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Read timed out. (read timeout=60)",
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=TFX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ]
