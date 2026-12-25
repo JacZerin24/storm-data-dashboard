@@ -7,7 +7,7 @@
     "wfo": "MFL",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-24T16:33:02Z",
+    "generated_utc": "2026-12-25T16:37:57Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -272,6 +272,58 @@
         "coordinates": [
           -80.14,
           25.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MFL-11",
+      "properties": {
+        "report_id": "iem-lsr-MFL-11",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202612250225",
+        "standard_time_display": "2026-12-24 21:25 EST",
+        "wfo": "MFL",
+        "county_or_zone": "AMZ610",
+        "city": "11 SE Brighton Seminole",
+        "state": "AM",
+        "magnitude": 45.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Lake Okeechobee West End measured a wind gust of 39 kts or 45 mph."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.94,
+          26.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MFL-12",
+      "properties": {
+        "report_id": "iem-lsr-MFL-12",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612250402",
+        "standard_time_display": "2026-12-24 23:02 EST",
+        "wfo": "MFL",
+        "county_or_zone": "Palm Beach",
+        "city": "2 E Haverhill",
+        "state": "FL",
+        "magnitude": 47.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "KDJT ASOS reported a gust of 47 mph."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.09,
+          26.68
         ]
       }
     }

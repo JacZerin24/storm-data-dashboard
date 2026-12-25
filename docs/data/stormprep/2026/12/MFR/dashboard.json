@@ -6,7 +6,7 @@
     "wfo": "MFR",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-24T16:33:07Z",
+    "generated_utc": "2026-12-25T16:37:58Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,10 +17,10 @@
     "year": 2026,
     "month": 12,
     "wfo": "MFR",
-    "total_candidate_reports": 5,
-    "mapped_candidate_reports": 5,
+    "total_candidate_reports": 6,
+    "mapped_candidate_reports": 6,
     "candidate_report_counts": {
-      "other": 2,
+      "other": 3,
       "thunderstorm_wind": 2,
       "winter": 1
     },
@@ -28,7 +28,7 @@
       "HIGH SUST WINDS": 1,
       "NON-TSTM WND DMG": 1,
       "NON-TSTM WND GST": 1,
-      "RAIN": 1,
+      "RAIN": 2,
       "SLEET": 1
     },
     "nws_api_alert_count": 0,
@@ -160,6 +160,28 @@
       "ugc": "ORC037",
       "ugc_name": "Lake",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MFR&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MFR-6",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612242330",
+      "standard_time_display": "2026-12-24 15:30 PST",
+      "standard_time_zone": "PST",
+      "wfo": "MFR",
+      "report_type": "RAIN",
+      "event_category": "other",
+      "magnitude": 1.0,
+      "magnitude_qualifier": null,
+      "city": "2 S Obrien",
+      "county": "Josephine",
+      "state": "OR",
+      "source": "Trained Spotter",
+      "remark": "Amount since rain began at 905 AM.",
+      "lat": 42.05,
+      "lon": -123.71,
+      "ugc": "ORC033",
+      "ugc_name": "Josephine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MFR&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -168,7 +190,7 @@
       "wfo": "MFR",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-24T16:33:14Z"
+      "generated_utc": "2026-12-25T16:37:58Z"
     },
     "primary_links": [
       {

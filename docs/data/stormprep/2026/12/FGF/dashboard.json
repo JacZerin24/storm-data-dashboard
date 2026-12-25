@@ -6,7 +6,7 @@
     "wfo": "FGF",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-24T16:28:59Z",
+    "generated_utc": "2026-12-25T16:35:22Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,13 +17,13 @@
     "year": 2026,
     "month": 12,
     "wfo": "FGF",
-    "total_candidate_reports": 31,
-    "mapped_candidate_reports": 31,
+    "total_candidate_reports": 36,
+    "mapped_candidate_reports": 36,
     "candidate_report_counts": {
-      "winter": 31
+      "winter": 36
     },
     "candidate_report_type_counts": {
-      "SNOW": 31
+      "SNOW": 36
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -236,7 +236,7 @@
       "county": "Beltrami",
       "state": "MN",
       "source": "Public",
-      "remark": "&&",
+      "remark": null,
       "lat": 47.45,
       "lon": -94.85,
       "ugc": "MNC007",
@@ -245,6 +245,50 @@
     },
     {
       "report_id": "iem-lsr-FGF-10",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612240400",
+      "standard_time_display": "2026-12-23 22:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "FGF",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.3,
+      "magnitude_qualifier": null,
+      "city": "2 SE Bemidji",
+      "county": "Beltrami",
+      "state": "MN",
+      "source": "Public",
+      "remark": "&&",
+      "lat": 47.45,
+      "lon": -94.85,
+      "ugc": "MNC007",
+      "ugc_name": "Beltrami",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-FGF-11",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612241200",
+      "standard_time_display": "2026-12-24 06:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "FGF",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.3,
+      "magnitude_qualifier": null,
+      "city": "1 SE Ottertail",
+      "county": "Otter Tail",
+      "state": "MN",
+      "source": "Co-Op Observer",
+      "remark": null,
+      "lat": 46.41,
+      "lon": -95.55,
+      "ugc": "MNC111",
+      "ugc_name": "Otter Tail",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-FGF-12",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241200",
       "standard_time_display": "2026-12-24 06:00 CST",
@@ -266,7 +310,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-11",
+      "report_id": "iem-lsr-FGF-13",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241200",
       "standard_time_display": "2026-12-24 06:00 CST",
@@ -288,7 +332,29 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-12",
+      "report_id": "iem-lsr-FGF-14",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612241215",
+      "standard_time_display": "2026-12-24 06:15 CST",
+      "standard_time_zone": "CST",
+      "wfo": "FGF",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.0,
+      "magnitude_qualifier": null,
+      "city": "Pelican Rapids",
+      "county": "Otter Tail",
+      "state": "MN",
+      "source": "Public",
+      "remark": null,
+      "lat": 46.57,
+      "lon": -96.08,
+      "ugc": "MNC111",
+      "ugc_name": "Otter Tail",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-FGF-15",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241215",
       "standard_time_display": "2026-12-24 06:15 CST",
@@ -310,7 +376,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-13",
+      "report_id": "iem-lsr-FGF-16",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -332,7 +398,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-14",
+      "report_id": "iem-lsr-FGF-17",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -354,7 +420,29 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-15",
+      "report_id": "iem-lsr-FGF-18",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612241300",
+      "standard_time_display": "2026-12-24 07:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "FGF",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.0,
+      "magnitude_qualifier": null,
+      "city": "5 NE Frazee",
+      "county": "Becker",
+      "state": "MN",
+      "source": "CoCoRaHS",
+      "remark": null,
+      "lat": 46.79,
+      "lon": -95.63,
+      "ugc": "MNC005",
+      "ugc_name": "Becker",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-FGF-19",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -376,7 +464,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-16",
+      "report_id": "iem-lsr-FGF-20",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -398,7 +486,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-17",
+      "report_id": "iem-lsr-FGF-21",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -420,7 +508,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-18",
+      "report_id": "iem-lsr-FGF-22",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -442,7 +530,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-19",
+      "report_id": "iem-lsr-FGF-23",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -464,7 +552,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-20",
+      "report_id": "iem-lsr-FGF-24",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -486,7 +574,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-21",
+      "report_id": "iem-lsr-FGF-25",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -508,7 +596,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-22",
+      "report_id": "iem-lsr-FGF-26",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -530,7 +618,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-23",
+      "report_id": "iem-lsr-FGF-27",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -552,7 +640,29 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-24",
+      "report_id": "iem-lsr-FGF-28",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612241300",
+      "standard_time_display": "2026-12-24 07:00 CST",
+      "standard_time_zone": "CST",
+      "wfo": "FGF",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 3.0,
+      "magnitude_qualifier": null,
+      "city": "2 NW Pelican Rapids",
+      "county": "Otter Tail",
+      "state": "MN",
+      "source": "Co-Op Observer",
+      "remark": null,
+      "lat": 46.59,
+      "lon": -96.11,
+      "ugc": "MNC111",
+      "ugc_name": "Otter Tail",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-FGF-29",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -574,7 +684,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-25",
+      "report_id": "iem-lsr-FGF-30",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -596,7 +706,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-26",
+      "report_id": "iem-lsr-FGF-31",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -618,7 +728,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-27",
+      "report_id": "iem-lsr-FGF-32",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241300",
       "standard_time_display": "2026-12-24 07:00 CST",
@@ -640,7 +750,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-28",
+      "report_id": "iem-lsr-FGF-33",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241330",
       "standard_time_display": "2026-12-24 07:30 CST",
@@ -662,7 +772,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-29",
+      "report_id": "iem-lsr-FGF-34",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241400",
       "standard_time_display": "2026-12-24 08:00 CST",
@@ -684,7 +794,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-30",
+      "report_id": "iem-lsr-FGF-35",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241400",
       "standard_time_display": "2026-12-24 08:00 CST",
@@ -706,7 +816,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=FGF&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-FGF-31",
+      "report_id": "iem-lsr-FGF-36",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612241430",
       "standard_time_display": "2026-12-24 08:30 CST",
@@ -734,7 +844,7 @@
       "wfo": "FGF",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-24T16:29:00Z"
+      "generated_utc": "2026-12-25T16:35:22Z"
     },
     "primary_links": [
       {
