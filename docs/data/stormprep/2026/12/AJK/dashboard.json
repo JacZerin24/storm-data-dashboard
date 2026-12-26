@@ -6,7 +6,7 @@
     "wfo": "AJK",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-25T16:31:08Z",
+    "generated_utc": "2026-12-26T15:39:54Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,17 @@
     "year": 2026,
     "month": 12,
     "wfo": "AJK",
-    "total_candidate_reports": 184,
-    "mapped_candidate_reports": 184,
+    "total_candidate_reports": 186,
+    "mapped_candidate_reports": 186,
     "candidate_report_counts": {
+      "flooding": 2,
       "other": 1,
       "thunderstorm_wind": 144,
       "winter": 39
     },
     "candidate_report_type_counts": {
       "AVALANCHE": 1,
+      "COASTAL FLOOD": 2,
       "NON-TSTM WND DMG": 15,
       "NON-TSTM WND GST": 129,
       "SNOW": 39
@@ -4097,6 +4099,50 @@
       "ugc": "AKC230",
       "ugc_name": "Skagway",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AJK&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AJK-185",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612232200",
+      "standard_time_display": "2026-12-23 13:00 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AJK",
+      "report_type": "COASTAL FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "9 SE Yakutat",
+      "county": "Yakutat",
+      "state": "AK",
+      "source": "Public",
+      "remark": "King Tides resulted in minor coastal inundation at Strawberry Point fish camps. Water reached far enough inland to surround fishing structures and cover roads and driveways near shore.",
+      "lat": 59.44,
+      "lon": -139.57,
+      "ugc": "AKC282",
+      "ugc_name": "Yakutat",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AJK&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AJK-186",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612232200",
+      "standard_time_display": "2026-12-23 13:00 AKST",
+      "standard_time_zone": "AKST",
+      "wfo": "AJK",
+      "report_type": "COASTAL FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "9 SE YAKUTAT",
+      "county": "YAKUTAT",
+      "state": "AK",
+      "source": "NWS EMPLOYEE",
+      "remark": "KING TIDES RESULTED IN MINOR COASTAL INUNDATION AT STRAWBERRY POINT FISH CAMPS. WATER REACHED FAR ENOUGH INLAND TO SURROUND FISHING STRUCTURES AND COVER ROADS AND DRIVEWAYS NEAR SHORE.",
+      "lat": 59.44,
+      "lon": -139.57,
+      "ugc": "AKC282",
+      "ugc_name": "Yakutat",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AJK&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -4105,7 +4151,7 @@
       "wfo": "AJK",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-25T16:31:08Z"
+      "generated_utc": "2026-12-26T15:39:54Z"
     },
     "primary_links": [
       {
