@@ -6,7 +6,7 @@
     "wfo": "RAH",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-27T16:16:20Z",
+    "generated_utc": "2026-12-28T20:11:49Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,15 +17,17 @@
     "year": 2026,
     "month": 12,
     "wfo": "RAH",
-    "total_candidate_reports": 3,
-    "mapped_candidate_reports": 3,
+    "total_candidate_reports": 4,
+    "mapped_candidate_reports": 4,
     "candidate_report_counts": {
       "flooding": 2,
-      "thunderstorm_wind": 1
+      "thunderstorm_wind": 1,
+      "winter": 1
     },
     "candidate_report_type_counts": {
       "FLASH FLOOD": 2,
-      "NON-TSTM WND GST": 1
+      "NON-TSTM WND GST": 1,
+      "SNOW": 1
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -112,6 +114,28 @@
       "ugc": "NCC183",
       "ugc_name": "Wake",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=RAH&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-RAH-4",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612280230",
+      "standard_time_display": "2026-12-27 21:30 EST",
+      "standard_time_zone": "EST",
+      "wfo": "RAH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.0,
+      "magnitude_qualifier": null,
+      "city": "3 N Kernersville",
+      "county": "Forsyth",
+      "state": "NC",
+      "source": "CoCoRaHS",
+      "remark": "Ob reported at 930am Monday. Snowfall occurrence estimated to be 930pm Sunday based on radar and nearby webcams. Observation Site ID: COCONCFR54 Data Provider: CoCoRaHS",
+      "lat": 36.16,
+      "lon": -80.1,
+      "ugc": "NCC067",
+      "ugc_name": "Forsyth",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=RAH&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -120,7 +144,7 @@
       "wfo": "RAH",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-27T16:16:21Z"
+      "generated_utc": "2026-12-28T20:11:50Z"
     },
     "primary_links": [
       {

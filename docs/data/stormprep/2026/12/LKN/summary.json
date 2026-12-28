@@ -3,15 +3,25 @@
   "year": 2026,
   "month": 12,
   "wfo": "LKN",
-  "total_candidate_reports": 0,
-  "mapped_candidate_reports": 0,
-  "candidate_report_counts": {},
-  "candidate_report_type_counts": {},
+  "total_candidate_reports": 70,
+  "mapped_candidate_reports": 70,
+  "candidate_report_counts": {
+    "heat_cold": 2,
+    "other": 1,
+    "thunderstorm_wind": 13,
+    "winter": 54
+  },
+  "candidate_report_type_counts": {
+    "EXTREME COLD": 2,
+    "HIGH SUST WINDS": 1,
+    "NON-TSTM WND GST": 13,
+    "SNOW": 51,
+    "SNOW/ICE DAMAGE": 3
+  },
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
-    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Read timed out. (read timeout=60)",
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=LKN&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ]

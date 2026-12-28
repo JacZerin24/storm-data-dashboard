@@ -3,15 +3,27 @@
   "year": 2026,
   "month": 10,
   "wfo": "VEF",
-  "total_candidate_reports": 0,
-  "mapped_candidate_reports": 0,
-  "candidate_report_counts": {},
-  "candidate_report_type_counts": {},
+  "total_candidate_reports": 80,
+  "mapped_candidate_reports": 80,
+  "candidate_report_counts": {
+    "flooding": 59,
+    "hail": 5,
+    "other": 2,
+    "thunderstorm_wind": 14
+  },
+  "candidate_report_type_counts": {
+    "FLASH FLOOD": 59,
+    "HAIL": 5,
+    "NON-TSTM WND DMG": 1,
+    "NON-TSTM WND GST": 8,
+    "RAIN": 2,
+    "TSTM WND DMG": 1,
+    "TSTM WND GST": 4
+  },
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
-    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Read timed out. (read timeout=60)",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ]
 }
