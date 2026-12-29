@@ -6,7 +6,7 @@
     "wfo": "AKQ",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-28T19:58:52Z",
+    "generated_utc": "2026-12-29T17:11:42Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,16 +17,18 @@
     "year": 2026,
     "month": 12,
     "wfo": "AKQ",
-    "total_candidate_reports": 15,
-    "mapped_candidate_reports": 15,
+    "total_candidate_reports": 16,
+    "mapped_candidate_reports": 16,
     "candidate_report_counts": {
       "flooding": 12,
+      "other": 1,
       "thunderstorm_wind": 3
     },
     "candidate_report_type_counts": {
       "FLASH FLOOD": 10,
       "FLOOD": 2,
-      "NON-TSTM WND GST": 3
+      "NON-TSTM WND GST": 3,
+      "RAIN": 1
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -377,6 +379,28 @@
       "ugc": "VAC041",
       "ugc_name": "Chesterfield",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AKQ&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-AKQ-16",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612282033",
+      "standard_time_display": "2026-12-28 15:33 EST",
+      "standard_time_zone": "EST",
+      "wfo": "AKQ",
+      "report_type": "RAIN",
+      "event_category": "other",
+      "magnitude": 3.5,
+      "magnitude_qualifier": null,
+      "city": "1 N Cowie Corner",
+      "county": "Greensville",
+      "state": "VA",
+      "source": "Trained Spotter",
+      "remark": "Storm total rainfall since yesterday.",
+      "lat": 36.79,
+      "lon": -77.57,
+      "ugc": "VAC081",
+      "ugc_name": "Greensville",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=AKQ&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -385,7 +409,7 @@
       "wfo": "AKQ",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-28T19:58:55Z"
+      "generated_utc": "2026-12-29T17:11:47Z"
     },
     "primary_links": [
       {

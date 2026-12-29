@@ -3,15 +3,31 @@
   "year": 2026,
   "month": 12,
   "wfo": "CAR",
-  "total_candidate_reports": 0,
-  "mapped_candidate_reports": 0,
-  "candidate_report_counts": {},
-  "candidate_report_type_counts": {},
+  "total_candidate_reports": 470,
+  "mapped_candidate_reports": 470,
+  "candidate_report_counts": {
+    "flooding": 32,
+    "other": 172,
+    "thunderstorm_wind": 182,
+    "winter": 84
+  },
+  "candidate_report_type_counts": {
+    "COASTAL FLOOD": 1,
+    "FLASH FLOOD": 1,
+    "FLOOD": 30,
+    "FREEZING RAIN": 5,
+    "NON-TSTM WND DMG": 168,
+    "NON-TSTM WND GST": 13,
+    "RAIN": 167,
+    "SLEET": 1,
+    "SNOW": 76,
+    "SNOW/ICE DAMAGE": 7,
+    "TSTM WND DMG": 1
+  },
   "nws_api_alert_count": 0,
   "nws_api_alert_type_counts": {},
   "tornado_track_count": 0,
   "source_warnings": [
-    "LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Read timed out. (read timeout=60)",
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=CAR&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
     "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
   ]

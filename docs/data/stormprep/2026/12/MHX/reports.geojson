@@ -7,7 +7,7 @@
     "wfo": "MHX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-28T20:10:24Z",
+    "generated_utc": "2026-12-29T17:21:50Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -1086,6 +1086,58 @@
       "id": "iem-lsr-MHX-42",
       "properties": {
         "report_id": "iem-lsr-MHX-42",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612280502",
+        "standard_time_display": "2026-12-28 00:02 EST",
+        "wfo": "MHX",
+        "county_or_zone": "Dare",
+        "city": "1 E Frisco",
+        "state": "NC",
+        "magnitude": 61.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "Delayed report. Peak wind gust at the Hatteras Airport (KHSE)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62,
+          35.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MHX-43",
+      "properties": {
+        "report_id": "iem-lsr-MHX-43",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202612280502",
+        "standard_time_display": "2026-12-28 00:02 EST",
+        "wfo": "MHX",
+        "county_or_zone": "AMZ154",
+        "city": "1 E Frisco",
+        "state": "AM",
+        "magnitude": 61.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "Delayed report. Peak wind gust of 53 knots at the Hatteras Airport (KHSE)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62,
+          35.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MHX-44",
+      "properties": {
+        "report_id": "iem-lsr-MHX-44",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202612281700",
@@ -1109,9 +1161,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-MHX-43",
+      "id": "iem-lsr-MHX-45",
       "properties": {
-        "report_id": "iem-lsr-MHX-43",
+        "report_id": "iem-lsr-MHX-45",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202612281700",
@@ -1135,9 +1187,9 @@
     },
     {
       "type": "Feature",
-      "id": "iem-lsr-MHX-44",
+      "id": "iem-lsr-MHX-46",
       "properties": {
-        "report_id": "iem-lsr-MHX-44",
+        "report_id": "iem-lsr-MHX-46",
         "report_type": "COASTAL FLOOD",
         "event_category": "flooding",
         "valid_utc": "202612281700",
@@ -1156,6 +1208,32 @@
         "coordinates": [
           -75.7,
           35.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MHX-47",
+      "properties": {
+        "report_id": "iem-lsr-MHX-47",
+        "report_type": "COASTAL FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202612282000",
+        "standard_time_display": "2026-12-28 15:00 EST",
+        "wfo": "MHX",
+        "county_or_zone": "Dare",
+        "city": "2 SW Kitty Hawk",
+        "state": "NC",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Law Enforcement",
+        "event_narrative": "Soundside flooding reported along Kitty Hawk Road and several nearby secondary roads."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.74,
+          36.07
         ]
       }
     }

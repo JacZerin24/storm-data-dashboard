@@ -6,7 +6,7 @@
     "wfo": "MHX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-28T20:10:24Z",
+    "generated_utc": "2026-12-29T17:21:50Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,21 +17,22 @@
     "year": 2026,
     "month": 12,
     "wfo": "MHX",
-    "total_candidate_reports": 44,
-    "mapped_candidate_reports": 44,
+    "total_candidate_reports": 47,
+    "mapped_candidate_reports": 47,
     "candidate_report_counts": {
-      "flooding": 23,
-      "marine": 4,
+      "flooding": 24,
+      "marine": 5,
       "other": 1,
-      "thunderstorm_wind": 16
+      "thunderstorm_wind": 17
     },
     "candidate_report_type_counts": {
-      "COASTAL FLOOD": 7,
+      "COASTAL FLOOD": 8,
       "FLASH FLOOD": 10,
       "FLOOD": 6,
-      "MARINE TSTM WIND": 4,
+      "MARINE TSTM WIND": 5,
       "NON-TSTM WND DMG": 16,
-      "RAIN": 1
+      "RAIN": 1,
+      "TSTM WND GST": 1
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -958,6 +959,50 @@
     {
       "report_id": "iem-lsr-MHX-42",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612280502",
+      "standard_time_display": "2026-12-28 00:02 EST",
+      "standard_time_zone": "EST",
+      "wfo": "MHX",
+      "report_type": "TSTM WND GST",
+      "event_category": "thunderstorm_wind",
+      "magnitude": 61.0,
+      "magnitude_qualifier": null,
+      "city": "1 E Frisco",
+      "county": "Dare",
+      "state": "NC",
+      "source": "ASOS/AWOS",
+      "remark": "Delayed report. Peak wind gust at the Hatteras Airport (KHSE).",
+      "lat": 35.23,
+      "lon": -75.62,
+      "ugc": "NCC055",
+      "ugc_name": "Dare",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MHX-43",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612280502",
+      "standard_time_display": "2026-12-28 00:02 EST",
+      "standard_time_zone": "EST",
+      "wfo": "MHX",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 61.0,
+      "magnitude_qualifier": null,
+      "city": "1 E Frisco",
+      "county": "AMZ154",
+      "state": "AM",
+      "source": "ASOS/AWOS",
+      "remark": "Delayed report. Peak wind gust of 53 knots at the Hatteras Airport (KHSE).",
+      "lat": 35.23,
+      "lon": -75.62,
+      "ugc": "AMZ154",
+      "ugc_name": "S of Cape Hatteras NC to Ocracoke Inlet NC out to 20 NM",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MHX-44",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612281700",
       "standard_time_display": "2026-12-28 12:00 EST",
       "standard_time_zone": "EST",
@@ -978,7 +1023,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MHX-43",
+      "report_id": "iem-lsr-MHX-45",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612281700",
       "standard_time_display": "2026-12-28 12:00 EST",
@@ -1000,7 +1045,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MHX-44",
+      "report_id": "iem-lsr-MHX-46",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612281700",
       "standard_time_display": "2026-12-28 12:00 EST",
@@ -1020,6 +1065,28 @@
       "ugc": "NCC055",
       "ugc_name": "Dare",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MHX-47",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612282000",
+      "standard_time_display": "2026-12-28 15:00 EST",
+      "standard_time_zone": "EST",
+      "wfo": "MHX",
+      "report_type": "COASTAL FLOOD",
+      "event_category": "flooding",
+      "magnitude": null,
+      "magnitude_qualifier": null,
+      "city": "2 SW Kitty Hawk",
+      "county": "Dare",
+      "state": "NC",
+      "source": "Law Enforcement",
+      "remark": "Soundside flooding reported along Kitty Hawk Road and several nearby secondary roads.",
+      "lat": 36.07,
+      "lon": -75.74,
+      "ugc": "NCC055",
+      "ugc_name": "Dare",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -1028,7 +1095,7 @@
       "wfo": "MHX",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-28T20:10:30Z"
+      "generated_utc": "2026-12-29T17:21:58Z"
     },
     "primary_links": [
       {
