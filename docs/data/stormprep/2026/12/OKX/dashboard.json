@@ -6,7 +6,7 @@
     "wfo": "OKX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-29T17:24:08Z",
+    "generated_utc": "2026-12-30T17:06:03Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,18 +17,20 @@
     "year": 2026,
     "month": 12,
     "wfo": "OKX",
-    "total_candidate_reports": 249,
-    "mapped_candidate_reports": 249,
+    "total_candidate_reports": 251,
+    "mapped_candidate_reports": 251,
     "candidate_report_counts": {
       "flooding": 69,
-      "thunderstorm_wind": 180
+      "thunderstorm_wind": 180,
+      "winter": 2
     },
     "candidate_report_type_counts": {
       "COASTAL FLOOD": 28,
       "FLASH FLOOD": 37,
       "FLOOD": 4,
       "NON-TSTM WND DMG": 101,
-      "NON-TSTM WND GST": 79
+      "NON-TSTM WND GST": 79,
+      "SNOW": 2
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -5527,6 +5529,50 @@
       "ugc": "CTC009",
       "ugc_name": "New Haven",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=OKX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-OKX-250",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612301124",
+      "standard_time_display": "2026-12-30 06:24 EST",
+      "standard_time_zone": "EST",
+      "wfo": "OKX",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 2.5,
+      "magnitude_qualifier": null,
+      "city": "3 N Shelton",
+      "county": "New Haven",
+      "state": "CT",
+      "source": "Trained Spotter",
+      "remark": "Elevation 600 ft.",
+      "lat": 41.36,
+      "lon": -73.12,
+      "ugc": "CTC009",
+      "ugc_name": "New Haven",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=OKX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-OKX-251",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612301135",
+      "standard_time_display": "2026-12-30 06:35 EST",
+      "standard_time_zone": "EST",
+      "wfo": "OKX",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 3.3,
+      "magnitude_qualifier": null,
+      "city": "1 E North Caldwell",
+      "county": "Essex",
+      "state": "NJ",
+      "source": "Public",
+      "remark": "Elevation 570 ft.",
+      "lat": 40.86,
+      "lon": -74.24,
+      "ugc": "NJC013",
+      "ugc_name": "Essex",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=OKX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -5535,7 +5581,7 @@
       "wfo": "OKX",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-29T17:24:16Z"
+      "generated_utc": "2026-12-30T17:06:04Z"
     },
     "primary_links": [
       {
