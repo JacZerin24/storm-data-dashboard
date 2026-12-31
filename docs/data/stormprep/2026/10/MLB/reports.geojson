@@ -7,12 +7,481 @@
     "wfo": "MLB",
     "start_utc": "2026-10-01T00:00:00Z",
     "end_utc": "2026-11-01T00:00:00Z",
-    "generated_utc": "2026-12-30T18:19:07Z",
+    "generated_utc": "2026-12-31T18:21:25Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
     "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MLB&sts=2026-10-01T00%3A00%3A00Z&ets=2026-11-01T00%3A00%3A00Z&fmt=csv"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-1",
+      "properties": {
+        "report_id": "iem-lsr-MLB-1",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610010608",
+        "standard_time_display": "2026-10-01 01:08 EST",
+        "wfo": "MLB",
+        "county_or_zone": "AMZ555",
+        "city": "9 E Moorings of Vero Be",
+        "state": "FL",
+        "magnitude": 43.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Corrects previous tstm wnd gst report from 9 E Moorings of Vero Beach. Buoy 41068 measured a peak wind gust of 43MPH/37KT from the southeast at 2:08 AM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.19,
+          27.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-2",
+      "properties": {
+        "report_id": "iem-lsr-MLB-2",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610010608",
+        "standard_time_display": "2026-10-01 01:08 EST",
+        "wfo": "MLB",
+        "county_or_zone": "AMZ555",
+        "city": "9 E Moorings of Vero Be",
+        "state": "FL",
+        "magnitude": 43.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Buoy 41068 measured a peak wind gust of 43MPH/37KT from the southeast at 2:08 AM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.19,
+          27.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-3",
+      "properties": {
+        "report_id": "iem-lsr-MLB-3",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610010855",
+        "standard_time_display": "2026-10-01 03:55 EST",
+        "wfo": "MLB",
+        "county_or_zone": "AMZ552",
+        "city": "2 NE Cape Canaveral",
+        "state": "FL",
+        "magnitude": 40.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "The WeatherFlow station at Cocoa Beach - Jetty Park measured a peak wind gust of 40MPH/35KT from the south at 4:55 AM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.59,
+          28.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-4",
+      "properties": {
+        "report_id": "iem-lsr-MLB-4",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610010945",
+        "standard_time_display": "2026-10-01 04:45 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Brevard",
+        "city": "3 E Haulover Canal",
+        "state": "FL",
+        "magnitude": 41.0,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "USSF wind sensor on tower 19 (Cape Canaveral Natl Seashore South) measured a peak wind gust of 41MPH/36KT from the south at 5:45 AM. Earlier_ a gust to 40MPH/35KT occurred at 5:40 AM. Sensor elevation is 54 feet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7,
+          28.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-5",
+      "properties": {
+        "report_id": "iem-lsr-MLB-5",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610011700",
+        "standard_time_display": "2026-10-01 12:00 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Martin",
+        "city": "1 SSE Hobe Sound",
+        "state": "FL",
+        "magnitude": 39.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "The WeatherSTEM station at Hobe Sound measured a peak wind gust of 39MPH/34KT from the south at 1:00 PM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.13,
+          27.06
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-6",
+      "properties": {
+        "report_id": "iem-lsr-MLB-6",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610011801",
+        "standard_time_display": "2026-10-01 13:01 EST",
+        "wfo": "MLB",
+        "county_or_zone": "St. Lucie",
+        "city": "1 WNW Treasure Coast Ai",
+        "state": "FL",
+        "magnitude": 52.0,
+        "magnitude_units": null,
+        "source": "ASOS",
+        "event_narrative": "Fort Pierce_ St. Lucie County International Airport measured a peak wind gust of 52MPH/45KT from the southeast at 2:01 PM. Earlier_ a gust to 47MPH/41KT occurred at 2:00 PM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.38,
+          27.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-7",
+      "properties": {
+        "report_id": "iem-lsr-MLB-7",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610011820",
+        "standard_time_display": "2026-10-01 13:20 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Indian River",
+        "city": "1 WNW Vero Beach",
+        "state": "FL",
+        "magnitude": 48.0,
+        "magnitude_units": null,
+        "source": "ASOS",
+        "event_narrative": "Vero Beach Municipal Airport measured a peak wind gust of 48MPH/42KT from the southeast at 2:20 PM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.42,
+          27.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-8",
+      "properties": {
+        "report_id": "iem-lsr-MLB-8",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610012005",
+        "standard_time_display": "2026-10-01 15:05 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Brevard",
+        "city": "2 S Cape Canaveral SFS",
+        "state": "FL",
+        "magnitude": 34.0,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "USSF wind sensor on tower 2 (NW Sensor) measured a peak wind gust of 39MPH/34KT from the south at 4:05 PM. Sensor elevation is 54 feet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.56,
+          28.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-9",
+      "properties": {
+        "report_id": "iem-lsr-MLB-9",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610012015",
+        "standard_time_display": "2026-10-01 15:15 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Brevard",
+        "city": "2 ESE Cape Canaveral SF",
+        "state": "FL",
+        "magnitude": 36.0,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "USSF wind sensor on tower 3 (Cape Canaveral) measured a peak wind gust of 41MPH/36KT from the south at 4:15 PM. Earlier_ a gust to 40MPH/35KT occurred at 4:10 PM. Sensor elevation is 54 feet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.53,
+          28.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-10",
+      "properties": {
+        "report_id": "iem-lsr-MLB-10",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610012030",
+        "standard_time_display": "2026-10-01 15:30 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Brevard",
+        "city": "1 NNE Kennedy Space Cen",
+        "state": "FL",
+        "magnitude": 36.0,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "USSF wind sensor on tower 311 measured a peak wind gust of 41MPH/36KT from the south at 4:30 PM. Sensor elevation is 54 feet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.64,
+          28.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-11",
+      "properties": {
+        "report_id": "iem-lsr-MLB-11",
+        "report_type": "TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202610012045",
+        "standard_time_display": "2026-10-01 15:45 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Brevard",
+        "city": "3 E Haulover Canal",
+        "state": "FL",
+        "magnitude": 38.0,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "USSF wind sensor on tower 19 (Cape Canaveral Natl Seashore South) measured a peak wind gust of 44MPH/38KT from the south at 4:45 PM. Sensor elevation is 54 feet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7,
+          28.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-12",
+      "properties": {
+        "report_id": "iem-lsr-MLB-12",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610021815",
+        "standard_time_display": "2026-10-02 13:15 EST",
+        "wfo": "MLB",
+        "county_or_zone": "AMZ552",
+        "city": "2 ENE Titusville Airpor",
+        "state": "FL",
+        "magnitude": 48.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "USSF wind sensor on tower 1007 (NASA Causeway) measured a peak wind gust of 48MPH/42KT from the southwest at 2:15 PM. The earliest occurrence of a 48 mph gust was at 2:10 PM. Sensor elevation is 54 feet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.77,
+          28.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-13",
+      "properties": {
+        "report_id": "iem-lsr-MLB-13",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610021841",
+        "standard_time_display": "2026-10-02 13:41 EST",
+        "wfo": "MLB",
+        "county_or_zone": "AMZ552",
+        "city": "1 W Melbourne Beach",
+        "state": "FL",
+        "magnitude": 41.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "The WeatherFlow station at Melbourne South DB8 measured a peak wind gust of 41MPH/36KT from the southeast at 2:41 PM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.58,
+          28.07
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-14",
+      "properties": {
+        "report_id": "iem-lsr-MLB-14",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610061927",
+        "standard_time_display": "2026-10-06 14:27 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Indian River",
+        "city": "1 WNW Vero Beach",
+        "state": "FL",
+        "magnitude": 39.0,
+        "magnitude_units": null,
+        "source": "ASOS",
+        "event_narrative": "Vero Beach Municipal Airport measured a peak wind gust of 39MPH/34KT from the East at 3:27 PM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.42,
+          27.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-15",
+      "properties": {
+        "report_id": "iem-lsr-MLB-15",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610071905",
+        "standard_time_display": "2026-10-07 14:05 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Brevard",
+        "city": "3 N Cape Canaveral SFS",
+        "state": "FL",
+        "magnitude": 39.0,
+        "magnitude_units": null,
+        "source": "Other Federal",
+        "event_narrative": "USSF wind sensor on tower 6 (NW Sensor) measured a peak wind gust of 39MPH/34KT from the northeast at 3:05 PM. Sensor elevation is 54 feet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.56,
+          28.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-16",
+      "properties": {
+        "report_id": "iem-lsr-MLB-16",
+        "report_type": "FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202610090006",
+        "standard_time_display": "2026-10-08 19:06 EST",
+        "wfo": "MLB",
+        "county_or_zone": "Brevard",
+        "city": "3 NE Palm Bay",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Trained Spotter",
+        "event_narrative": "Trained spotter reported standing water nearly a foot deep at intersection of Rome and Nebraska in NE Palm Bay."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.63,
+          28.01
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-17",
+      "properties": {
+        "report_id": "iem-lsr-MLB-17",
+        "report_type": "MARINE TSTM WIND",
+        "event_category": "marine",
+        "valid_utc": "202610102121",
+        "standard_time_display": "2026-10-10 16:21 EST",
+        "wfo": "MLB",
+        "county_or_zone": "AMZ552",
+        "city": "1 W Melbourne Beach",
+        "state": "FL",
+        "magnitude": 40.0,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "The WeatherFlow station at Melbourne South DB8 measured a peak wind gust of 40MPH/35KT from the southeast at 5:21 PM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.58,
+          28.07
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-MLB-18",
+      "properties": {
+        "report_id": "iem-lsr-MLB-18",
+        "report_type": "WATERSPOUT",
+        "event_category": "tornado",
+        "valid_utc": "202610111840",
+        "standard_time_display": "2026-10-11 13:40 EST",
+        "wfo": "MLB",
+        "county_or_zone": "AMZ555",
+        "city": "2 SSE Sebastian Inlet S",
+        "state": "FL",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Public",
+        "event_narrative": "[Delayed Report] Received report and video of a waterspout in the Indian River (Intracoastal Waterway) near Sebastian. The waterspout touched down around 2:40 PM and moved very slowly southward for approximately 10 to 12 minutes. The waterspout is estimated to have come within 100 feet of the barrier island_ but did not move onshore."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.44,
+          27.82
+        ]
+      }
+    }
+  ]
 }

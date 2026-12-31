@@ -6,7 +6,7 @@
     "wfo": "MHX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-30T17:05:38Z",
+    "generated_utc": "2026-12-31T17:14:52Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,11 +17,11 @@
     "year": 2026,
     "month": 12,
     "wfo": "MHX",
-    "total_candidate_reports": 47,
-    "mapped_candidate_reports": 47,
+    "total_candidate_reports": 51,
+    "mapped_candidate_reports": 51,
     "candidate_report_counts": {
       "flooding": 24,
-      "marine": 5,
+      "marine": 9,
       "other": 1,
       "thunderstorm_wind": 17
     },
@@ -29,7 +29,7 @@
       "COASTAL FLOOD": 8,
       "FLASH FLOOD": 10,
       "FLOOD": 6,
-      "MARINE TSTM WIND": 5,
+      "MARINE TSTM WIND": 9,
       "NON-TSTM WND DMG": 16,
       "RAIN": 1,
       "TSTM WND GST": 1
@@ -959,6 +959,28 @@
     {
       "report_id": "iem-lsr-MHX-42",
       "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612280445",
+      "standard_time_display": "2026-12-27 23:45 EST",
+      "standard_time_zone": "EST",
+      "wfo": "MHX",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 65.0,
+      "magnitude_qualifier": null,
+      "city": "2 NW Ocracoke",
+      "county": "AMZ135",
+      "state": "AM",
+      "source": "Mesonet",
+      "remark": "WxFlow site in the Ocracoke ferry channel observed a 56 knot / 65 mph marine thunderstorm wind gust.",
+      "lat": 35.14,
+      "lon": -76.01,
+      "ugc": "AMZ135",
+      "ugc_name": "Pamlico Sound",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MHX-43",
+      "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612280502",
       "standard_time_display": "2026-12-28 00:02 EST",
       "standard_time_zone": "EST",
@@ -979,7 +1001,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MHX-43",
+      "report_id": "iem-lsr-MHX-44",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612280502",
       "standard_time_display": "2026-12-28 00:02 EST",
@@ -1001,7 +1023,73 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MHX-44",
+      "report_id": "iem-lsr-MHX-45",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612280503",
+      "standard_time_display": "2026-12-28 00:03 EST",
+      "standard_time_zone": "EST",
+      "wfo": "MHX",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 56.0,
+      "magnitude_qualifier": null,
+      "city": "11 SE Engelhard",
+      "county": "AMZ135",
+      "state": "AM",
+      "source": "Mesonet",
+      "remark": "WxFlow platform in the Pamlico Sound observed a 49 knot / 56 mph marine thunderstorm wind gust.",
+      "lat": 35.42,
+      "lon": -75.83,
+      "ugc": "AMZ135",
+      "ugc_name": "Pamlico Sound",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MHX-46",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612280554",
+      "standard_time_display": "2026-12-28 00:54 EST",
+      "standard_time_zone": "EST",
+      "wfo": "MHX",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 39.0,
+      "magnitude_qualifier": null,
+      "city": "1 NW Oregon Inlet",
+      "county": "Dare",
+      "state": "NC",
+      "source": "Other Federal",
+      "remark": "NOS tide gauge at Oregon Inlet observed a 34 knot / 39 mph marine thunderstorm wind gust.",
+      "lat": 35.8,
+      "lon": -75.55,
+      "ugc": "NCC055",
+      "ugc_name": "Dare",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MHX-47",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612280606",
+      "standard_time_display": "2026-12-28 01:06 EST",
+      "standard_time_zone": "EST",
+      "wfo": "MHX",
+      "report_type": "MARINE TSTM WIND",
+      "event_category": "marine",
+      "magnitude": 48.0,
+      "magnitude_qualifier": null,
+      "city": "Jennettes Pier",
+      "county": "AMZ150",
+      "state": "AM",
+      "source": "Mesonet",
+      "remark": "WxFlow site at Jennettes Pier reported a 42 knot / 48 mph marine thunderstorm wind gust.",
+      "lat": 35.91,
+      "lon": -75.59,
+      "ugc": "AMZ150",
+      "ugc_name": "S of Currituck Beach Light NC to Oregon Inlet NC out to 20 NM",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MHX-48",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612281700",
       "standard_time_display": "2026-12-28 12:00 EST",
@@ -1023,7 +1111,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MHX-45",
+      "report_id": "iem-lsr-MHX-49",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612281700",
       "standard_time_display": "2026-12-28 12:00 EST",
@@ -1045,7 +1133,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MHX-46",
+      "report_id": "iem-lsr-MHX-50",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612281700",
       "standard_time_display": "2026-12-28 12:00 EST",
@@ -1067,7 +1155,7 @@
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MHX&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     },
     {
-      "report_id": "iem-lsr-MHX-47",
+      "report_id": "iem-lsr-MHX-51",
       "source_dataset": "IEM Local Storm Reports archive",
       "valid_utc": "202612282000",
       "standard_time_display": "2026-12-28 15:00 EST",
@@ -1095,7 +1183,7 @@
       "wfo": "MHX",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-30T17:05:41Z"
+      "generated_utc": "2026-12-31T17:14:57Z"
     },
     "primary_links": [
       {
