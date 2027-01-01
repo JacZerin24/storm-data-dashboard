@@ -3,22 +3,24 @@
   "year": 2026,
   "month": 12,
   "wfo": "LOX",
-  "total_candidate_reports": 109,
-  "mapped_candidate_reports": 109,
+  "total_candidate_reports": 133,
+  "mapped_candidate_reports": 133,
   "candidate_report_counts": {
-    "flooding": 82,
+    "flooding": 93,
     "hail": 1,
-    "other": 9,
-    "thunderstorm_wind": 17
+    "other": 21,
+    "thunderstorm_wind": 17,
+    "tornado": 1
   },
   "candidate_report_type_counts": {
-    "DEBRIS FLOW": 7,
-    "FLASH FLOOD": 65,
-    "FLOOD": 17,
+    "DEBRIS FLOW": 19,
+    "FLASH FLOOD": 68,
+    "FLOOD": 25,
     "HAIL": 1,
     "LANDSLIDE": 2,
     "NON-TSTM WND DMG": 2,
     "NON-TSTM WND GST": 5,
+    "TORNADO": 1,
     "TSTM WND DMG": 10
   },
   "nws_api_alert_count": 0,
@@ -26,6 +28,7 @@
   "tornado_track_count": 0,
   "source_warnings": [
     "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=LOX&start=2026-12-01T00%3A00%3A00Z&end=2027-01-01T00%3A00%3A00Z",
-    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only.",
+    "Tornado candidate reports were found, but DAT tornado tracks were not available for this build."
   ]
 }

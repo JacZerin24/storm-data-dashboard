@@ -7,7 +7,7 @@
     "wfo": "TFX",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-31T17:19:18Z",
+    "generated_utc": "2027-01-01T17:36:58Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -9484,6 +9484,58 @@
       "id": "iem-lsr-TFX-365",
       "properties": {
         "report_id": "iem-lsr-TFX-365",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612310422",
+        "standard_time_display": "2026-12-30 21:22 MST",
+        "wfo": "TFX",
+        "county_or_zone": "Beaverhead",
+        "city": "5 NE Dillon",
+        "state": "MT",
+        "magnitude": 58.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "Peak wind. Observation Site ID: KDLN Data Provider: Synoptic (ASOS/AWOS)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.55,
+          45.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TFX-366",
+      "properties": {
+        "report_id": "iem-lsr-TFX-366",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612310735",
+        "standard_time_display": "2026-12-31 00:35 MST",
+        "wfo": "TFX",
+        "county_or_zone": "Madison",
+        "city": "5 N Cameron",
+        "state": "MT",
+        "magnitude": 59.0,
+        "magnitude_units": null,
+        "source": "ASOS/AWOS",
+        "event_narrative": "Observation Site ID: KEKS Data Provider: Synoptic (ASOS/AWOS)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.65,
+          45.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TFX-367",
+      "properties": {
+        "report_id": "iem-lsr-TFX-367",
         "report_type": "SNOW",
         "event_category": "winter",
         "valid_utc": "202612311000",
@@ -9502,6 +9554,58 @@
         "coordinates": [
           -111.83,
           44.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TFX-368",
+      "properties": {
+        "report_id": "iem-lsr-TFX-368",
+        "report_type": "SNOW",
+        "event_category": "winter",
+        "valid_utc": "202612311355",
+        "standard_time_display": "2026-12-31 06:55 MST",
+        "wfo": "TFX",
+        "county_or_zone": "Gallatin",
+        "city": "1 SE West Yellowstone",
+        "state": "MT",
+        "magnitude": 6.0,
+        "magnitude_units": null,
+        "source": "Co-Op Observer",
+        "event_narrative": "Observation Site ID: COOPWYGM8 Data Provider: Synoptic (COOP)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.09,
+          44.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-TFX-369",
+      "properties": {
+        "report_id": "iem-lsr-TFX-369",
+        "report_type": "NON-TSTM WND GST",
+        "event_category": "thunderstorm_wind",
+        "valid_utc": "202612311952",
+        "standard_time_display": "2026-12-31 12:52 MST",
+        "wfo": "TFX",
+        "county_or_zone": "Liberty",
+        "city": "15 E Whitlash",
+        "state": "MT",
+        "magnitude": 58.0,
+        "magnitude_units": null,
+        "source": "Mesonet",
+        "event_narrative": "Observation Site ID: G0718 Data Provider: Synoptic (CWOP)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.91,
+          48.91
         ]
       }
     }

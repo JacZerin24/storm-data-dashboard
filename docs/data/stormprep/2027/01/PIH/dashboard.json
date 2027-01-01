@@ -1,0 +1,524 @@
+{
+  "metadata": {
+    "schema_version": "0.2.4",
+    "year": 2027,
+    "month": 1,
+    "wfo": "PIH",
+    "start_utc": "2027-01-01T00:00:00Z",
+    "end_utc": "2027-02-01T00:00:00Z",
+    "generated_utc": "2027-01-01T17:28:00Z",
+    "mode": "storm_data_prep",
+    "public_release_status": "public-source-derived",
+    "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
+    "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute."
+  },
+  "summary": {
+    "schema_version": "0.2.4",
+    "year": 2027,
+    "month": 1,
+    "wfo": "PIH",
+    "total_candidate_reports": 10,
+    "mapped_candidate_reports": 10,
+    "candidate_report_counts": {
+      "winter": 10
+    },
+    "candidate_report_type_counts": {
+      "SNOW": 10
+    },
+    "nws_api_alert_count": 0,
+    "nws_api_alert_type_counts": {},
+    "tornado_track_count": 0,
+    "source_warnings": [
+      "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=PIH&start=2027-01-01T00%3A00%3A00Z&end=2027-02-01T00%3A00%3A00Z",
+      "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+    ]
+  },
+  "sources": {
+    "iem_lsr_csv": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv",
+    "nws_api_alerts": "https://api.weather.gov/alerts?office=PIH&start=2027-01-01T00%3A00%3A00Z&end=2027-02-01T00%3A00%3A00Z",
+    "iem_text_archive": "https://mesonet.agron.iastate.edu/wx/afos/list.phtml",
+    "dat_viewer": "https://apps.dat.noaa.gov/stormdamage/damageviewer/",
+    "dat_tornado_tracks": null
+  },
+  "source_warnings": [
+    "NWS alerts fetch failed: 400 Client Error: Bad Request for url: https://api.weather.gov/alerts?office=PIH&start=2027-01-01T00%3A00%3A00Z&end=2027-02-01T00%3A00%3A00Z",
+    "DAT tornado track source is not configured for this build. Tornado dots are candidate reports only."
+  ],
+  "candidate_reports": [
+    {
+      "report_id": "iem-lsr-PIH-1",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701010030",
+      "standard_time_display": "2026-12-31 17:30 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 8.0,
+      "magnitude_qualifier": null,
+      "city": "Downey",
+      "county": "Bannock",
+      "state": "ID",
+      "source": "Public",
+      "remark": "Total snowfall at time of report.",
+      "lat": 42.43,
+      "lon": -112.12,
+      "ugc": "IDC005",
+      "ugc_name": "Bannock",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PIH-2",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701010030",
+      "standard_time_display": "2026-12-31 17:30 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 9.0,
+      "magnitude_qualifier": null,
+      "city": "1 S Almo",
+      "county": "Cassia",
+      "state": "ID",
+      "source": "Public",
+      "remark": "Light snow still falling at the time of report.",
+      "lat": 42.08,
+      "lon": -113.63,
+      "ugc": "IDC031",
+      "ugc_name": "Cassia",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PIH-3",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701010240",
+      "standard_time_display": "2026-12-31 19:40 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 4.0,
+      "magnitude_qualifier": null,
+      "city": "Driggs",
+      "county": "Teton",
+      "state": "ID",
+      "source": "Public",
+      "remark": "Still snowing at the time of report.",
+      "lat": 43.72,
+      "lon": -111.11,
+      "ugc": "IDC081",
+      "ugc_name": "Teton",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PIH-4",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701010430",
+      "standard_time_display": "2026-12-31 21:30 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 9.0,
+      "magnitude_qualifier": null,
+      "city": "Topaz",
+      "county": "Bannock",
+      "state": "ID",
+      "source": "Public",
+      "remark": "Reported at 5000ft.",
+      "lat": 42.63,
+      "lon": -112.09,
+      "ugc": "IDC005",
+      "ugc_name": "Bannock",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PIH-5",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701010443",
+      "standard_time_display": "2026-12-31 21:43 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 11.0,
+      "magnitude_qualifier": null,
+      "city": "E Pocatello",
+      "county": "Bannock",
+      "state": "ID",
+      "source": "Public",
+      "remark": "At 5925ft elevation over the past 24 hours. Still snow at the time of report.",
+      "lat": 42.87,
+      "lon": -112.35,
+      "ugc": "IDC005",
+      "ugc_name": "Bannock",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PIH-6",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701011400",
+      "standard_time_display": "2027-01-01 07:00 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 4.7,
+      "magnitude_qualifier": null,
+      "city": "3 N Victor",
+      "county": "Teton",
+      "state": "ID",
+      "source": "CoCoRaHS",
+      "remark": "Observation Site ID: COCOIDTT6 Data Provider: CoCoRaHS",
+      "lat": 43.65,
+      "lon": -111.12,
+      "ugc": "IDC081",
+      "ugc_name": "Teton",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PIH-7",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701011400",
+      "standard_time_display": "2027-01-01 07:00 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 6.7,
+      "magnitude_qualifier": null,
+      "city": "2 NW Alta",
+      "county": "Teton",
+      "state": "ID",
+      "source": "CoCoRaHS",
+      "remark": "Observation Site ID: COCOIDTT1 Data Provider: CoCoRaHS",
+      "lat": 43.77,
+      "lon": -111.08,
+      "ugc": "IDC081",
+      "ugc_name": "Teton",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PIH-8",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701011400",
+      "standard_time_display": "2027-01-01 07:00 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 9.0,
+      "magnitude_qualifier": null,
+      "city": "1 SW Soda Springs",
+      "county": "Caribou",
+      "state": "ID",
+      "source": "CoCoRaHS",
+      "remark": "Observation Site ID: COCOIDCR1 Data Provider: CoCoRaHS",
+      "lat": 42.65,
+      "lon": -111.61,
+      "ugc": "IDC029",
+      "ugc_name": "Caribou",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PIH-9",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701011500",
+      "standard_time_display": "2027-01-01 08:00 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 1.0,
+      "magnitude_qualifier": null,
+      "city": "2 E Swan Valley",
+      "county": "Bonneville",
+      "state": "ID",
+      "source": "Co-Op Observer",
+      "remark": "Observation Site ID: COOPSWNI1 Data Provider: Synoptic (COOP)",
+      "lat": 43.44,
+      "lon": -111.28,
+      "ugc": "IDC019",
+      "ugc_name": "Bonneville",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-PIH-10",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202701011605",
+      "standard_time_display": "2027-01-01 09:05 MST",
+      "standard_time_zone": "MST",
+      "wfo": "PIH",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 4.0,
+      "magnitude_qualifier": null,
+      "city": "Teton",
+      "county": "Fremont",
+      "state": "ID",
+      "source": "Trained Spotter",
+      "remark": "In the past 24 hours_ 1\" measured. Event total 3-4\" estimated due to rain and compaction.",
+      "lat": 43.89,
+      "lon": -111.68,
+      "ugc": "IDC043",
+      "ugc_name": "Fremont",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+    }
+  ],
+  "product_collections": {
+    "metadata": {
+      "schema_version": "0.2.4",
+      "wfo": "PIH",
+      "start_utc": "2027-01-01T00:00:00Z",
+      "end_utc": "2027-02-01T00:00:00Z",
+      "generated_utc": "2027-01-01T17:28:04Z"
+    },
+    "primary_links": [
+      {
+        "label": "IEM Local Storm Reports CSV used by this build",
+        "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=PIH&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv",
+        "note": "Candidate LSR source used to build reports.geojson and dashboard.json."
+      },
+      {
+        "label": "IEM NWS text product archive search",
+        "url": "https://mesonet.agron.iastate.edu/wx/afos/list.phtml",
+        "note": "Use this to search archived NWS text products by center or product ID for the selected month."
+      },
+      {
+        "label": "NWS API alerts query used by this build",
+        "url": "https://api.weather.gov/alerts?office=PIH&start=2027-01-01T00%3A00%3A00Z&end=2027-02-01T00%3A00%3A00Z",
+        "note": "NWS API alert history is limited; older months use product archive links instead."
+      },
+      {
+        "label": "NOAA/NWS Damage Assessment Toolkit viewer",
+        "url": "https://apps.dat.noaa.gov/stormdamage/damageviewer/",
+        "note": "Use for public tornado/damage survey review."
+      }
+    ],
+    "product_groups": [
+      {
+        "group": "Local storm reports and public statements",
+        "pils": [
+          "LSR",
+          "PNS"
+        ],
+        "purpose": "Candidate reports, survey statements, public information statements, and local documentation.",
+        "links": [
+          {
+            "pil": "LSR",
+            "label": "Recent NWS API LSR products for PIH",
+            "url": "https://api.weather.gov/products/types/LSR/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "PNS",
+            "label": "Recent NWS API PNS products for PIH",
+            "url": "https://api.weather.gov/products/types/PNS/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          }
+        ]
+      },
+      {
+        "group": "Convective warnings and statements",
+        "pils": [
+          "TOR",
+          "SVR",
+          "SVS",
+          "SPS",
+          "WCN"
+        ],
+        "purpose": "Warning context, follow-up statements, special weather statements, and watch county notifications.",
+        "links": [
+          {
+            "pil": "TOR",
+            "label": "Recent NWS API TOR products for PIH",
+            "url": "https://api.weather.gov/products/types/TOR/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "SVR",
+            "label": "Recent NWS API SVR products for PIH",
+            "url": "https://api.weather.gov/products/types/SVR/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "SVS",
+            "label": "Recent NWS API SVS products for PIH",
+            "url": "https://api.weather.gov/products/types/SVS/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "SPS",
+            "label": "Recent NWS API SPS products for PIH",
+            "url": "https://api.weather.gov/products/types/SPS/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "WCN",
+            "label": "Recent NWS API WCN products for PIH",
+            "url": "https://api.weather.gov/products/types/WCN/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          }
+        ]
+      },
+      {
+        "group": "Flood and hydro products",
+        "pils": [
+          "FFW",
+          "FFS",
+          "FLS",
+          "FLW",
+          "RVS",
+          "ESF"
+        ],
+        "purpose": "Flash flood, flood, river, and hydrologic context.",
+        "links": [
+          {
+            "pil": "FFW",
+            "label": "Recent NWS API FFW products for PIH",
+            "url": "https://api.weather.gov/products/types/FFW/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "FFS",
+            "label": "Recent NWS API FFS products for PIH",
+            "url": "https://api.weather.gov/products/types/FFS/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "FLS",
+            "label": "Recent NWS API FLS products for PIH",
+            "url": "https://api.weather.gov/products/types/FLS/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "FLW",
+            "label": "Recent NWS API FLW products for PIH",
+            "url": "https://api.weather.gov/products/types/FLW/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "RVS",
+            "label": "Recent NWS API RVS products for PIH",
+            "url": "https://api.weather.gov/products/types/RVS/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "ESF",
+            "label": "Recent NWS API ESF products for PIH",
+            "url": "https://api.weather.gov/products/types/ESF/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          }
+        ]
+      },
+      {
+        "group": "Marine and coastal products",
+        "pils": [
+          "SMW",
+          "MWS",
+          "MWW",
+          "CFW",
+          "CWF",
+          "HLS"
+        ],
+        "purpose": "Marine warnings/statements, coastal hazards, and tropical local statements.",
+        "links": [
+          {
+            "pil": "SMW",
+            "label": "Recent NWS API SMW products for PIH",
+            "url": "https://api.weather.gov/products/types/SMW/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "MWS",
+            "label": "Recent NWS API MWS products for PIH",
+            "url": "https://api.weather.gov/products/types/MWS/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "MWW",
+            "label": "Recent NWS API MWW products for PIH",
+            "url": "https://api.weather.gov/products/types/MWW/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "CFW",
+            "label": "Recent NWS API CFW products for PIH",
+            "url": "https://api.weather.gov/products/types/CFW/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "CWF",
+            "label": "Recent NWS API CWF products for PIH",
+            "url": "https://api.weather.gov/products/types/CWF/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "HLS",
+            "label": "Recent NWS API HLS products for PIH",
+            "url": "https://api.weather.gov/products/types/HLS/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          }
+        ]
+      },
+      {
+        "group": "Non-convective, winter, heat/cold, and fire products",
+        "pils": [
+          "NPW",
+          "WSW",
+          "RFW",
+          "DGT",
+          "HWO",
+          "AFD"
+        ],
+        "purpose": "Non-convective wind, winter, fire weather, drought, hazardous weather outlooks, and forecast discussion context.",
+        "links": [
+          {
+            "pil": "NPW",
+            "label": "Recent NWS API NPW products for PIH",
+            "url": "https://api.weather.gov/products/types/NPW/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "WSW",
+            "label": "Recent NWS API WSW products for PIH",
+            "url": "https://api.weather.gov/products/types/WSW/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "RFW",
+            "label": "Recent NWS API RFW products for PIH",
+            "url": "https://api.weather.gov/products/types/RFW/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "DGT",
+            "label": "Recent NWS API DGT products for PIH",
+            "url": "https://api.weather.gov/products/types/DGT/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "HWO",
+            "label": "Recent NWS API HWO products for PIH",
+            "url": "https://api.weather.gov/products/types/HWO/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          },
+          {
+            "pil": "AFD",
+            "label": "Recent NWS API AFD products for PIH",
+            "url": "https://api.weather.gov/products/types/AFD/locations/PIH",
+            "note": "NWS API product endpoint is useful for recent products; use IEM archive link for older monthly review."
+          }
+        ]
+      }
+    ]
+  },
+  "files": {
+    "reports_geojson": "reports.geojson",
+    "products_json": "products.json",
+    "warnings_geojson": "warnings.geojson",
+    "tornado_tracks_geojson": "tornado_tracks.geojson",
+    "summary_json": "summary.json"
+  }
+}

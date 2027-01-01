@@ -6,7 +6,7 @@
     "wfo": "MFR",
     "start_utc": "2026-12-01T00:00:00Z",
     "end_utc": "2027-01-01T00:00:00Z",
-    "generated_utc": "2026-12-31T17:14:44Z",
+    "generated_utc": "2027-01-01T17:35:03Z",
     "mode": "storm_data_prep",
     "public_release_status": "public-source-derived",
     "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
@@ -17,20 +17,20 @@
     "year": 2026,
     "month": 12,
     "wfo": "MFR",
-    "total_candidate_reports": 11,
-    "mapped_candidate_reports": 11,
+    "total_candidate_reports": 14,
+    "mapped_candidate_reports": 14,
     "candidate_report_counts": {
-      "other": 4,
+      "other": 6,
       "thunderstorm_wind": 2,
-      "winter": 5
+      "winter": 6
     },
     "candidate_report_type_counts": {
       "HIGH SUST WINDS": 1,
       "NON-TSTM WND DMG": 1,
       "NON-TSTM WND GST": 1,
-      "RAIN": 3,
+      "RAIN": 5,
       "SLEET": 1,
-      "SNOW": 4
+      "SNOW": 5
     },
     "nws_api_alert_count": 0,
     "nws_api_alert_type_counts": {},
@@ -293,6 +293,72 @@
       "ugc": "CAC093",
       "ugc_name": "Siskiyou",
       "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MFR&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MFR-12",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612311600",
+      "standard_time_display": "2026-12-31 08:00 PST",
+      "standard_time_zone": "PST",
+      "wfo": "MFR",
+      "report_type": "RAIN",
+      "event_category": "other",
+      "magnitude": 2.0,
+      "magnitude_qualifier": null,
+      "city": "4 NE Obrien",
+      "county": "Josephine",
+      "state": "OR",
+      "source": "Trained Spotter",
+      "remark": "Trained spotter reports 2 inches of rainfall in 24 hours.",
+      "lat": 42.11,
+      "lon": -123.67,
+      "ugc": "ORC033",
+      "ugc_name": "Josephine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MFR&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MFR-13",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612311630",
+      "standard_time_display": "2026-12-31 08:30 PST",
+      "standard_time_zone": "PST",
+      "wfo": "MFR",
+      "report_type": "RAIN",
+      "event_category": "other",
+      "magnitude": 1.02,
+      "magnitude_qualifier": null,
+      "city": "2 E Murphy",
+      "county": "Josephine",
+      "state": "OR",
+      "source": "Trained Spotter",
+      "remark": "Trained spotter reports 1.02 inches of rain in 24 hours.",
+      "lat": 42.36,
+      "lon": -123.29,
+      "ugc": "ORC033",
+      "ugc_name": "Josephine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MFR&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
+    },
+    {
+      "report_id": "iem-lsr-MFR-14",
+      "source_dataset": "IEM Local Storm Reports archive",
+      "valid_utc": "202612311816",
+      "standard_time_display": "2026-12-31 10:16 PST",
+      "standard_time_zone": "PST",
+      "wfo": "MFR",
+      "report_type": "SNOW",
+      "event_category": "winter",
+      "magnitude": 3.0,
+      "magnitude_qualifier": null,
+      "city": "Selma",
+      "county": "Josephine",
+      "state": "OR",
+      "source": "Trained Spotter",
+      "remark": "Trained spotter reported 3 inches of snowfall in 8 hours.",
+      "lat": 42.28,
+      "lon": -123.62,
+      "ugc": "ORC033",
+      "ugc_name": "Josephine",
+      "source_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=MFR&sts=2026-12-01T00%3A00%3A00Z&ets=2027-01-01T00%3A00%3A00Z&fmt=csv"
     }
   ],
   "product_collections": {
@@ -301,7 +367,7 @@
       "wfo": "MFR",
       "start_utc": "2026-12-01T00:00:00Z",
       "end_utc": "2027-01-01T00:00:00Z",
-      "generated_utc": "2026-12-31T17:14:52Z"
+      "generated_utc": "2027-01-01T17:35:08Z"
     },
     "primary_links": [
       {

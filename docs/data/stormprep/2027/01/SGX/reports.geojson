@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "schema_version": "0.2.4",
+    "year": 2027,
+    "month": 1,
+    "wfo": "SGX",
+    "start_utc": "2027-01-01T00:00:00Z",
+    "end_utc": "2027-02-01T00:00:00Z",
+    "generated_utc": "2027-01-01T17:28:48Z",
+    "mode": "storm_data_prep",
+    "public_release_status": "public-source-derived",
+    "time_note": "Storm Data entry times should be reviewed in local Standard Time (ST), not daylight time. Candidate reports include standard_time_display.",
+    "tornado_track_policy": "Tornado tracks must come from DAT. NCEI begin/end coordinates are not used as a tornado track substitute.",
+    "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?wfo=SGX&sts=2027-01-01T00%3A00%3A00Z&ets=2027-02-01T00%3A00%3A00Z&fmt=csv"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SGX-1",
+      "properties": {
+        "report_id": "iem-lsr-SGX-1",
+        "report_type": "FLASH FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202701010303",
+        "standard_time_display": "2026-12-31 19:03 PST",
+        "wfo": "SGX",
+        "county_or_zone": "Riverside",
+        "city": "3 N Wildomar",
+        "state": "CA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Fire Dept/Rescue",
+        "event_narrative": "Swift water rescue for vehicle in approximate two feet of flowing flood water near Pine Avenue and Acacia Street. A nearby rain gauge report 0.72 inch between 5 and 7 pm. Photos show car trapped in water and mud."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.24,
+          33.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SGX-2",
+      "properties": {
+        "report_id": "iem-lsr-SGX-2",
+        "report_type": "FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202701010601",
+        "standard_time_display": "2026-12-31 22:01 PST",
+        "wfo": "SGX",
+        "county_or_zone": "San Bernardino",
+        "city": "4 W Big Bear Lake",
+        "state": "CA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Department of Hig",
+        "event_narrative": "Large boulder blocking the downbound lanes of Highway 18 just west of Big Bear."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.0,
+          34.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iem-lsr-SGX-3",
+      "properties": {
+        "report_id": "iem-lsr-SGX-3",
+        "report_type": "FLOOD",
+        "event_category": "flooding",
+        "valid_utc": "202701010629",
+        "standard_time_display": "2026-12-31 22:29 PST",
+        "wfo": "SGX",
+        "county_or_zone": "San Bernardino",
+        "city": "2 NE Lake Arrowhead",
+        "state": "CA",
+        "magnitude": null,
+        "magnitude_units": null,
+        "source": "Department of Hig",
+        "event_narrative": "Boulders and mud blocking all lanes of Highway 173 near Zion Dr in Lake Arrowhead."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.17,
+          34.27
+        ]
+      }
+    }
+  ]
+}
